@@ -1,0 +1,10600 @@
+<details>
+  <summary><strong>Administrative Reforms</strong></summary>
+
+  - Secretariat
+    - Administrative Reforms Section, H.P. Secretariat
+
+</details>
+
+<details>
+  <summary><strong>Agriculture</strong></summary>
+
+  - Secretariat
+    - Agriculture Section –A, H.P. Secretariat, Shimla-02
+    - Agriculture Section –B, H.P. Secretariat, Shimla-02
+  - Directorate/HQ/HOD
+    - Directorate of Agriculture, Shimla -05
+  - District/Regional/Zone/Other
+    - Shimla
+    - Solan
+    - Sirmour
+    - Bilaspur
+    - Mandi
+    - Kullu
+    - Kangra
+    - Hamirpur
+    - Una
+    - Chamba
+    - Kinnaur
+    - Lahaul & Spiti
+
+</details>
+
+<details>
+  <summary><strong>Animal Husbandry</strong></summary>
+
+  - Secretariat
+    - Animal Husbandry Section, H.P. Secretariat, Shimla-02
+  - Directorate/HQ/HOD
+    - Directorate of Animal Husbandry, H.P. Shimla-05
+  - District/Regional/Zone/Other
+    - Animal Husbandry Office Palampur Region
+    - Animal Health Breading Pangi, Chamba
+    - Sheet Development Bharmour, Chamba
+    - Sheep Breeding Farm Jeori, Rampur , Shimla
+    - Animal Health Breeding Kaaza
+    - Shimla
+    - Solan
+    - Sirmour
+    - Bilaspur
+    - Mandi
+    - Kullu
+    - Kangra
+    - Hamirpur
+    - Una
+    - Chamba
+    - Kinnaur
+    - Lahaul & Spiti
+
+</details>
+
+<details>
+  <summary><strong>Atal Bihari Vajpayee Institute of Mountaineering &amp; Allied Sports, Manali</strong></summary>
+
+  - Directorate/HQ/HOD
+    - ABVIMAS, Manali, Distt Kullu
+  - Centre
+    - Distts. Kangra, Una & Hamirpur
+    - Distts. Kangra & Bilaspur
+    - Distts. Shimla, Sirmour & Kinnaur
+    - Distt. Chamba
+    - Lahaul & Spiti
+
+</details>
+
+<details>
+  <summary><strong>Atal Medical &amp; Research University</strong></summary>
+
+  - University
+    - Atal Medical & Research University, H.P. at Nerchowk, District Mandi, H.P.
+
+</details>
+
+<details>
+  <summary><strong>Ayush</strong></summary>
+
+  - Secretariat
+    - Ayush Section, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - Directorate of Ayurveda, Shimla
+    - Ayurveda Unani Board Dte. of Ayurveda
+  - District/Regional/Zone/Other
+    - RGGPG Ayur.College &Hospital Paprola
+    - ISM Jogindernagar
+    - Homeopathic Council
+    - Ayurvedic Hospital  Hamirpur
+    - Regional Ayurvedic Hospital Shimla
+    - Kinnaur
+    - Shimla
+    - Solan
+    - Sirmour
+    - Bilaspur
+    - Mandi
+    - Kullu
+    - Lahaul & Spiti
+    - Kangra
+    - Hamirpur
+    - Una
+    - Chamba
+
+</details>
+
+<details>
+  <summary><strong>BBNDA</strong></summary>
+
+  - BBND Area
+    - Administrative Division, BBNDA, Baddi, District Solan, H.P.
+    - Project Division, BBNDA, Baddi, District Solan, H.P.
+    - Finance Division, BBNDA, Baddi, District Solan, H.P.
+    - Planning Division, BBNDA, Baddi, District Solan, H.P.
+
+</details>
+
+<details>
+  <summary><strong>CM Branches</strong></summary>
+
+  - Secretariat
+    - CM-A Section, H.P. Secretariat, Shimla -02
+    - CM-B Section, H.P.  Secretariat, Shimla-02
+    - CM-C Section, H.P. Secretariat, Shimla-02
+    - CM-D Section, H.P. Secretariat, Shimla-02
+    - CM Constituency Cell, H.P. Secretariat, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Commission for Protection of Child Rights</strong></summary>
+
+  - Directorate/HQ/HOD
+    - PIO
+
+</details>
+
+<details>
+  <summary><strong>Commissioner Departmental Enquiries</strong></summary>
+
+  - Secretariat
+    - O/o Commissioner Departmental Enquiries, HP Secretariat Shimla
+
+</details>
+
+<details>
+  <summary><strong>Cooperation Department</strong></summary>
+
+  - Secretariat
+    - Cooperation Section, H.P. Secretariat, Shimla-02
+  - Directorate/HQ/HOD
+    - Directorate of Cooperation, Shimla-09
+  - District/Regional/Zone/Other
+    - Block Rait, Kangra, Nagrota Bagwan,Dharamshala
+    - Block Bhawarna, Panchrukhi, Baijnath , Lambagaon,Bhedu Mahadev
+    - Block Dehra, Pragpur, Nagrota surian
+    - Nurpur Circle
+    - Block Jubbal -Kotkhai, Chirgaon, Rohru , Chopal
+    - Office of Deputy Registrar (Central) Cooperative Societies, Mandi
+    - Shimla excluding Jubbal-Kotkhai, Rohru & Chopal areas
+    - Sirmaur
+    - Kinnaur
+    - Solan
+    - Mandi
+    - Kullu
+    - Una
+    - Hamirpur
+    - Bilaspur
+    - Chamba
+    - Lahoul & Spiti
+    - Office of Deputy Registrar (Eastern) Cooperative Societies, Shimla
+    - Office of the Additional Registrar/Deputy Registrar Cooperative Societies, Dharamshala
+
+</details>
+
+<details>
+  <summary><strong>Court of Clerk</strong></summary>
+
+  - Secretariat
+    - PIO
+
+</details>
+
+<details>
+  <summary><strong>DC Office (Deputy Commissioner)</strong></summary>
+
+  - Shimla
+    - DC Office Shimla
+    - SDM Office Shimla, Rural
+    - SDM Office Shimla Urban
+    - SDM Office Theog
+    - SDM Office Rampur
+    - SDM Office Rohru
+    - SDM Office Chopal
+    - SDM Office Dodra Kwar
+    - SDM Office Kumarsain
+    - Tehsil Office Shimla Rural
+    - Tehsil Office Shimla Urban
+    - Tehsil Office Chopal
+    - Tehsil Office Rampur
+    - Tehsil Office Rohru
+    - Tehsil Office Theog
+    - Tehsil Office Kupvi,
+    - Tehsil Office Sunni
+    - Tehsil Office Kumarsain
+    - Tehsil Office Dodra Kwar
+    - Tehsil Office Jubbal
+    - Tehsil Office Chirgaon
+    - Tehsil Office Nerwa
+    - Tehsil Office Nankhari
+    - Sub Tehsil Office Tikkar
+    - Tehsil Office  Junga
+    - Sub Tehsil Office Dhami
+    - Sub Tehsil Office Deha
+    - Sub Tehsil Office Kotgarh
+    - Sub Tehsil Office Taklech
+    - Sub Tehsil Office Jalog
+    - Sub Tehsil Office Sarahan
+    - Sub Tehsil Office Jangla
+    - Sub Tehsil Office Saraswati
+    - Tehsil Office Kotkhai
+    - PIO Establishment /Nazir/ R&I and Head Clerk Branch, DC Office Shimla
+    - PIO Development/Grievances and Audit Branch, DC Office Shimla
+    - PIO Branch under the control of DRO Shimla, DC Office Shimla
+    - PIO LFA Branch /English Record Room/ Sugam Center DC Office Shimla
+    - SDM Office Sunni
+  - Solan
+    - District Headquarters Solan
+    - AC to DC District Headquarters Solan
+    - DRO, District Headquarters Solan
+    - AC (Protocol) Office Parwanoo
+    - Sub-Divisional Office  Solan
+    - Tehsil Office Solan
+    - Tehsil Office Kasauli& Sub-Tehsil Krishangarh
+    - Sub-Divisional Office, Kandaghat
+    - Tehsil Office Kandaghat &Sub-Tehsil Mamligh
+    - Sub-Divisional Office Arki
+    - Tehsil Office Arki,
+    - Sub-Divisional Office Nalagarh
+    - Tehsil Office Nalagarh&Sub-Tehsil Panjehra
+    - Tehsil OfficeBaddi
+    - Tehsil Office Ramshehar
+    - SDM Office Kasauli, Solan
+    - Sub-Tehsil Office Darlaghat, District Solan
+    - Sub Tehsil Office Kunihar, District Solan
+  - Sirmour
+    - ADC, O/o DC Sirmour at Nahan
+    - Sub Divisional Office Nahan
+    - Sub-Divisional Office Paonta Sahib
+    - Sub-Divisional Office Rajgarh
+    - Sub-Divisional Office Sangrah
+    - Sub-Divisional Office Shillai
+    - Sub-Divisional Office Pachhad
+    - AC to DC, O/o DC Sirmour at Nahan
+    - District Revenue Officer, District Sirmour at Nahan
+    - Distt t. Planning Officer Distt t Sirmour at Nahan
+    - O/o Tehsildar Nahan Distt  Sirmour
+    - O/o Tehsildar Paont Distt  Sirmour a Sahib
+    - O/o Tehsildar RAjgarh Distt  Sirmour
+    - O/o Tehsildaar Shillai Distt  Sirmour
+    - O/o Tesildaar Sangrah Distt  Sirmour
+    - , O/o Tehsildar Pachhaad Distt  Sirmour
+    - O/o Tehsildar Daddahu Distt  Sirmour
+    - O/o Tehsildar Kamraau Distt  Sirmour
+    - O/o Tehsildar Nohradhaar Distt  Sirmour
+    - Sub Tehsil  Ronahat, Distt  Sirmour
+    - Sub Tehsil HaripurDhar, Distt  Sirmour
+    - Sub Tehsil Narag Distt  Sirmour
+    - Sub Tehsil Pajhota at Nohri   Distt t Sirmour
+    - Sub Division Kaffota, District  Sirmour, H.P.
+    - Sub Tehsil Majra, District  Sirmour, H.P.
+  - Bilaspur
+    - All Branches of D.C. Office, Bilaspur, District Bilaspur, H.P.
+    - All Branches of D.R.O Office, Bilaspur, District Bilaspur, H.P.
+    - Sub - Division Sadar, District Bilaspur, H.P.
+    - Sub - Division Ghumarwin, District Bilaspur, H.P.
+    - Sub- Division Jhandutta, District Bilaspur, H.P.
+    - Sub - Division Shri Naina Devi ji at Swarghat, District Bilaspur, H.P.
+    - Tehsil Office  Sadar, District Bilaspur, H.P.
+    - Tehsil Office Ghumarwin, District Bilaspur, H.P.
+    - Tehsil office  Jhandutta, District Bilaspur, H.P.
+    - Tehsil office Shri Naina Devi Ji at Swarghat,  District Bilaspur, HP
+    - Sub Tehsil Bharari, District Bilaspur, H.P.
+    - Sub Tehsil Namhol, District  Bilaspur, H.P.
+    - Sub Tehsil Kalol, District Bilaspur, H.P.
+  - Mandi
+    - Sub Division Jogindernagar
+    - Tehsil Jogindernagar
+    - Tehsil Ladbharol
+    - Sub Tehsil Makriri
+    - Sub Division Padhar
+    - Tehsil Padhar
+    - Sub Tehsil Tikkan
+    - Sub Division Sadar, District Mandi H.P.
+    - Tehsil Sadar
+    - Tehsil Aut
+    - Tehsil Kotli
+    - Sub Tehsil Kataula
+    - Sub Division Sarkaghat
+    - Sub Tehsil Bhadrota
+    - Tehsil Sarkaghat
+    - Tehsil Baldwara
+    - Sub Division Dharampur
+    - Tehsil Sandhole
+    - Tehsil Dharampur
+    - Sub Tehsil Mandap
+    - Sub Tehsil Tihra
+    - Sub Division Balh
+    - Tehsil Balh
+    - Sub Tehsil Rewalsar
+    - Sub Division Sundernagar
+    - Tehsil Sundernagar
+    - Sub Tehsil Dehar
+    - Tehsil Nihri
+    - Sub Division Gohar
+    - Tehsil Gohar
+    - Sub Division Balichowki
+    - Sub Tehsil Chhatri
+    - Sub Division Thunag
+    - Tehsil Thunag
+    - Sub Division Karsog
+    - Tehsil Karsog
+    - Sub Tehsil Pangna
+    - DRO Branch o/o Deputy Commissioner, Mandi HP
+    - AC to DC Branch/Office o/o Deputy Commissioner, Mandi H.P.
+    - ADM Branch/Office o/o  Deputy Commissioner, Mandi H.P.
+    - ADC Branch/Office o/o  Deputy Commissioner, Mandi H.P.
+    - Sub division Balichowki, Mandi
+    - Sub Tehsil Thachi, Mandi
+    - Sub Division Kotli, Mandi
+    - Sub Tehsil Baga Chanogi, Mandi
+    - Sub Tehsil Bagshar, Distt. Mandi
+    - Sub Tehsil Dhalwan, Mandi
+  - Kullu
+    - Addl. District Magistrate Kullu
+    - District Revenue of ficer kullu
+    - Supdt. SDM office Anni Dist. Kullu
+    - Supdt. Tehsil Office Ani, Kullu
+    - Supdt. Tehsil office Banjar
+    - Suptd. Gr-II o/O SDO (c) Manali
+    - Supdt. Gr-II Tehsil Office Kulllu
+    - Supdt. Gr-II Tehsil Office Manali
+    - Naib Tehsildar Sainj
+    - Naib Tehsildar Nither
+    - Suptd. Tehsil Office Bhuntar
+    - Suptd. Tehsil office Nirmand
+    - Suptd. Gr-II SDM office Kullu
+    - Suptd. Gr-II SDM Office banjar
+    - SDM Office Nirmand, Kullu
+    - Tehsil Office Sainj, Kullu
+    - Sub Tehsil Jari, Kullu
+  - Kangra
+    - Additional Deputy Commissioner,  Kangra at Dharamshala
+    - Additional District Magistrate   Kangra at Dharamshala
+    - AC to DC,  Kangra at Dharamshala
+    - District Revenue Officer ,  Kangra at Dharamshala
+    - Sub Division Dharamshala
+    - Tehsil Dharamshala
+    - Sub Division Dehra
+    - Tehsil Dadasiba
+    - Tehsil Dehra
+    - Tehsil Rakkar
+    - Tehsil Jaswan
+    - Tehsil Haripur
+    - Sub Tehsil Pragpur
+    - Sub Tehsil Dheera
+    - Tehsil Dheera
+    - Tehsil Thural
+    - Sub Division Nurpur
+    - Tehsil Nurpur
+    - Sub Division Jawalamukhi
+    - Tehsil Khundian
+    - Tehsil Jawalamukhi
+    - Sub Division Jawali
+    - Tehsil Jawali
+    - Sub Tehsil Kotla
+    - Sub Tehsil Nagrota Surian
+    - Sub Division Shahpur
+    - Tehsil Shahpur
+    - Sub Tehsil Darini
+    - Sub Division Palampur
+    - Tehsil Palampur
+    - Sub Tehsil Sullah
+    - Sub Tehsil Bhawarna
+    - Sub Division Jaisinghpur
+    - Sub Division  Jaisinghpur
+    - Sub Tehsil Alampur
+    - Sub Division Indora
+    - Tehsil Indora
+    - Sub Tehsil Gangath
+    - Sub Division Fatehpur
+    - Tehsil Fatehpur
+    - Sub Division Baijnath
+    - Tehsil Baijnath
+    - Tehsil Multhan
+    - Sub Tehsil Chadiar
+    - Sub Division Kangra
+    - Tehsil Kangra
+    - Sub Tehsil Harchakian
+    - Sub Division Nagrota Bagwan
+    - Tehsil Nagrota Bagwan
+    - Tehsil Baroh
+    - Sub Tehsil Majheen
+    - Sub Tehsil Sadwan
+    - Sub Tehsil Thakurdwara
+    - Sub Tehsil Raja ka Talab
+    - Sub Tehsil Rey
+    - Sub Tehsil Lagru
+    - Tehsil Office Panchrukhi (Kangra)
+  - Hamirpur
+    - District Hamirpur
+    - District Revenue Officer Hamirpur
+    - Sub Division, Hamirpur
+    - Sub Division, Sujanpur
+    - Sub Division, Bhoranj
+    - Sub Division, Barsar
+    - Sub Division, Nadaun
+    - Tehsil Hamirpur
+    - Tehsil Bhoranj
+    - Tehsil Sujanpur
+    - Tehsil Barsar
+    - Tehsil Galore
+    - Tehsil Dhatwal at Bijhari
+    - Tehsil Bamson at Tauni Devi
+    - Tehsil Nadaun
+    - Sub Tehsil Bhota
+    - Sub Tehsil Kangoo
+    - Sub Tehsil Lambloo, District Hamirpur
+  - Una
+    - ADC O/o DC Una
+    - Sub-Division, Una
+    - Sub-Division, Amb
+    - Sub-Division, Bangana
+    - Sub-Division, Haroli
+    - Sub-Division, Gagret
+    - DRO, O/o DC Una
+    - AC to DC, O/o DC Una
+    - Tehsil, Una
+    - Tehsil, Amb
+    - Tehsil, Bangana
+    - Tehsil, Haroli
+    - Tehsil, Ghanari
+    - Sub-Tehsil, Jol
+    - Sub-Tehsil, Ispur
+    - Sub-Tehsil, Bihru
+    - Sub-Tehsil, Dulehar
+    - Sub-Tehsil, Bharwain
+    - Sub-Tehsil, Gagret at Kaloh
+    - Sub-Tehsil, Mehatpur Basdehra
+  - Chamba
+    - All General Matters O/O DC Office Chamba
+    - All Administrative Matters O/O DC Office Chamba
+    - All Revenue Matters
+    - Sub Division Chamba
+    - Sub Division  Bharmour
+    - Sub Division Pangi
+    - Sub Division Churah
+    - Sub Division Bhattiyat
+    - Sub Division Dalhousie
+    - Sub Division Salooni
+    - Tehsil Chamba
+    - Tehsil Bharmour
+    - Tehsil Pangi
+    - Tehsil Churah
+    - Tehsil Dalhousie
+    - Tehsil Bhattiyat
+    - Tehsil Salooni
+    - Tehsil Sihunta
+    - Sub Tehsil Holi
+    - Sub Tehsil Bhalei
+    - Sub Tehsil Kakira
+    - Sub Tehsil Pukhari
+    - Sub Tehsil Dharbala
+  - Kinnaur
+    - DC Office District Kinnaur
+    - Sub-Division Pooh
+    - Sub-Division Kalpa
+    - Sub-Division Nichar
+    - Tehsil Pooh
+    - Tehsil Kalpa
+    - Tehsil Nichar
+    - Tehsil Moorang
+    - Tehsil Sangla
+    - Sub-Tehsil Tapri
+    - Sub-Tehsil Hangrang
+  - Lahaul & Spiti
+    - AC to DC-cum-PIO, D.C. Office, Distt. L&S at Keylong
+    - PIO-cum-Suptd. G-II, SDM Office, Lahaul at Keylong
+    - PIO-cum-Suptd. G-II, Tehsil Office, Lahaul at Keylong
+    - PIO-cum-Suptd. G-II Udaipur, SDN Office, Udaipur Distt.  Lahaul & Spiti
+    - PIO-cum-Naib Tehsildar Udaipur, Distt. L&S
+    - Additional Deputy Commissioner, Spiti at Kaza, Distt. L&S
+    - PIO-cum-Suptd. G-II, SDM Office, Spiti at Kaza
+    - PIO-cum-Suptd, G-II, Tehsil Office Spiti at Kaza
+
+</details>
+
+<details>
+  <summary><strong>Department of Advocate General</strong></summary>
+
+  - Directorate/HQ/HOD
+    - O/o the Advocate General, State of H.P.
+
+</details>
+
+<details>
+  <summary><strong>Department of Digital Technology &amp; Governance (IT)</strong></summary>
+
+  - Secretariat
+    - Digital Technology & Governance (IT) Section, H.P. Secretariat, Shimla-02
+  - Directorate/HQ/HOD
+    - Directorate of Digital Technology & Governance (IT), Mehli Shimla-13tion Technology, Shimla-13
+
+</details>
+
+<details>
+  <summary><strong>Department of Personnel</strong></summary>
+
+  - Secretariat
+    - Personnel Account Section,  H.P. Secretariat, Shimla-02
+    - Appointment –I Section, H.P. Secretariat, Shimla-02
+    - Appointment –II Section, H.P. Secretariat, Shimla-02
+    - Appointment –III Section, H.P. Secretariat, Shimla-02
+    - Appointment –IV Section, H.P. Secretariat, Shimla-02
+    - Confidential Cell, H.P. Secretariat, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Directorate for the Empowerment of SCs, OBCs, Minorities and the Specially Abled</strong></summary>
+
+  - Directorate/HQ/HOD
+    - PIO-cum-Superintendent Gr.-I, Directorate for the Empowerment of SCs, OBCs Minorities and Special abled, Kasumpti, Shimla-09
+  - District/Regional/Zone/Other
+    - District Welfare Officer, Shimla
+    - District Welfare Officer, Solan
+    - District Welfare Officer, Sirmour
+    - District Welfare Officer, Bilaspur
+    - District Welfare Officer, Mandi
+    - District Welfare Officer, Kullu
+    - District Welfare Officer, Kangra
+    - District Welfare Officer, Hamirpur
+    - District Welfare Officer, Una
+    - District Welfare Officer, Chamba
+    - District Welfare Officer, Kinnaur
+    - District Welfare Officer, Lahaul & Spiti
+
+</details>
+
+<details>
+  <summary><strong>Directorate of Energy</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Sr. Executive Engineer,  Directorate of Energy, H.P.
+
+</details>
+
+<details>
+  <summary><strong>Directorate of Recruitment</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Directorate of Recruitment, Armsdale Building,  H.P. Secretariat, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Divisional Commissioner</strong></summary>
+
+  - Divisional Commissioner, Kangra
+    - Office of Divisional Commissioner Kangra, at Dharmashala
+  - Divisional Commissioner, Mandi
+    - Superintendent Gr-I O/o Divisional Commissioner Mandi, Division Mandi
+    - Naib Tehsildar (Peshi) Divisional Commissioner, Mandi Division, Mandi
+    - Naib Tehsildar (Land Reforms) O/o Divisional Commissioner, Mandi Division, Mandi
+  - Divisional Commissioner, Shimla
+    - Superintendent, Gr.-I O/o Divisional Commissioner Shimla-171002
+    - Naib-Tehsildar(Peshi) O/o Divisional Commissioner Shimla-171002
+
+</details>
+
+<details>
+  <summary><strong>Economic and Statistics Department</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Economic & Statistics Department, HQ Shimla-09
+  - District/Regional/Zone/Other
+    - Shimla
+    - Solan
+    - Sirmour
+    - Bilaspur
+    - Mandi
+    - Kullu
+    - Kangra
+    - Hamirpur
+    - Una
+    - Chamba
+    - Kinnaur
+    - Lahaul & Spiti
+
+</details>
+
+<details>
+  <summary><strong>Election Department</strong></summary>
+
+  - Directorate/HQ/HOD
+    - State HQ. Shimla
+  - District/Regional/Zone/Other
+    - Bilaspur
+    - Chamba
+    - Hamirpur
+    - Kangra
+    - Kinaur
+    - Kullu
+    - Lahul & Spiti
+    - Mandi
+    - Shimla
+    - Sirmaur
+    - Solan
+    - Una
+
+</details>
+
+<details>
+  <summary><strong>Electrical Inspectorate</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Electrical Inspector, HP. Electrical Inspectorate, Head Office, Kasumpti, Shimla-09
+    - Assistant Electrical Inspector, H.P. Electrical Inspectorate, Head Office, Kasmupti, Shimla-09
+
+</details>
+
+<details>
+  <summary><strong>Elementary Education</strong></summary>
+
+  - Secretariat
+    - Education-C Section, H.P. Secretariat
+    - Education-D Section, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - PIO-I, Directorate of Elementary Education, H.P.
+    - PIO-II, Directorate of Elementary Education, H.P.
+  - District/Regional/Zone/Other
+    - Bilaspur
+    - Chamba
+    - Hamirpur
+    - Kinnour
+    - Kullu
+    - Kangra
+    - L.&S
+    - Mandi
+    - Shimla
+    - Solan
+    - Sirmour
+    - Una
+  - Blocks
+    - Sadar, Bilaspur
+    - Ghumarwin-I, Bilaspur
+    - Ghumarwin-II, Bilaspur,
+    - Jhandutta, Bilaspur.HP
+    - Sawarghat, Bilaspur
+    - Kiani, Chamba
+    - Chowari, Chamba
+    - Gehra, Chamba
+    - Banikhet, Chamba
+    - Salooni, Chamba
+    - Sundla, Distt. Chamba
+    - Sihunta, Chamba.
+    - Chamba, Distt Chamba
+    - Bharmour
+    - Tissa, Chamba
+    - Mehla-I, Distt Chamba
+    - Hardaspur, Chamba
+    - Pangi, Chamba
+    - Garola, Distt. Chamba
+    - Kalhal, Chamba
+    - Sujanpur, Hamirpur
+    - Bhoranj, Hamirpur
+    - Galore, Hamirpur
+    - Hamirpur, Distt Hamirpur
+    - Bijhari, Hamirpir
+    - Nadaun, Hamirpur
+    - Kalpa, Kinnaur
+    - Nichar, kinnaur
+    - Pooh, Kinnour
+    - Naggar, Kullu
+    - Kullu-1, Distt. Kullu
+    - KULLU-II, Distt. Kullu
+    - Banjar, Kullu
+    - Anni, Kullu
+    - Nirmand, Kullu
+    - Sainj, Distt Kullu
+    - Bhawarna, Kangra
+    - Palampur, Kangra
+    - Baijnath, Kangra, H.P.
+    - Rakkar, Kangra
+    - Rait, Kangra
+    - Dadasiba, Kangra
+    - Chadiar, Kangra
+    - Panchrukhi, Kangra.HP
+    - Nagrota Surian, Kangra.
+    - Jawali,Distt  Kangra HP .
+    - Raja Ka Talab   Distt Kangra HP.
+    - Fatehpur Distt Kangra HP.
+    - Indora, Distt Kangra HP
+    - Nurpur ,  Distt Kangra HP .
+    - Dehra ,  Distt kangra HP .
+    - Dharamshala Distt Kangra HP
+    - Kangra, Distt Kangra HP .
+    - Nagrota Bagwan,  Distt  Kangra HP.
+    - Lambagaon,Distt Kangra  HP .
+    - Kotla District Kangra HP .
+    - Dharmpur-1 ,   District Mandi HP .
+    - Dharmpur-II, District Mandi HP .
+    - Drang-1 District  Mandi HP .
+    - Drang-II District  Mandi HP
+    - Sunder Nagar-I, District Mandi
+    - Karsog-I, District Mandi HP .
+    - Karsog II, District Mandi HP .
+    - Chauntra-I, District Mandi HP .
+    - Chauntra-II, District Mandi HP .
+    - Seraj-I, District Mandi HP .
+    - Seraj-II, District Mandi HP .
+    - Sadar-I, District Mandi HP .
+    - Sadar-II, District Mandi HP .
+    - Balh, District Mandi HP .
+    - Saigaloo, District Mandi. HP .
+    - Chachiot-I, District Mandi HP .
+    - Chachiot-II, District Mandi HP .
+    - Rewalsar     District Mandi HP .
+    - Bagsaid      District Mandi HP .
+    - Gopalpur-I, District Mandi HP .
+    - Gopalpur-II, District Mandi HP .
+    - Sundernagar-II Distt. Mandi
+    - Aut District Mandi HP .
+    - Rewalsar     District Mandi HP .
+    - Chhohara       District  Shimla  HP
+    - Chopal        District  Shimla  HP
+    - Deha,       District  Shimla  HP
+    - Jubbal       District  Shimla  HP
+    - Kasumpti,       District  Shimla  HP
+    - Kotkhai,        District  Shimla  HP
+    - Kumarsain,       District  Shimla  HP
+    - Kupvi,       District  Shimla  HP
+    - Mashobra,      District  Shimla  HP
+    - Matiana       District  Shimla  HP
+    - Nankhari       District  Shimla  HP
+    - Nerwa,       District  Shimla  HP
+    - Rampur      District  Shimla  HP
+    - Rohru       District  Shimla HP
+    - Sarahan        District  Shimla  HP
+    - Shimla       District  Shimla  HP
+    - Suni       District  Shimla  HP
+    - Theog       District  Shimla  HP
+    - Tikkar,        District  Shimla  HP
+    - Dodrakawar,   District  Shimla  HP
+    - Ransar at Jangla       District  Shimla HP
+    - Arki ,        District  Solan HP
+    - Dhundan        District  Solan HP
+    - Dharampur  District  Solan HP
+    - Kuthar,       District  Solan HP
+    - Kandaghat        District  Solan  HP
+    - Nalagarh        District  Solan HP
+    - Ramshehar,  District   Solan  HP
+    - Patta Mahlog        District  Solan  HP
+    - Kaylong-II,        District   Lahual & Spiti   HP
+    - Kaylong-I, District   Lahual & Spiti   HP
+    - Udaipur, District Lahual & Spiti HP
+    - Kaza at Spiti, District Lahual & Spiti.HP
+    - Sarahan District Sirmour HP .
+    - Kafotta,  District  Sirmour HP .
+    - Paunta Sahib District  Sirmour HP .
+    - Sataun   District  Sirmour HP .
+    - Nahan  District Sirmour HP .
+    - Dadahu  District  Sirmour  HP .
+    - Nohradhar,  District  Sirmour, HP
+    - Surla  District Sirmour HP .
+    - Majra, District Sirmour  HP
+    - Shillai,   District  Sirmour HP .
+    - Rajgarh  District  Sirmour  HP .
+    - Narag,  District  Sirmour HP .
+    - Balras,  District Sirmour  HP .
+    - Sangrah   District  Sirmour  HP .
+    - Haroli District Una HP,
+    - Bangana, District Una HP.
+    - Gagret-1  District Una HP .
+    - Gagret- II District Una HP
+    - Amb, District Una HP
+    - Una District Una HP .
+    - Jol, District Una HP.
+    - PIO, (Elementary Education) Block Salwahan, District Mandi, H.P.
+    - Elementary Education Block Nihri, District Mandi, H.P.
+    - Education Block Thural, District Kangra
+    - Education Block Dheera, District Kangra
+    - Education Block Khundian, District Kangra
+
+</details>
+
+<details>
+  <summary><strong>Environment Science &amp; Technology</strong></summary>
+
+  - Secretariat
+    - Env. Sci. & Tech. Section, H.P. Secretariat, Shimla.
+  - Directorate/HQ/HOD
+    - Department of Environment Science & Tech. Shimla-01
+
+</details>
+
+<details>
+  <summary><strong>Estate</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Directorate of Estates, H.P. Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Excise &amp; Taxation Department</strong></summary>
+
+  - Secretariat
+    - Excise & Taxation Section, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - State Taxes and Excise (HQ) Shimla
+  - District/Regional/Zone/Other
+    - State Taxes & Excise, (South Zone) Shimla-9, H.P.
+    - State Taxes & Excise, Distt. Bilaspur, H.P.
+    - State Taxes & Excise (North Zone) Palampur H.P. Pin - 1760161
+    - State Taxes and Excise, Centre zone Mandi, Distt. Mandi, H.P.
+    - State Taxes and Excise, South Enforcement Zone Parwnoo, HP HIG10A, Sector 1A, Parwnoo-173220
+    - State Taxes and Excise, North Enforcement Zone, Palampur Nr. New Bus Stand Palampur, Himachal Pradesh Pin-176061
+    - State Taxes & Excise, Centre  Enforcement Zone, Una, H.P.
+    - State Taxes & Excise, Distt. Chamba  H.P.
+    - State Taxes & Excise, Distt Hamirpur, H.P.
+    - State Taxes & Excise, Revenue Distt. Nurpur at Jachh Distt. Kangra H.P
+    - State Taxes & Excise , Distt. Kullu, H.P.
+    - State Taxes & Excise Distt. Kinnaur & Spiti area at Reckong Peo Distt Kinnaur, H.P. Kinnaur & Spiti
+    - State Taxes & Excise, Distt. Mandi, H.P.
+    - State Taxes and Excise, , BBN Baddi, Distt. Solan H.P.
+    - State Taxes and Excise, Distt. Solan, H.P.
+    - State Taxes and Excise, Sirmour at Nahan, H.P.
+    - State Taxes and Excise, Distt. Shimla, H.P.
+    - State Taxes & Excise, Distt. Una, H.P.
+    - District Kangra (except revenue district Nurpur) State Taxes &  Excise.
+
+</details>
+
+<details>
+  <summary><strong>Finance</strong></summary>
+
+  - Secretariat
+    - Finance-A Section, H.P. Secretariat Shimla-02
+    - Finance-B Section, H.P. Secretariat Shimla-02
+    - Finance-C Section, H.P. Secretariat Shimla-02
+    - Finance-D Section, H.P. Secretariat Shimla-02
+    - Finance-E Section, H.P. Secretariat Shimla-02
+    - Finance-F Section, H.P. Secretariat Shimla-02
+    - Finance-G Section, H.P. Secretariat Shimla-02
+    - Finance-Pension Section, H.P. Secretariat Shimla-02
+    - Finance Pay Revision Section, H.P. Secretariat Shimla-02
+    - Finance-IF Section, H.P. Secretariat Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Fire Services</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Divisional Fire Officer/ Fire Prevention Officer, Fire H.Q, Shimla Chief Fire Office, Shimla
+  - District/Battalion
+    - Divisional Fire Officer, Fire Division Shimla-02
+    - Divisional Fire Office, Fire Training Centre Baldeyan.
+    - Commandant Home Guards, 1st Bn. Kinnaur.
+    - Commandant Home Guards, 2nd Bn. Shimla
+    - Commandant Home Guards 4th Bn. Nahan
+    - Commandant Home Guards 5th Bn. Bilaspur
+    - Commandant Home Guards, 6th Bn. Mandi
+    - Commandant Home Guards, 7th Bn. Kullu.
+    - Commandant Home Guards, 8th Bn. Chamba
+    - Commandant Home Guards, 9th Bn. Dharamshala
+    - Commandant Home Guards, 10th Bn. Hamirpur
+    - Commandant Home Guards 11th Bn. Solan
+    - Commandant Home Guards, 12th Bn. Una
+
+</details>
+
+<details>
+  <summary><strong>Fisheries</strong></summary>
+
+  - Secretariat
+    - Fisheries Section, H.P. Secretariat, Shimla-02
+  - Directorate/HQ/HOD
+    - Directorate of Fisheries, Bilaspur-174001
+  - District/Regional/Zone/Other
+    - Kullu
+    - Shimla & Kinnaur
+    - Mandi
+    - Kangra (Excluding Pong Reservior) & Hamirpur
+    - Pong Reservior
+    - Solan
+    - Sirmour
+    - Una
+    - Chamba
+    - District Bilaspur, H.sP.
+
+</details>
+
+<details>
+  <summary><strong>Food, Civil Supplies &amp; Consumer Affairs Department</strong></summary>
+
+  - Secretariat
+    - FCS&CA Section, H.P. Secretariat, Shimla-02
+  - Directorate/HQ/HOD
+    - Directorate of Food, Civil Supplies & Consumer Affairs, Shimla,H.P.
+  - District/Regional/Zone/Other
+    - Shimla
+    - Solan
+    - Sirmour
+    - Bilaspur
+    - Mandi
+    - Kullu
+    - Kangra
+    - Hamirpur
+    - Una
+    - Chamba
+    - Kinnaur
+    - Lahaul & Spiti
+    - Sub-Division, Spiti, HP
+    - Sub-Division, Bharmour, HP
+    - Sub-Division, Pangi, HP
+    - Sub-Division, Dodra Kawar, HP
+  - Weights & Measures
+    - Shimla & Kinnaur
+    - Solan & Sirmour
+    - Mandi, Kullu & Lahoul Spiti
+    - Bilaspur, Hamirpur & Una
+    - Kangra
+    - Directorate (HQ)
+    - Chamba
+
+</details>
+
+<details>
+  <summary><strong>Forensic Services</strong></summary>
+
+  - Directorate/HQ/HOD
+    - State FSL Junga
+  - Others
+  - District/Regional/Zone/Other
+    - RFSL, NR, Dharamshala
+    - RFSL, CR Mandi
+
+</details>
+
+<details>
+  <summary><strong>Forest</strong></summary>
+
+  - Secretariat
+    - Forest-A Section, H.P Secretariat
+    - Forest-B Section, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - Registrar /Suptd. Gr.-I,  Incharge (Establishment), O/o Pr. CCF (HoFF), Talland, Shimla
+    - Registrar / Superintendent. Gr. I,  Incharge (Accounts) Section O/o Pr. CCF (HoFF), Talland , Shimla
+    - Registrar / Suptd. Gr , I- Incharge (Management) Section O/o Pr. CCF (HoFF), Talland , Shimla
+    - Suptd. Gr , I- Incharge (CAMPA) Section O/o Pr. CCF (HoFF), Talland , Shimla
+    - Suptd. Gr , I- Incharge (IT) Section O/o Pr. CCF (HoFF), Talland , Shimla
+    - Superintendent, Gr.-I, (FCA) Section, O/o Pr. CCF (HoFF), H.P.
+  - Shimla Circle
+    - Suptd . Gr-I , Forest Circle Office Shimla
+    - Suptd. Gr-II , Rural Forest Division Shimla
+    - Suptd. Gr-II, Forest Division Rohru
+    - Suptd. Gr.II , Forest Division Chopal
+    - Suptd. Gr-II, Forest Division Theog
+    - Suptd. Gr-II, Urban Forest Division Shimla
+  - Rampur Circle
+    - Suptd. Gr.I , Forest Circle Office Rampur
+    - Suptd. Gr.II , Forest Division Rampur
+    - Suptd. Gr.II , Forest Division Kotgarh
+    - Suptd. Gr.II , Forest Division Kinnaur
+    - Suptd. Gr.II , Forest Division Anni
+  - Pr. CCF Wild Life ,HP
+    - Supdt.Gr.-I/ Incharge O/o Pr. CCF (WL) HP Talland , Shimla
+  - Bilaspur Circle
+    - Suptd. Gr.I, Forest Circle Office Bilaspur
+    - Suptd. Gr.II, Forest Division Bilaspur
+    - Suptd. Gr.II, Forest Division Kunihar
+  - Kullu Circle
+    - Suptd. Gr.I , Forest Circle office Kullu
+    - Suptd. Gr.II , Forest Division Kullu
+    - Suptd. Gr.II , Forest Division Parvati
+    - Suptd. Gr.II , Forest Division Seraj
+    - Suptd. Gr.II , Forest Division Lahaul
+  - Mandi Circle
+    - Suptd. Gr.I, Forest Circle office Mandi
+    - Suptd. Gr.II, Forest Division Mandi
+    - Supdt. Gr.II, Forest Division Jogindernagar
+    - Suptd. Gr.II, Forest Division Nachan
+    - Suptd. Gr.II, Forest Division Karsog
+    - Suptd. Gr.II, Forest Division Suket
+  - Chamba Circle
+    - Suptd. Gr.I , Forest Circle Office Chamba
+    - Suptd. Gr.II , Forest Division Chamba
+    - Suptd. Gr.II , Forest Division Dalhousie
+    - Suptd. Gr.II , Forest Division Churha
+    - Suptd. Gr.II , Forest Division Pangi
+    - Suptd. Gr.II , Forest Division Bharmour
+  - Nahan Circle
+    - Suptd. Gr.I, Forest Circle Office Nahan
+    - Suptd. Gr.II, Forest Division Nahan
+    - Suptd. Gr.II, Forest Division Rajgarh
+    - Suptd. Gr.II, Forest Division Paonta Sahib
+    - Suptd. Gr.II, Forest Division Renuka ji
+  - Solan Circle
+    - Suptd. Gr.I, Forest Circle Office Solan
+    - Suptd. Gr.II, Forest Division Solan
+    - Suptd. Gr.II, Forest Division Nalagarh
+  - Dharmshala Circle
+    - Suptd. Gr.I , Forest Circle Office Dharamshala
+    - Suptd. Gr.II , Forest Division Dharamshala
+    - Suptd. Gr.II , Forest Division Palampur
+    - Suptd. Gr.II , Forest Division Nurpur
+  - Hamirpur circle
+    - Suptd. Gr.I , Forest Circle Office Hamirpur
+    - Suptd. Gr.II , Forest Division Hamirpur
+    - Suptd. Gr.II , Forest Division Dehra
+    - Suptd. Gr.II , Forest Division Una
+  - WP & S mandi
+    - Supdt.Gr. -I / Incharge (WP&S) , Mandi DFO (HQ), O/o APCCF (WP&S) HP at mandi
+  - Research & training
+    - Supdt.Gr. -II / Incharge Forest Training School Chail
+    - Supdt.Gr. -II / Incharge Forest Training School Sundernagar
+    - Supdt.Gr.-I/II / Incharge O/o APCCF (R&T) Sundernagar
+  - KFW project
+    - Supdt.Gr. -I / Incharge , KFW Project Office DHaramshala
+  - Integrated development project (IDP)
+    - Supdt.Gr. -I / Incharge CPD Office , IDP Solan
+    - Supdt.Gr. -II / Incharge IDP Office Nahan
+    - Supdt.Gr. -II / Incharge IDP Office Solan
+    - Supdt.Gr. -II / Incharge IDP Office Shoghi , Shimla
+    - Supdt.Gr. -II / Incharge IDP Office Chowari
+    - Supdt.Gr. -II / Incharge IDP Office Kullu
+    - Supdt.Gr. -II / Incharge IDP Office Kangra
+    - Supdt.Gr. -II / Incharge IDP Office Hamirpur
+    - Supdt.Gr. -II / Incharge IDP Office Una
+    - Supdt.Gr. -II / Incharge IDP Office Mandi
+    - Supdt.Gr. -II / Incharge IDP Office Bilaspur
+  - Eco - Tourism
+    - Supdt.Gr. -II / Incharge ECO - Tourism , Mist Chamber Khalini SHimla
+  - FP & FC Bilaspur
+    - Supdt.Gr. -I / Incharge FP & FC Bilaspur
+  - CPD JICA Project
+    - Supdt.Gr. -I / Incharge JICA Totu , Shimla
+  - Publicity Division
+    - Supdt . Gr - I / Incharge  Publicity Division , Mist Chamber Khalini , Shimla
+  - GHNP Shamshi
+    - Supdt . Gr , -I / Incharge Circle Office GHNP Shamshi
+    - Suptd . Gr.-II, Forest Divsion WL Kullu
+  - Wild Life Circle (South) Shimla
+    - Suptd. Gr.II, WL Forest Division Shimla
+    - Suptd. Gr.II, WL Forest Division Spiti
+    - Suptd. Gr.II, WL Circle Office (South) Shimla
+    - Supdt. Gr - II WL Forest Division Sarahan
+  - Wild Life Circle (North) Dharamshala
+    - Suptd. Gr.II, WL Forest division Hamirpur
+    - Suptd. Gr.II, WL Forest division Chamba
+    - Suptd. Gr.II, WL IOffice North Dharamshala
+
+</details>
+
+<details>
+  <summary><strong>General Administration (GAD)</strong></summary>
+
+  - Secretariat
+    - GAD-A Section , H.P. Secretariat Shimla-171002
+    - GAD-B Section, H.P. Secretariat Shimla-02
+    - GAD-C Section, H.P. Secretariat, Shimla-02
+    - GAD-D Section, H.P. Secretariat, Shimla-02
+    - GAD-E Section, H.P. Secretariat, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Governor Secretariat</strong></summary>
+
+  - Secretariat
+    - Governor's Secretariat, Himachal Pradesh, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>H.P. Electricity Regulatory Commission</strong></summary>
+
+  - Directorate/HQ/HOD
+    - PIO-H.P. Electricity Regulatory Commission
+
+</details>
+
+<details>
+  <summary><strong>H.P. Gauseva Aayog</strong></summary>
+
+  - Directorate/HQ/HOD
+    - HP Gauseva Aayog, Shimla-01
+
+</details>
+
+<details>
+  <summary><strong>H.P. Infrastructure Development Board</strong></summary>
+
+  - Directorate/HQ/HOD
+    - PIO, H.P. Infrastructure Development Board, New Himrus Building, Shimla Circular Road Shimla-171001
+
+</details>
+
+<details>
+  <summary><strong>H.P. Judicial Academy Shimla</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. Judicial Academy,  Shimla-14
+
+</details>
+
+<details>
+  <summary><strong>H.P. Mahila Vikas Nigam</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. Mahila Vikas Nigam, Kalyan Bhawan Near Mohan Park Solan 173212
+
+</details>
+
+<details>
+  <summary><strong>H.P. Minorities Finance &amp; Development Corporation</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Heal Office, H.P. Minorities Finance & Development Corporation
+
+</details>
+
+<details>
+  <summary><strong>H.P. Police Department</strong></summary>
+
+  - PHQ
+    - Police Headquarters Shimla-2
+  - AP&T
+    - ADGP/AP&T Office
+  - CID
+    - CID
+  - C&TS
+    - Directorate of Communication & Technical Services HP, Shimla-2
+  - TTR
+    - TT & R
+  - NR D/Shala
+    - o/o the IGP NR, D/shala
+  - CR Mandi
+    - O/O the DIG CR, Mandi
+  - SR Shimla
+    - o/o the IGP, SR, Shimla-2
+  - PTC
+    - O/o the IGP/HPPRC Daroh Teh Palampur, Distt. Kangra, H.P.
+  - HPIPS
+    - O/o the IGP/HPPEC Daroh Teh. Palampur, Distt. Kangra, H.P.
+  - Kinnaur
+    - SP Office Kinnaur, Police Stations Reckong Peo, Pooh,Moorang, Police Post Kalpa, Temporary PP Pangi, PP Yangthang
+    - Police Stations Bhawanagar, Tapri, Sangla Police Post Nichar, Katgaon, Karcham
+  - Shimla
+    - SP Office Shimla, PS Sadar Shimla, PP Lakkar Bazar, PS West, PP Jatog, PP Summerhill, PP Shoghi, PS Sunni, PP Jalog, PS FMPS, PS New Shimla, PS East, PP Kasumpti, PS Dhalli, PP Junga, PP Sanjauli
+    - PS Theog, PP Fagu
+
+</details>
+
+<details>
+  <summary><strong>PS Kotkhai</strong></summary>
+
+  - (No entries)
+
+</details>
+
+<details>
+  <summary><strong>PS Deha</strong></summary>
+
+  - PS Rampur, PP City Rampur, PP Taklech
+
+</details>
+
+<details>
+  <summary><strong>PS Kumar Sain PP Narkanda, PP Sainj, PS Nankhari</strong></summary>
+
+  - (No entries)
+
+</details>
+
+<details>
+  <summary><strong>PS Jhakri PP Jeori, PP Sarahan</strong></summary>
+
+  - PS Rohru, PP Tikkar, PP Khadrala
+
+</details>
+
+<details>
+  <summary><strong>PS Jubbal</strong></summary>
+
+  - (No entries)
+
+</details>
+
+<details>
+  <summary><strong>PS Chiggaon, PP Jangla, PP Dodra Kawar</strong></summary>
+
+  - PS Chopal
+
+</details>
+
+<details>
+  <summary><strong>PS Nerwa</strong></summary>
+
+  - (No entries)
+
+</details>
+
+<details>
+  <summary><strong>PS Kupvi</strong></summary>
+
+  - Solan
+    - SP Office Solan, PS Kandaghat, PS Sadar Solan, PS Women Solan, PS Kunihar
+    - PS Darlaghat
+
+</details>
+
+<details>
+  <summary><strong>PS Bagga</strong></summary>
+
+  - (No entries)
+
+</details>
+
+<details>
+  <summary><strong>PS Arki</strong></summary>
+
+  - PS Parwanoo
+
+</details>
+
+<details>
+  <summary><strong>PS Dharampur</strong></summary>
+
+  - (No entries)
+
+</details>
+
+<details>
+  <summary><strong>PS Kasauli</strong></summary>
+
+  - Sirmour
+    - SP Office Sirmour at Nahan
+    - SDPO Paonta Sahib
+    - SDPO Rajgarh
+    - SDPO Sangrah
+  - Bilaspur
+    - SP Office Bilaspur, PSs Sadar Bilaspur, Barmana, Jhandutta, Women Police Station Bilaspur
+    - PS- Bharari, PS Ghumarwin PS Talai
+    - PSs Swarghat, Kot-Kehloor, Police Posts Gwalthai,  Naina Devi Ji.
+  - Mandi
+    - SP Office Mandi, Police Station, Sadar Mandi, Gohar, Aur, Balh & Women Police Station Bhuili Mandi
+    - Police Station Sunder Nagar &BSL Colony.
+    - PSs Sarkaghat, Dharsmpur  & Hatli
+    - PSs Karsog & Janjehali
+    - Police Station Padhar & Joginder Nagar
+  - Kullu
+    - SP Office Kullu, Police Station Sadar Kullu, Bhunter and WPS Kullu
+    - PS Manali & Patlikuhal.
+    - PSs Banjar & Sainj
+    - PSs Anni,  Nirmand & Brow
+  - Kangra
+    - SP Office Kangra at Dharamshala, PS Dharamshala, PP Yol, Police Picket Chamunda, PS Mcleodganj, PS Shahpur, PP Darini, Women PS Dharmashala, Police Line Dharamshala
+    - PS Kangra, PP Tanda, PP Lanj
+
+</details>
+
+<details>
+  <summary><strong>PS Nagrota Bagwan, PP Baroh</strong></summary>
+
+  - (No entries)
+
+</details>
+
+<details>
+  <summary><strong>PS Gaggal</strong></summary>
+
+  - PS Palampur
+
+</details>
+
+<details>
+  <summary><strong>PS Bhawarna, PP Dheera, PP Thural</strong></summary>
+
+  - (No entries)
+
+</details>
+
+<details>
+  <summary><strong>PS Panchrukhi</strong></summary>
+
+  - PS Baijnath, PPs Chadhiar, Bir, Multhan
+
+</details>
+
+<details>
+  <summary><strong>PS Lambagaon, PP Alampur</strong></summary>
+
+  - PPs Sadwan,Gangath,Kandwal, Rehan  PS Dhangupeer PS Thakurdwara
+  - PPs Nagrota Surian, Kotla  PP Rey
+  - Hamirpur
+    - PSs Hamirpur,Nadaun, Sujanpur & W/PS- Hamirpur H.P
+    - PSs Barsar,  Bhoranj
+  - Una
+    - S.P Office Una, Police Station Una, PS Bangana, Police Post City Una, PP Mehatpur, PP Santokhgarh, PP Jol
+    - SDPO Office Amb, PSs Amb, Gagret, Chintpurni, PP Daulatpur
+    - SDPO office Haroli, PS Haroli, PP Pandoga, PPTahliwal Ps Women.
+  - Baddi
+    - SDPO Baddi( PSs Baddi, Barotiwala & WPS Baddi)
+    - SDPO Nalagarh, PSs Nalagarh & Rameshehar
+  - Lahaul & Spiti
+    - SP Office Lahaul & Spiti, PSs  Keylong Udipur, Kaza, PPs Jahlman, Koksar, PAC Tandi, CP Sumdo
+  - Chamba
+    - S.P Office Chamba, PS Sadar Chamba, PS Bharmour, Ps Pangi, Women PS Chamba, PP City, Sultanpur, Drada, Holi, Gehra, Dharwas, Purthi, TTR Chamba & PAR Khajiar
+    - PS Dalhousie, Khairi, Chowari, PP Chohra Banikhet, Behloon, City Dhalousie, Bakloh & Sihunta, TTR Dalhousie TCP Tunnuhatti & Lahru
+    - PS Tissa, PS Kihar, PP Nakrod, Saghani, Salooni, Surgani & PAR Telka
+    - O/o Sub Divisional Police Officer (SDPO ) Chowari, District Chamba
+  - 1st Bn. Junga,
+    - 1st HPAP, Junga, Shimla
+  - 1st IRBn., Bangarh
+    - 1st IRBn. Bangarh
+  - 2nd IRBn., Sakoh
+    - 2nd  IRBn. Sakoh
+  - 3rd IRBn., Pandoh
+    - 3rd IRBn. Pandoh Battalion Area
+  - 4th.IRBn., Jangal Beri
+    - 4th IRBn. Jangalberi Hamirpur
+  - 5th IRBn., Bassi
+    - 5th IRBn. (Mahila) Bassi
+  - 6th IRBn. Dhaula kuana at Sirmour
+    - 6th IRBn. IRBn, Dhaula Kuana at Sirmour
+  - Police District Nurpur
+    - SP Office Nurpur, PS Nurpur,  Police District Nurpur, Kangra, H.P.
+    - PS Fatehpur, PS Jawali, Police District Nurpur, Kangra H.P.
+    - O/o SDPO Nurpur and Police Station Rehan,   Police Distt. Nurpur, Distt. Kangra. HP
+    - SDPO Police Station Indora, Police Station (PS) Damtal, Police District Nurpur, District Kangra
+  - Police District Dehra
+    - SP Office Dehra, PS Dehra, PS Haripur, PPs Ranital
+    - PS Jawalamukhi, PS Rakkar, PS Khundian
+    - SDPO Office Dadasiba, Police Station Sansarpur Terrace, Police Station Dadasiba, Police Station Moin, Police District Dehra, Kangra, H.P.
+
+</details>
+
+<details>
+  <summary><strong>H.P. Public Service Commission</strong></summary>
+
+  - Directorate/HQ/HOD
+    - PIO H.P. Public Service Commission, Shimla-171002
+
+</details>
+
+<details>
+  <summary><strong>H.P. Rajya Chayan Aayog, Hamirpur</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Superintendent, Gr.II, H.P. Rajya Chayan Aayog, Hamirpur
+
+</details>
+
+<details>
+  <summary><strong>H.P. Revenue Training Institute, Joginder Nagar</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. Revenue Training Institute, Joginder Nagar, District Mandi
+
+</details>
+
+<details>
+  <summary><strong>H.P. State Agricultural Marketing Board</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Board Headquarter, H.P. State Agriculture Marketing Board, Khalini, Shimla-02
+  - District/Regional/Zone/Other
+    - APMC District Shimla & Kinnaur
+    - APMC District Solan
+    - APMC District Kullu & lahaul Spiti
+    - APMC District Mandi
+    - APMC District Kangra
+    - APMC District Una
+    - APMC District Hamirpur
+    - APMC District Bilaspur
+    - APMC District Sirmour
+    - APMC District Chamba
+
+</details>
+
+<details>
+  <summary><strong>H.P. State Consumer Dispute Redressal Commission</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. State Consumer Disputes Redressal Commission, Head Office, Shimla-09
+  - District/Regional/Zone/Other
+    - Shimla, Kinnaur and Sirmaur
+    - Mandi, Kullu, and Lahaul Spiti
+    - Kangra Chamba and Solan
+    - Una, Bilaspur and Hamirpur
+
+</details>
+
+<details>
+  <summary><strong>H.P. State Cooperative Wool Procurement and Marketing Federation Ltd</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. State Cooperative Wool Procurement and Marketing Federation limited, Kasmupti, Shimla-09
+
+</details>
+
+<details>
+  <summary><strong>H.P. State Council for Child Welfare</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Head Office, H.P. State Council for Child Welfare, Craig Garden Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>H.P. State Handicrafts &amp; Handloom Corporation Limited</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. state Hnadloom Corporation Ltd. S.D.A Complex, Kasmupti, Shimla-09
+  - District/Regional/Zone/Other
+    - KINNAUR
+    - Shimla/Solan
+    - Bilaspur
+    - Mandi
+    - Kullu
+    - Kangra
+    - Chamba
+    - SIRMOUR
+    - Himachal Emporium, New Delhi
+
+</details>
+
+<details>
+  <summary><strong>H.P. Tourism Development Corporation</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Project Division, Head Office, Shimla
+  - Others
+    - Hotel Holiday Home, Shimla Complex
+    - The Lakeview Aquarium/Swarghav Rewalsar & Trekker Hotel Janjehali
+    - Peterhof/Goofa Aashiana Shimla
+    - Kullu-Manali Complex
+    - The Tea Bud/The Neugal, The Uhl, The Yatri Niwas Chamundaji
+    - Himachal Bhawan, Chandigarh, Mkt Office CHD, Hotel Shiwalik Parwanoo
+    - Transport wing Ghora Chowki Shimla-5
+    - Rohru Ramjpur Complex, Rampur
+    - Chamba-Dalhousie, Nurpur Complex
+    - Delhi Complex
+    - Dharamshala Complex
+    - Hotel Jawalaji/Hotel Hamir/The Chintpurni Heights & Cafe Sombhadre
+    - Hotel Chail Palace/Water Park Café Sadhupool
+    - Barog Complex/Paonta – Renuka, Kasauli
+    - Accounts Division, Head Office, Shimla
+    - H.P. Sectt Canteen, Administration, Law, Marketifngs & Operations Division, Head Office, Shimla and Shimla, Mumbai, Dhennai & Ahndabad Marketing Office
+
+</details>
+
+<details>
+  <summary><strong>H.P. Vidhan Sabha</strong></summary>
+
+  - Secretariat
+    - H.P. Vidhan Sabha, Shimla-04
+
+</details>
+
+<details>
+  <summary><strong>Health &amp; Family Welfare</strong></summary>
+
+  - Secretariat
+    - Health –A Section, H.P. Secretariat, Shimla-02
+    - Health –B Section, H.P. Secretariat, Shimla-02
+    - Health –C Section, H.P. Secretariat, Shimla-02
+    - Health –D Section, H.P. Secretariat, Shimla-02
+  - Directorate/HQ/HOD
+    - Directorate H&FW, Shimla
+  - District/Regional/Zone/Other
+    - O/o CMO Shimla
+    - O/o CMO Bilaspur
+    - O/o CMO Chamba
+    - O/o CMO Hamirpur
+    - O/o Chief Medical Officer (CMO) Kangra, District Kangra, (H.P.)
+    - O/o CMO Kinnaur
+    - O/o CMO Kullu
+    - O/o CMO Una
+    - O/o CMO Mandi.
+    - O/o Chief Medical Officer (CMO) Nahan, District Sirmour, H.P. 173001
+    - O/o CMO Solan
+    - O/o CMO Lahaul & Spiti
+    - Deen Dayal Upadhayay (DDU) Zonal Hospital Shimla
+    - M.S. Mental Hospital
+    - Regional Hospital Bilaspur, District Bilaspur
+    - Health Block Ghumarwin , District Bilaspur
+    - Health Block Markand , District Bilaspur
+    - Health Block Jhandutta , District Bilaspur
+    - Shri Naina Devi Block, District Bilaspur
+    - Block Mashobra, District Shimla
+    - Block Matiana, District Shimla
+    - Block Kotkhai, District Shimla
+    - Block Nankhari, District Shimla
+    - Block Tikkar, District Shimla
+    - Bock Chirgaon,District Shimla
+    - Block Nerwa, District Shimla
+    - Block Sunni, District Shimla
+    - Block Rampur, District Shimla
+    - CH Theog, District Shimla
+    - CH Jubbal, District Shimla
+    - Regional Hospital, Una
+    - Health Block Thanakalam, District Una
+    - Civil Hospital Bangan, District Una
+    - Health Block Gagret, District Una (except CH Gagret)
+    - Civil Hospital Gagret, District Una
+    - Health Block Haroli (except CH Haroli) District Una
+    - Civil Hospital Haroli, District Una
+    - Health Block Basdehra, District Una
+    - Health Block Amb (except CHs) District Una
+    - Civil Hospital, Amb, District Una
+    - Civil Hospital Chintpurni, District Una
+    - Health Block Naggar, District Kullu
+    - Health Block Jari, District Kullu
+    - Health Block Banjar, District Kullu
+    - Health Block Anni, District Kullu
+    - Health Block Nirmand, District Kullu
+    - O/o Medical Superintendent & Regional Hospital Kullu
+    - Health Block Sujanpur Tira, District Hamirpur
+    - Health Block Barsar, Distric Hamirpur
+    - Health Block Galore, District Hamirpur
+    - Health Block Tauni Devi, District Hamirpur
+    - Health Block Bhoranj, District Hamirpur
+    - Health Block Nadaun, District Hamirpur
+    - Health Block Bharmour, District Chamba
+    - Health Block Choori, District Chamba
+    - Health Block Pukhri, District Chamba
+    - Health Block Kihar, District Chamba
+    - Health Block Tissa, District Chamba
+    - Health Block Killar, District Chamba
+    - Health Block Samote, District Chamba
+    - Civil Hospital Dalhousie, District Chamba
+    - Civil Hospital Chowari, District Chamba
+    - Health Block Nurpur, District Kangra
+    - Health Block Thural, District Kangra
+    - Health Block Bhawarna, District Kangra
+    - Health Block Gopalpur, District Kangra
+    - Health Block Nagrota Bagwan, District Kangra
+    - Health Block Dadasiba, District Kangra
+    - Health Block Shahpur, District Kangra
+    - Health Block Tiara, District Kangra
+    - Health Block Jawalamukhi, District Kangra
+    - Healh Block Indora, District Kangra
+    - Health Block Nagrota Surian, District Kangra
+    - Health Block Fatehpur, District Kangra
+    - Civil Hospital Kangra, District Kangra
+    - Civil Hospital Baijnath, District Kangra
+    - Civil Hospital Dehra, District Kangra
+    - Civil Hospital Nurpur, District Kangra
+    - Civil Hospital Sunder Nagar, District Mandi
+    - Civil Hospital Sarkaghat, District Mandi
+    - Civil Hospital Joginder Nagar, District Mandi
+    - Health Block Sandhole, District Mandi
+    - Health Block Ladhbharol, District Mandi
+    - Health Block Kataula, District Mandi
+    - Health Block Karsog, District Mandi
+    - Health Block Bagsaid, District Mandi
+    - Health Block Baldwara, District Mandi
+    - Health Block Padhar, District Mandi
+    - Health Block Rohanda, District Mandi
+    - Health Block Kotli, District Mandi
+    - Health Block Ratt, District Mandi
+    - Health Block Janjheli,District Mandi
+    - O/o Medical Superintendent NSCB Zonal Hospital Mandi District Mandi
+    - Medical Block Arki (except Civil Hospital Arki and Civil Hospital Kunihar)
+    - Civil Hospital Arki, District Solan
+    - Medical Block Chandi, District Solan
+    - Medical Block Dharampur, District Solan
+    - Medical Block Nalagarh, (except Civil Hospital Baddi) District Solan
+    - Civil Hospital Baddi, District Solan
+    - Medical Block Syri, District Solan
+    - Civil Hospital Kandaghat, District Solan
+    - Civil Hospital Chail, District Solan
+    - Zonal Leprosy Hospital Lohanji Solan, District Solan
+    - TBS Hospital Dharampur, District Solan
+    - Health Block Nichar, District Kinnaur
+    - Health Block Sangla, District Kinnaur
+    - Health Block Pooh, District Kinnaur
+    - O/o Block Medical Officer, Kazza District  Lahaul Spiti at Kaza/ Recong Peo District Kinnaur
+    - Health Block Godhla, District Lahaul Spiti
+    - Health Block Dhagera, District Sirmour
+    - Health Block  Rajgarh, District Sirmour
+    - Health Block Shillai, District Sirmour
+    - Health Block Sangrah, District Sirmour
+    - Health Block Pachhad, District Sirmour
+    - Health Block Rajpur, District Sirmour
+    - Health Block Kumarsain
+    - Civil Hospital Sarahan, District Shimla
+    - O/o Medical Superintendent, Regional Hospital Solan
+    - Health Block Mahakal, District Kangra, H.PL.
+    - Civil Hospital Garli, District Kangra, H.P.
+    - Zonal Hospital Dharamshala , Distirct Kangra , H.P
+    - Civil Hospital Palampur(Kangra)
+
+</details>
+
+<details>
+  <summary><strong>Health Safety &amp; Regulations</strong></summary>
+
+  - Directorate/HQ/HOD
+    - O/o Directorate of Health Safety & Regulation, H.P. Shimla-02
+  - District/Regional/Zone/Other
+    - Deputy Drug Controller, O/o Drug Controller Baddi [Drug related matters, O/o State Drug Controller Baddi.]
+    - ADC Nahan, O/o CMO Sirmour at Nahan, District Sirmour, H.P. [Drug related matters, Distt. Sirmour Shimla Kinnaur & Solan]
+    - ADC Dharamshala O/o CMO Kangra at Dharamshala, District Kangra H.P. [Drug related matters, Distt. Kangra Chamba and Una.] Hamirpur and Una
+    - Medical Superintendent, ESI Hospital Parwanoo, Distt. Solan
+    - Sr.Medical Officer Incharge, ESI Dispensary Baddi at Bhud Distt. Solan HP
+    - Sr. Medical Officer Incharge, ESI  Dispensary Barotiwala
+    - Medical Officer Incharge, ESI Dispensary Chambaghat Solan HP
+    - Sr. Medical Officer Incharge, ESI  Dispensary Nalagarh Solan HP
+    - Medical Officer Incharge, ESI Dispensary Darlaghat Solan HP
+    - Medical Officer Incharge, ESI Dispensary Jabli Solan HP
+    - Medical Officer Incharge, ESI Dispensary Kasauli, Adhat Bazar Kasauli Distt. SoIan-173204 HP
+    - Medical Officer Incharge ESI Dispensary Mehatpur Distt. Una
+    - Medical Officer Incharge, ESI Dispensary Tahliwal Distt. Una
+    - Sr.Medical Officer Incharge, ESI Dispensary Gagret Distt. Una
+    - Medical Officer Incharge, ESI  Dispensary  Kala Amb Distt. Sirmour HP.
+    - Medical  Officer Incharge, ESI Dispensary Surajpur Paonta Sahib Distt. Sirmour HP.
+    - Medical Officer Incharge, ESI Dispensary Gondpur Paonta Sahib Distt. Sirmour HP
+    - Medical Officer Incharge, ESl Dispensary Shimla Distt. Shimla HP
+    - Medical  Officer Incharge, ESI Dispensary Shoghi Distt. Shimla HP- 171219
+    - Medical Officer Incharge, [ESI related matters, ESI Dispensary Pajgain]
+    - Medical Officer Incharge, ESI Dispensary Sansarpur Terrace Distt. Kangra HP- 176501
+    - ADC Mandi, O/o CMO Mandi, District Mandi [Drug related matters. Distt Mandi, Kullu, Lahaul & Spiti,Hamirpur, and Bilaspur]
+    - Assistant Commissioner (Food  Safety) O/o Directorate of  Health  Safety & Regulation H.P. Shimla-2 [ Food related matters, Head Quarter & Municipal Corporation Shimla]
+    - Assistant Commissioner (Food Safety) O/o  Chief Medical   Officer Bilaspur
+    - Assistant Commissioner (Food Safety) O/o Chief Medical   Officer Chamba
+    - Assistant Commissioner (Food Safety) O/o Chief Medical Officer Hamirpur
+    - Assistant Commissioner (Food Safety) O/o Chief  Medical Officer Kangra
+    - Assistant Commissioner (Food Safety)  O/o Chief Medical Officer Kullu
+    - Assistant Commissioner (Food Safety) O/o Chief Medical Officer Mandi
+    - Assistant Commissioner (Food Safety) O/o Chief Medical Officer Shimla
+    - Assistant Commissioner  (Food Safety) O/o Chief Medical   Officer Sirmaur
+    - Assistant Commissioner (Food Safety) O/o Chief Medical Officer Una
+    - Assistant Commissioner (Food Safery) O/O Commissioner M.C. Mandi hallsamkhetar ward   no. 11 175001
+    - Assistant Commissioner (Food  Safety) Municipal Corporation M.C.Solan
+    - Assistant Commissioner (Food  Safety) Municipal Corporation Dharamshala Distt. Kangra
+    - Incharge Composite Testing Laboratory Kandaghat, Distt Solan
+    - Assistant Commissioner (Food Safety) O/o Chief Medical Officer  Solan  ( Food related matters,  District Solan Except MC Solan )
+
+</details>
+
+<details>
+  <summary><strong>Higher Education</strong></summary>
+
+  - Secretariat
+    - Education-A Section, H.P. Secretariat.
+    - Education-B Section, H.P. Secretariat.
+  - Directorate/HQ/HOD
+    - Diretorate of Higher Education, Shimla, HP
+  - Deputy Directors in District
+    - O/O Deputy Director Higher Education Bilaspur, HP
+    - O/O Deputy Director Higher Education Chamba, HP
+    - O/O Deputy Director Higher Education Hamiarpur, HP
+    - O/O Deputy Director Higher Education Kangra at Dharamshala, HP
+    - O/O Deputy Director Higher Education Kinnaur at Reckongpeo,
+    - O/O Deputy Director Higher Education Kullu, HP
+    - O/O Deputy Director Higher Education Lahaul-Spiti at Keylong, HP
+    - O/O Deputy Director Higher Education Lahaul-Spiti at Kaaza, HP
+    - O/O Deputy Director Higher Education Mandi, HP
+    - O/O Deputy Director Higher Education Shimla, HP
+    - O/O Deputy Director Higher Education Sirmour at Nahan,
+    - O/O Deputy Director Higher Education Solan, HP
+    - O/O Deputy Director Higher Education Una, HP
+  - All Schools of District Chamba
+    - GSSS Ather & u/c School. Distt. Chamba
+    - GSSS Ail Distt. Chamba
+    - GSSS Aura & u/c School. Distt. Chamba
+    - GSSS Awanh & u/c School. Distt. Chamba
+    - GSSS Baat & u/c School. Distt. Chamba
+    - GSSS Bagdhar & u/c School. Distt. Chamba
+    - GSSS Baggi & u/c School. Distt. Chamba
+    - GSSS Bhageigarh, & u/c School. Distt. Chamba
+    - GSSS Bairagarh & u/c School. Distt. Chamba
+    - GSSS Bakani & u/c School. Distt. Chamba
+    - GSSS Balera ,Suaglu Distt. Chamba
+    - GSSS Baneta Distt. Chamba
+    - GSSS Banikhet& u/c School Distt. Chamba
+    - GSSS Barour & u/c School Distt. Chamba
+    - GSSS Bathri ,& u/c School Distt. Chamba
+    - GSSS Batot & u/c School Distt. Chamba
+    - GSSS Bajotra , Sagoti u/c school Distt. Chamba
+    - GSSS Bhalei, & u/c School Distt. Chamba
+    - GSSS Bhandal & u/c School Distt. Chamba
+    - GSSS Bharmour (G),& u/c School Distt. Chamba
+    - GSSS Bharmour (B), & u/c School Distt. Chamba
+    - GSSS Bhunad, Bhalogi u/c school, Distt. Chamba
+    - GSSS Bounderi,& u/c School Distt. Chamba
+    - GSSS Brehi Distt. Chamba
+    - GSSS Chakloo & u/c School Distt. Chamba
+    - GSSS(B) Chamba & u/c School Distt. Chamba
+    - GSSS(Girls) Chamba, & u/c School Distt. Chamba
+    - GSSS Chandi & u/c School Distt. Chamba
+    - GSSS Chaned & u/c School Distt. Chamba
+    - GSSS Chanju & u/c School Distt. Chamba
+    - GSSS Chanhouta Distt. Chamba
+    - GSSS Charda & u/c School Distt. Chamba
+    - GSSS Cheelbangla Distt. Chamba
+    - GSSS Chhatrari Distt. Chamba
+    - GSSS Chilli Distt. Chamba
+    - GSSS Chobia, Serkaw u/c school, Distt. Chamba
+    - Govt. High School Chhananu, P.O. Aura, Tehsil Salooni,  Distt. Chamba-176308
+    - GSSS Chowari & u/c School. Distt. Chamba
+    - GSSS chuhan & u/c School.Distt. Chamba
+    - GSSS Dadriara & u/c School Distt. Chamba
+    - GSSS Dalhousie.( NSCBM-G(M) Sr. Sec. School Dalhousie) Distt. Chamba
+    - GSSS Devikothi & u/c school, Distt. Chamba
+    - GSSS Dharwas(Pangi),& u/c School. Distt. Chamba
+    - GSSS Dhullara & u/c School. Distt. Chamba
+    - GSSS Dhulada Distt. Chamba
+    - GSSS Diur & u/c School  Distt. Chamba
+    - GSSS Dugli  Distt. Chamba
+    - GSSS Durgethi  Distt. Chamba
+    - GSSS Gagahar  Distt. Chamba
+    - GSSS Gagla  Distt. Chamba
+    - GSSS Garohan  Distt. Chamba
+    - GSSS Garola & u/c School  Distt. Chamba
+    - GSSS Ganed & u/c School  Distt. Chamba
+    - GSSS Garnota  Distt. Chamba
+    - GSSSS Gehra & u/c School  Distt. Chamba
+    - GSSS Ghatasni  Distt. Chamba
+    - GSSS Guniyala & u/c School  Distt. Chamba
+    - GSSS Gola  Distt. Chamba
+    - GSSS Guwan & u/c School Distt. Chamba
+    - GSSS Hatli & u/c School  Distt. Chamba
+    - GSSS Himgiri & u/c School Distt. Chamba
+    - GSSS Hobar & u/c School Distt. Chamba
+    - GSSS Holi & u/c School Distt. Chamba
+    - GSSS Jadera & u/c School Distt. Chamba
+    - GSSS Jassourgarh & u/c School Distt. Chamba
+    - GSSS Jhajjakothi & u/c School Distt. Chamba
+    - GSSS Kakira & u/c School Distt. Chamba
+    - GSSS Kalhel & u/c School Distt. Chamba
+    - GSSS Karian & u/c School Distt. Chamba
+    - GSSS karyuni Distt. Chamba
+    - GSSS Khajjiar & u/c School Distt. Chamba
+    - GSSS Khani & u/c School Distt. Chamba
+    - GSSS khargat & u/c School Distt. Chamba
+    - GSSS Kiani & u/c School Distt. Chamba
+    - GSSS Kihar & u/c School Distt. Chamba
+    - GSSS Killar & u/c School Distt. Chamba
+    - GSSS kiri & u/c School Distt. Chamba
+    - GSSS Kohal & u/c School Distt. Chamba
+    - GSSS Kolhari & u/c School.  Distt. Chamba
+    - GSSS Kolka & u/c School Distt. Chamba
+    - GSSS Kumharka & u/c School Distt. Chamba
+    - GSSS Kunra & u/c School Distt. Chamba
+    - GSSS Kuther & u/c School, P.O. Masroond, Tehsil &  Distt. Chamba-176319
+    - Govt. High School Kuther, P.O. Gehra, Tehsil &  Distt. Chamba-176324
+    - GSSS Ladda Distt. Chamba
+    - GSSS Lahra & u/c School Distt. Chamba
+    - GSSS Ligga & u/c School Distt. Chamba
+    - GSSS Lohtikri & u/c School Distt. Chamba
+    - GSSS Luddu & u/c School Distt. Chamba
+    - GSSS Lylh & u/c School Distt. Chamba
+    - GSSS Mail & u/c School Distt. Chamba
+    - GSSS Malal & u/c School Distt. Chamba
+    - GSSS Mandha & u/c School Distt. Chamba
+    - GSSS Mangla & u/c School Distt. Chamba
+    - GSSS Mangli & u/c School Distt. Chamba
+    - GSSS Manhuta & u/c School Distt. Chamba
+    - GSSS Manjeer & u/c School Distt. Chamba
+    - GSSS Masroond & u/c School Distt. Chamba
+    - GSSS Mehla & u/c School Distt. Chamba
+    - GSSS Morthu Distt. Chamba
+    - GSSS Mouwa Distt. Chamba
+    - GSSS Nadal & u/c School Distt. Chamba
+    - GSSS Nagali Distt. Chamba
+    - GSSS Nainikhad & u/c School Distt. Chamba
+    - GSSS Pajja & u/c School  Distt. Chamba
+    - GSSS Parchore & u/c School  Distt. Chamba
+    - GSSS Parihar & u/c School  Distt. Chamba
+    - GSSS Parotha & u/c School  Distt. Chamba
+    - GSSS Poolan  Distt. Chamba
+    - GSSS Pukhri & u/c School  Distt. Chamba
+    - GSSS Purthi & u/c School  Distt. Chamba
+    - GSSS Rakhed  Distt. Chamba
+    - GSSS Railla & u/c School  Distt. Chamba
+    - GSSS Raipur & u/c School  Distt. Chamba
+    - GSSS Rajnagar & u/c School  Distt. Chamba
+    - GSSS Randoh  Distt. Chamba
+    - GSSS Rei  Distt. Chamba
+    - GSSS Ranukothi & u/c School  Distt. Chamba
+    - GSSS Sach & u/c School. Distt. Chamba
+    - GSSS Sach (Pangi) & u/c School Distt. Chamba
+    - GSSS Sahla & u/c School Distt. Chamba
+    - GSSS Sahoo & u/c School Distt. Chamba
+    - GSSS Seikothi & u/c School Distt. Chamba
+    - GSSS Salooni & u/c School Distt. Chamba
+    - GSSS Samleu Distt. Chamba
+    - GSSS Samot & u/c School Distt. Chamba
+    - GSSS Samra Distt. Chamba
+    - GSSS Sandhi & u/c School Distt. Chamba
+    - GSSS Sanghani & u/c School Distt. Chamba
+    - GSSS Sanwal Distt. Chamba
+    - GSSS Sarol & u/c School Distt. Chamba
+    - GSSS Sechunala Distt. Chamba
+    - GSSS Sherpur & u/c School Distt. Chamba
+    - GSSS Sihunta & u/c School Distt. Chamba
+    - GSSS Sillagharat & u/c School Distt. Chamba
+    - GSSS Sural & u/c School Distt. Chamba
+    - GSSS Simni Distt. Chamba
+    - GSSS Sirkund & u/c School Distt. Chamba
+    - GSSS Sunara & u/c School Distt. Chamba
+    - GSSS Sundla & u/c School Distt. Chamba
+    - GSSS Telka & u/c School Distt. Chamba
+    - GSSS Thalli Distt. Chamba
+    - GSSS Thanei & u/c School Distt. Chamba
+    - GSSS Thulel Distt. Chamba
+    - GSSS Tikroo Distt. Chamba
+    - GSSS Tissa & u/c School Distt. Chamba
+    - GSSS Tundi & u/c School Distt. Chamba
+    - GSSS Udaipur & u/c School Distt. Chamba
+    - GSSS Ullansa & u/c School Distt. Chamba
+    - GSSS Bhariankothi,& u/c School Distt. Chamba
+    - GSSS Dand, Distt. Chamba
+    - GSSS Khushnagri, Distt. Chamba
+    - GSSS Hillor Distt. Chamba
+    - GHS Annehar Distt. Chamba
+    - GSSS Badgran Distt. Chamba
+    - GHS Bahi ka Bag Distt. Chamba
+    - GHS Bailly Distt. Chamba
+    - GSSS Banjwar Distt. Chamba
+    - GHS Bandla Distt. Chamba
+    - GHS Balera Distt. Chamba
+    - GHS Badroh Distt. Chamba
+    - GHS Bahandar Distt. Chamba
+    - GSSS Bharada Distt. Chamba
+    - GHS Bharari Distt. Chamba
+    - GHS Bhadela Distt. Chamba
+    - GHS Bhatka Distt. Chamba
+    - GHS Chakoli Distt. Chamba
+    - GHS Chari Distt. Chamba
+    - GHS Churi & u/c School Distt. Chamba
+    - GHS Dagoh Distt. Chamba
+    - GHS Dalhog Distt. Chamba
+    - GHS Deol Distt. Chamba
+    - GSSS Dhadu, Distt. Chamba
+    - GHS Dhanei Distt. Chamba
+    - GHS Dhar (Kurtha) Distt. Chamba
+    - GSSS Singadhar, Distt. Chamba
+    - GHS Dhar Distt. Chamba
+    - GHS Dhutta Distt. Chamba
+    - GHS Drekdi Distt. Chamba
+    - GHS Farotka Distt. Chamba
+    - GHS Findroo Distt. Chamba
+    - GSSS Garanger, Distt. Chamba
+    - GHS Gharer Distt. Chamba
+    - GHS Groundi Distt. Chamba
+    - GHS Gurad Distt. Chamba
+    - GHS Himgirikothi Distt. Chamba
+    - GHS Jatkari Distt. Chamba
+    - GHS Junas Distt. Chamba
+    - GHS Jolna Distt. Chamba
+    - GHS Jumahar Distt. Chamba
+    - GSSS Kaded,  Distt. Chamba
+    - GHS kahari Distt. Chamba
+    - GHS Kalota Distt. Chamba
+    - GHS Kandi Distt. Chamba
+    - GSSS kandla, Distt. Chamba
+    - GHS Karwal Distt. Chamba
+    - GHS Karyas Distt. Chamba
+    - GHS Khaddar Distt. Chamba
+    - GHS Kilod Distt. Chamba
+    - GHS kugti Distt. Chamba
+    - GHS Kumar Parmar Distt. Chamba
+    - GHS kuned Distt. Chamba
+    - GHS Kuraina Distt. Chamba
+    - GSSS Lamu, Distt. Chamba
+    - GHS Leswin Distt. Chamba
+    - GHS Matholu (Draman) Distt. Chamba
+    - GHS Mundah Distt. Chamba
+    - GHS Nailla Distt. Chamba
+    - GHS Odda Distt. Chamba
+    - GHS Pacca Talla  & u/c School Distt. Chamba
+    - GHS Paliur & u/c School. Distt. Chamba
+    - GHS Panjoh Distt. Chamba
+    - GHS Pantah Distt. Chamba
+    - GSSS Pukhri, Distt. Chamba
+    - GSSS Raan, Distt. Chamba
+    - GHS Rajera & u/c School Distt. Chamba
+    - GHS Rang Distt. Chamba
+    - GHS Sadrooni Distt. Chamba
+    - GHS Sahali Distt. Chamba
+    - GHS Sailli Distt. Chamba
+    - GHS Saloh Distt. Chamba
+    - GHS, Sanh Distt. Chamba
+    - GHS Sapahan Distt. Chamba
+    - GHS Sathli Distt. Chamba
+    - GSSS Sarar, Distt. Chamba
+    - GHS Shaktidehra Distt. Chamba
+    - GHS Shour Distt. Chamba
+    - GGHS Sihunta Distt. Chamba
+    - GHS Singi & u/c School. Distt. Chamba
+    - GHS Sinyur Distt. Chamba
+    - GHS Surgani & u/c School. Distt. Chamba
+    - GHS Talla Distt. Chamba
+    - GHS Tappar Distt. Chamba
+    - GHS Tikker Distt. Chamba
+    - GHS Tralla Distt. Chamba
+    - GHS Tundru Distt. Chamba
+    - Headmaster GHS Darwin Distt. Chamba- 176311
+    - Headmaster GHS Kega, Distt. chamba - 176314
+    - Headmaster GHS Kuther Distt. Chamba-176314
+    - Headmaster GHS Kakrotighatta Distt. Chamba-1762O7
+    - Headmaster GHS Mankot Distt. Chamba- 176314
+    - Headmaster GHS Sarog Distt. Chamba 176207
+    - Headmaster GHS Dhimla Distt. Chamba- 176311
+    - Headmaster GHS Luj Distt. Chamba - 176323
+    - Headmaster GHS Manglera  Distt. Chamba -176308
+    - Headmaster GHS Jutrahan Distt. Chamba
+    - Headmaster GHS Lader Distt. Chamba -176321
+    - Headmaster GHS  Bihali, Distt. Chamba - 176316
+    - Headmaster GHS Priyungal, Distt. Chamba- 176320
+    - Headmaster GHS saranger, Distt. Chamba-176316
+    - Headmaster GHS Aulla,  Distt. Chamba - 176316
+    - Headmaster GHS Jhoura, Distt. Chamba - 176312
+    - Headmaster GHS Sakrera, Distt. Chamba - 176301
+    - Headmaster GHS Bhandar, Distt. Chamba -176318
+    - Headmaster GHS Mindhal, Distt. Chamba- 176323
+    - Headmaster GHS Aniyunda, Distt. Chamba- 176316
+    - Headmaster GHS Mangli, Distt.Chamba - 176316
+    - Headmaster GHS Karori,  Distt. Chamba - 176319
+    - "Govt. High School Sumatter, P.O. Thunuhatti, Tehsil Bhatiyat, District Chamba-176310"
+  - All Schools of District Hamirpur
+    - GSSS Amlehar
+    - GSSS Amroh Bhoranj Block
+    - GSSS Amroh Hamirpur Block
+    - GSSS Badran
+    - GSSS Badhani
+    - GSSS Badehar
+    - GSSS bagwara
+    - GSSS Bahanwin
+    - GSSS Bajrol
+    - GSSSS Balduhak
+    - GSSS Bani
+    - GSSSS Bara
+    - GSSSS Barsar
+    - GSSSS Basaral
+    - GSSS Batran
+    - GSSS Bhaleth
+    - GSSS Bhareri
+    - GSSS Bhoranj
+    - GSSS Bhota
+    - GSSS Bhukkar
+    - GSSS Bhumpal
+    - GSSS Biar
+    - GSSS Bijhari
+    - GSSS Bir-Baghera
+    - GSSS Bohni
+    - GSSS Chabutra
+    - GSSS Chamboh
+    - GSSS Chauri
+    - GSSS Choru
+    - GSSS Dandru
+    - GSSS Dangri
+    - GSSS Darbiar
+    - GSSS Dhabiri
+    - GSSS Dhaneta
+    - GSSS Dhangota
+    - GSSS Didwin
+    - GSSS Gaarli
+    - GSSS Galore
+    - GSSSS Gauna Karour
+    - GSSS  Ghangot
+    - GSSS Giara-Gran
+    - GSSS Girls Hamirpur
+    - GSSS Hamirpur Boys
+    - GSSS Hathol
+    - GSSS Jahu
+    - GSSS Jalari
+    - GSSS Jandroo
+    - GSSS Jangal Beri
+    - GSSS Jaura-Amb
+    - GSSS Jhagriani
+    - GSSS Jhiralari
+    - GSSS Jol-Sappar
+    - GSSS Kakriar
+    - GSSS Kakkar
+    - GSSS Kangoo
+    - GSSS Karot
+    - GSSS Kashmir
+    - GSSS Kathiana
+    - GSSS Kharwar
+    - GSSS Kot
+    - GSSS Kulhera
+    - GSSS Kuthera
+    - GSSS Ladrour
+    - GSSS Lambloo
+    - GSSS Loharli
+    - GSSS Lower-Hareta
+    - GSSS Maharal
+    - GSSS Mair
+    - GSSS Manoh
+    - GSSS Matahani
+    - GSSS Mehal
+    - GSSS Mundkhar
+    - GSSS Nadaun Boys
+    - GSSS Nadaun Girls
+    - GSSS Nalti
+    - GSSS Parol
+    - GSSS patlander
+    - GSSS Pattal
+    - GSSS Pohanj
+    - GSSS Rail
+    - GSSS Rali-Jajri
+    - GSSS Rangar
+    - GSSS Rangas
+    - GSSS Samtana
+    - GSSS Sanahi
+    - GSSS Sera
+    - GSSS Sohari
+    - GSSS Sujanpur
+    - GSSS Tal
+    - GSSS Tauni Devi
+    - GSSS Tikkar Khatrian
+    - GSSS Tipper
+    - GSSS Uhal
+    - GSSS Upper Hareta
+    - GSSS Utpur
+    - GHS Baffrin
+    - GHS Bairi
+    - GHS Balh Bihal
+    - GHS Baliah
+    - GHS Baloh
+    - GHS Banal
+    - GHS Barara
+    - GHS Bari Pharnol
+    - GHS Bhavran
+    - GHS Bhaloon
+    - GHS Bhatera
+    - GHS Bharthian
+    - GHS Bijhari(G)
+    - GHS Booni
+    - GHS Brahalari
+    - GHS Bumbloo
+    - GHS Chakmoh
+    - GHS Chamiana
+    - GHS Chouki- Jamwala
+    - GHS Phagoti
+    - GHS Dhamrol
+    - GHS Dhabria-na
+    - GHS Dhaneta(G)
+    - GHS Dhirwin
+    - GHS Dugha
+    - GHS Gulela
+    - GHS Jansooh
+    - GHS Jhatwar
+    - GHS Jiwani
+    - GHS Kakkar
+    - GHS Kanerar
+    - GHS Kanjian
+    - GHS Karer
+    - GHS Khiah
+    - GHS Kotla  Kallar
+    - GHS Kohla
+    - GHS Khuthrin
+    - GHS Kudhar
+    - GHS Lanjiana.
+    - GHS Lohakhar
+    - GHS Ludder Mahadev
+    - GHS Majhiar
+    - GHS Manjheli
+    - GHS Majhog-Sultani
+    - GHS Nalangar
+    - GHS Nareli
+    - GHS Pairwin
+    - GHS Palwin
+    - Govt. High School Panyali, Distt. Hamirpur, H.P. 177040
+    - GHS Pansai
+    - GHS Patnaun
+    - GHS Plah Brahmna
+    - GHS Ropri
+    - GHS Salauni
+    - GHS Sathwin
+    - GHS Samirpur
+    - GHS Sasan
+    - GHS Sujanpur(G)
+    - GHS Thathwani
+    - GHS Thana Dhamriana
+    - GHS Jasai
+    - GHS MAAN Treti
+    - GHS KHERI
+    - GHS Pathliar
+    - GHS Swahal
+    - GHS Nahlwin
+  - All Schools of District Kangra
+    - GSSS ADHWANI
+    - GSSS AERLA
+    - GSSS ALAMPUR
+    - GSSS ALOH
+    - GSSS ALUHA
+    - GSSS Amlela
+    - GSSS AMNI
+    - GSSS ANDRETTA
+    - GSSS ATYALADAI
+    - GSSS AUNDH
+    - GSSS AVERI
+    - GSSS BACHHWAI
+    - GSSS BADANJ
+    - GSSS BADHAL THORE
+    - GSSS BADIALI
+    - GSSS BADUHI
+    - GSSS BAGLI
+    - GSSS BAHADPUR
+    - GSSS BAIJNATH
+    - GSSS BALAKRUPI
+    - GSSS BALDHAR
+    - GSSS BALDOA
+    - GSSS BALLAH
+    - GSSS BALUGALOA
+    - GSSS BANKHANDI
+    - GSSS BANOLI
+    - GSSS BANURI
+    - GSSS BARANDA
+    - GSSS Daroka at Barial
+    - GSSS BARI
+    - GSSS BARI KALAN
+    - GSSS BAROH
+    - GSSS BARWALA
+    - GSSS BASANTPUR
+    - GSSS BATHRA
+    - GSSS BATHU TIPPRI
+    - GSSS BEH DHAUNTA
+    - GSSS BEHIN
+    - GSSS BEHI-PATHIAR
+    - GSSS BHATECH
+    - GSSS Bhadwar
+    - GSSS BHALI
+    - GSSS BHALLAD
+    - GSSS BHARMAR
+    - GSSS BHAROLI-JADID
+    - GSSS BHAROLI KOHALA
+    - GSSS BHATOLI PHAKORIAN
+    - GSSS BHAWARNA
+    - GSSS BHODA
+    - GSSS BHOGARWAN
+    - GSSS BHOURA
+    - GSSS BHUGNARA
+    - GSSS BHULLANA
+    - GSSS BILASPUR
+    - GSSS BINDRABAN
+    - GSSS BIR
+    - GSSS BIRTA
+    - GSSS BODA
+    - GSSS BOH
+    - GSSS BOHAR KAWALU
+    - GSSS BUNDLA
+    - GSSS CHACHIAN
+    - GSSS CHADHIAR
+    - GSSS CHANDPUR
+    - GSSS CHANDUA
+    - GSSS CHANOUR
+    - GSSS CHARRI
+    - GSSS CHARURI
+    - GSSS CHALWARA
+    - GSSS CHHATTAR
+    - GSSS CHOBIN
+    - GSSS DADA SIBA
+    - GSSS DADH
+    - GSSS DAGLA
+    - GSSS DAGOH
+    - GSSS DAH KULARA
+    - GSSS Dainkwan
+    - GSSS DARANG
+    - GSSS DARI
+    - GSSS DARINI
+    - GSSS DAROH
+    - GSSS DAULATPUR
+    - GSSS DEHAN
+    - GSSS DEHRA
+    - GSSS DEHRA (G)
+    - GSSS DEOL
+    - GSSS DHALIARA
+    - GSSS DHALOON
+    - GSSS DHAMETA
+    - GSSS DHANETI
+    - GSSS DHARMSALA (Boys)
+    - GSSS DHARMSALA (Girls)
+    - GSSS DHATTI (Dehra)
+    - GSSS DHATTI (Palampur)
+    - GSSS DHAWALA
+    - GSSS DHEERA
+    - GSSS DHUGIARI
+    - GSSS DHUPKIARA
+    - GSSS DIANA
+    - GSSS DINI LARTH
+    - GSSS DOLA KHARIANA
+    - GSSS DUHAK
+    - GSSS DURGELLA
+    - GSSS FATEHPUR
+    - GSSS FORSYTHGANJ
+    - GSSS GADIARA
+    - GSSS GAGAL
+    - GSSS Gagruhi
+    - GSSS GAHIN- LAGORE
+    - GSSS GAHLIAN
+    - GSSS GANDER
+    - GSSS GANGATH
+    - GSSS GANGATH(Girls)
+    - GSSS Ganoh
+    - GSSS GARAN
+    - GSSS GARH JAMULA
+    - GSSS GARLI
+    - GSSS GARLI (G)
+    - GSSS GHALLOUR
+    - GSSS GHAMROOR
+    - GSSS GHANIARA
+    - GSSS GHAR
+    - GSSS GHARANA
+    - GSSS GHARJAROT
+    - GSSS GHAROH
+    - GSSS GHEEN
+    - GSSS GHER MANGARH
+    - GSSS GHETA
+    - GSSS GHIRTHOLI
+    - GSSS GHORAN
+    - GSSS GIORA
+    - GSSS GOLWAN
+    - GSSS GOWAL TIKKER
+    - GSSS GUGLARA
+    - GSSS GULER
+    - GSSS GUMMER
+    - GSSS HARSI
+    - GSSS HARCHAKIAN
+    - GSSS HARIPUR
+    - GSSS Harsar
+    - GSSS HATLI
+    - GSSS HATLI JAMBALA
+    - GSSS HATWAS
+    - GSSS Houri Devi
+    - GSSS ICCHI
+    - GSSS INDORA
+    - GGSSS INDORA
+    - GSSS JACHH
+    - GSSS Jadrangal
+    - GSSS JAISINGHPUR
+    - GSSS JALAG
+    - GSSS JIA
+    - GSSS JAMBAL
+    - GSSS Jandrah
+    - GSSS JASSAI
+    - GSSS JASSUR
+    - GSSS JAWALAMUKHI
+    - GSSS JAWALAMUKHI (Girls)
+    - GSSS JAWALI
+    - GSSS JAWALI(Girls)
+    - GSSS Jaunta
+    - GSSS Kachhiari
+    - GSSS KAHANPUR
+    - GSSS KALIARA
+    - GSSS KALOHA
+    - GSSS KANDBARI
+    - GSSS KANDI
+    - GSSS KANDI DHOLRAN
+    - GSSS KANDRORI
+    - GSSS KANDWAL
+    - GSSS KANED
+    - GSSS KANOL
+    - GSSS KARERI
+    - GSSS KAROA
+    - GSSS KARANGHAT
+    - GSSS KASWA NARWANA
+    - GSSS KATHOG
+    - GSSS KHALET
+    - GSSS KHANIARA KHAS
+    - GSSS KHANNI
+    - GSSS KHARATH
+    - GSSS KHATIAR
+    - GSSS KHERA
+    - GSSS KHERIAN
+    - GSSS Kherian(N)
+    - GSSS KHUNDIAN
+    - GSSS KIARWAN
+    - GSSS KOPRA
+    - GSSS KOSRI
+    - GSSS KOT PALAHRI
+    - GSSS KOTHAR RANITAL
+    - GSSS KOTHI KOHAR
+    - GSSS KOTLA
+    - GSSS KOTLA BEHAR
+    - GSSS KOTLU
+    - GSSS KAUNA
+    - GSSS KRISHNA NAGAR
+    - GSSS KUHNA
+    - GSSS KUKHER
+    - GSSS KUNSAL
+    - GSSS Kuther
+    - GSSS KUTIARA
+    - GSSS LADORI
+    - GSSS LAG BALIANA
+    - GSSS LAGRU
+    - GSSS LAHAT
+    - GSSS LAHLA
+    - GSSS LAHRU
+    - GSSS Lambagaon
+    - GSSS LANOUD
+    - GSSS LATHIAL
+    - GSSS LODHWAN
+    - GSSS LOHARDI
+    - GSSS LANJ
+    - GSSS MAHADEV
+    - GSSS MAIRA
+    - GSSS Majheen
+    - GSSS MAJHERA
+    - GSSS MAKOL
+    - GSSS MAKROLI
+    - GSSS MALAHARI
+    - GSSS MANAI
+    - GSSS MAND MIANI
+    - GSSS MANDAL
+    - GSSS MANGWAL
+    - GSSS MANOH-SIHAL
+    - GSSS MARHOON
+    - GSSS MASROOR
+    - GSSS MASSAL
+    - GSSS MATLAHAR
+    - GSSS MATOUR
+    - GSSS MINJGRAN
+    - GSSS MOHTLI
+    - GSSS MUHAL
+    - GSSS MULTHAN
+    - GSSS MUNDHI
+    - GSSS NAGROTA BAGWAN (Boys)
+    - GSSS NAGROTA BAGWAN (Girls)
+    - GSSS NAGROTA SURIAN
+    - GSSS NAHLIAN
+    - GSSS NALSUHA
+    - GSSS NANDROOL
+    - GSSS NANGAL
+    - GSSS NAURA
+    - GSSS NEW KANGRA
+    - GSSS Nurpur(B)
+    - GSSS Nurpur(G)
+    - GSSS PADDAR
+    - GSSS PAHRA
+    - GSSS PAISA
+    - GSSS PALAMPUR CO-EDU.
+    - GSSS PALAMPUR GIRLS
+    - GSSS PALIAR AT LANGA
+    - GSSS Paloura
+    - GSSS PAPLAH
+    - GSSS PAPROLA
+    - GSSS PAPROLA (Girls)
+    - GSSS PARGOUR
+    - GSSS PARAL
+    - GSSS PAROUR
+    - GSSS PASSU
+    - GSSS Pathiar
+    - GSSS PIHRI
+    - GSSS PIRSALUHI
+    - GSSS PLAH CHAKLU
+    - GSSS PRAGPUR
+    - GSSS PRAGPUR (G)
+    - GSSS Purana Kangra
+    - GSSS PUNNER
+    - GSSS PURBA
+    - GSSS RAIT
+    - GSSS RAJA KA TALAB
+    - GSSS RAJAL
+    - GSSS RAJHOON
+    - GSSS RAJIANA
+    - GSSS RAJIANA BANDH
+    - GSSS RAJOL
+    - GSSS RAJPUR
+    - GSSS RAKH
+    - GSSS RAKKAR (D/Shala)
+    - GSSS RAKKAR (B/NATH)
+    - GSSS RAKKAR (DEHRA)
+    - GSSS REHAN
+    - GSSS REHAN(GIRLS)
+    - GSSS REHLU
+    - GSSS REY
+    - GSSS RIT
+    - GSSS RIALI
+    - GSSS SADDUN BARGRAN
+    - GSSS SADWAN
+    - GSSS SAHAURA
+    - GSSS SAKOH
+    - GSSS SAKOUT
+    - GSSS SAKRI (B/Nath)
+    - GSSS SAKRI (Dehra)
+    - GSSS SALEHRA
+    - GSSS SALETI
+    - GSSS SALIANA
+    - GSSS SALOH
+    - GSSS SALOL
+    - GSSS SAMIRPUR
+    - GSSS SAMLET
+    - GSSS SAMLOTI
+    - GSSS SANGHOL
+    - GSSS SANHOON
+    - GSSS SANSAI
+    - GSSS SANSAL
+    - GSSS SANSARPUR TERRECE
+    - GSSS SARIMOLAG
+    - GSSS SARAH
+    - GSSS SAROTRI
+    - GSSS Sathana
+    - GSSS SEHORPAIN
+    - GSSS SEHWAN
+    - GSSS SERATHANA
+    - GSSS SEUL
+    - GSSS Shahpur
+    - GSSS SIALKAR
+    - GSSS SIDHPUR GHAR
+    - GSSS SIDHPUR SARKARI
+    - GSSS SIHORBALLA
+    - GSSS SILH
+    - GSSS SOLDHA
+    - GSSS SPAIL
+    - GSSS SUGH BHATOLI
+    - GSSS SUKHAR
+    - GSSS SULIALI
+    - GSSS Sullah
+    - GSSS SUNHET
+    - GSSS SUNHI
+    - GSSS SURANI
+    - GSSS SWANA
+    - GSSS Tamber
+    - GSSS TANGROTI
+    - GSSS TANG NARWANA
+    - GSSS TATEHAL
+    - GSSS THAKURDWARA
+    - GSSS THANA BARGRAN
+    - GSSS THILL
+    - GSSS THURAL
+    - GSSS TIARA
+    - GSSS TIHRI
+    - GSSS TRILOKPUR
+    - GSSS UPPER LAMBAGAON
+    - GSSS UPPERLI KOTHI
+    - GSSS UTTRALA
+    - GSSS ZAMANABAD
+    - GHS Amb Pathiar U/C GGSSS J/Mukhi
+    - GHS Amb Salhetar U/c GGSSS J/mukhi DDO
+    - GHS  Ambara (W/O DDO Power) Khundian
+    - GHS Bandol U/C GSSS Bharoli Kohala
+    - GHS Bane Di Hatti
+    - GHS Balahra U/C GSSS Lahru
+    - GHS Bhatal Khurd U/c GSSS Majheen
+    - GHS Boungta
+    - GHS Chaukath U/C GSSS Gagruhi
+    - GHS Dehrian U/C Gummer
+    - GHS Dhar Dhangar
+    - GHS Dol U/C GSSS Kathog
+    - GHS Daloh U/C GSSS Tihri
+    - GHS Gharna U/C GSSS Nahlian
+    - GHS Ghati Bilwan
+    - GHS Haripur (G)
+    - GHS Jaman Maira U/CSSS Majheen
+    - GHS Jujpur U/C GSSS Pihri
+    - GHS Jandour
+    - GHS Lower Ghallour U/C GSSS Ghallour
+    - GHS Nandpur Bhatoli
+    - GHS Niar
+    - GHS Phakloh U/C GGSSS Jawalamukhi
+    - GHS Pukhru U/C GSSS Lagru
+    - GHS Rohara Uc GSSS Ghallour
+    - GHS Rori-Kori
+    - GHS Sanda U/C Bari
+    - GHS Samnoli
+    - GHS Sard Dogri
+    - GHS Shiv Nath U/C GSSS Dehra
+    - GHS Sudhangal
+    - GHS Surla U/C Majheen
+    - GHS Sukahar
+    - GHS Tiambal
+    - GHS Upper Sehri
+    - GHS Tippri U/C Bathu tippri
+    - GHS Tripal U/C GSSS Kothar Ranital
+    - GHS Tipp U/C GSSS Surani
+    - GHS Chamukha U/C GSSS Pirsaluhi
+    - GHS Baggi U/C GSSS Lagru
+    - GHS Naushehra U/C GSSS Paisa
+    - GHS Mehwa U/C GSSS Haripur
+    - GHS Shantla U/C Pirsaluhi
+    - GHS Upper Bhalwal U/C GSSS Bathra
+    - GHS Golardhar U/C GSSS Kotla Behar
+    - GHS Punani U/C GSSS Pirsaluhi
+    - GHS Amroh U/C Kotla Behar
+    - GHS Kasba Kaleli
+    - GHS Bagga U/C Kuther
+    - GHS Barot U/C GSSS Fatehpur
+    - GHS Bain Indorian
+    - GHS Chowki U/C GSSS Ladori
+    - GHS Rode U/C GSSS Ganoh
+    - GHS Danni U/C GSSS Ladori
+    - GHS Fattu Ka Bag (Nurpur) U/C GGSSS Gangath
+    - GHS Gagwal U/C Lodwan
+    - GHS Ghandran U/C GSSS Indora
+    - GHS Gurial U/C Raja Ka Talab
+    - GHS Hadal U/C Aund
+    - GHS Harnota
+    - GHS Khajjan U/C GSSS Sadwan
+    - GHS Kaldun U/c GHS Tahllian
+    - GHS Kohlari U/C GSSS Dhameta
+    - GHS Jakhbar U/C Sathana Fatehpur
+    - GHS Jarot U/C Amlela
+    - GHS Jol U/C Bhali
+    - GHS Khanda Sanial U/C Malahari
+    - GHS Katora U/C GSSS Spail
+    - GHS Khajjian U/C GSSS Sadwan
+    - GHS Larth Fatehpur U/C GSSS Raja Ka talab
+    - GHS Ludhiar (Jawali) U/C Sidhpur Ghar
+    - GHS Malhanta U/C GSSS Diana
+    - GHS Majra U/C GSSS Mohtli
+    - GHS MastgarhU/CGSSSA mni
+    - GHS Nana Khas U/C GSSS Jawali
+    - GHS Nadholi
+    - GHS Nanahar Constituency Jawali
+    - GHS Polian U/c GSSS Khatiar (Fatehpur)
+    - GHS Raja Ka Bag
+    - GHS Panalth U/C GSSS Harsar
+    - GHS Rinna U/C GSSS Bhadwar
+    - GHS Sutrahar U/C GSSS Ganoh
+    - GHS Sahoura
+    - GHS Tahlian U/C GSSS Jawali(G)
+    - GHS Tatwali
+    - GHS Tika Nagrota Nurpur U/C Bhadwar
+    - GHS Chhanni U/C GSSS Bari Kandrori
+    - GHS Sirmani Khas U/C GSSS Kuther
+    - GHS  Makrahan U/C GSSS Jawali(G)
+    - GHS Katholi U/C GSSS Nagrota Surian
+    - GHS Indpur U/C GSSS Indora
+    - GHS Bhapoo U/C GSSS Indora (Indora Constituency)
+    - GHS Ulehrian U/c BASANTPUR
+    - GHS Kardial U/C GSSS Matlahar
+    - GHS Kamnala U/C Jassur
+    - GHS Shaheed Tilak Raj GHS Dhewa U/C Nanahar
+    - GHS Bandal
+    - GHS Bhadiara
+    - GHS Bhaled U/C GSSS Darini
+    - GHS Bhanala U/C Shahpur
+    - GHS Bhitlu
+    - GHS Chatehar U/C GSSS Ghaniara
+    - GHS Dadhamb
+    - GHS Dehrian
+    - GHS Dharkalan
+    - GHS Haler KalanU/C New Kangra
+    - GHS Jheol U/C GSSS Mandal
+    - GHS Jalari
+    - GHS Jalot
+    - GHS Jassour
+    - GHS Jogipur U/C GSSS Kachhiari
+    - GHS K.B Dharamshala
+    - GHS Kaled U/C GSSS Rajiana
+    - GHS Kand Bagiara U/C GSSS Tang Narwana
+    - GHS Kholi
+    - GHS Kohala
+    - GHS Kulthi
+    - GHS Ladwara  U/C GSSS Rait
+    - GHS Lapiana
+    - GHS Luhna
+    - GHS Malan
+    - GHS Mumta
+    - GHS Nandher
+    - GHS Nerti
+    - GHS Prei
+    - GHS Saddun
+    - GHS Sidhbari
+    - GHS Sukhughat U/C GSSS Kareri Constituency Shahpur
+    - GHS Sukkar
+    - GHS Takipur
+    - GHS Thakurdwara
+    - GHS Tota Rani
+    - GHS Rounkhar U/C GSSS Serathana
+    - GHS Sunehar U/C Samloti
+    - GHS Bhagsunag U/C GSSS Forsythganj
+    - GHS Kand U/C GSSS Dari
+    - GHS Sihund U/c GSSS Serathana
+    - GHS Arla  U/C GSSS Saloh
+    - GHS Arth U/C GSSS Lahla
+    - GHS Ashapuri U/C GSSS Makol
+    - GHS Bahi
+    - GHS Bairghat
+    - GHS Bara Bhangal U/C GSSS Bir
+    - GHS Barram
+    - GHS  Bari (Bhawrna)
+    - GHS Bhattu Samula U/C GSSS Parour
+    - GHS Bharwana U/C GSSS Saliana
+    - GHS Chambi
+    - GHS Chowki
+    - GHS Daraman
+    - GHS Deogran U/C GSSS Rajpur
+    - GHS Dhanag
+    - GHS Gunehar U/C GSSS Bir
+    - GHS Haler
+    - GHS Harer
+    - GHS Harrot
+    - GHS Jandpur U/C GSSS Averi
+    - GHS Jharet
+    - GHS Jhikli Bheth
+    - GHS Junga Devi U/C GSSS Upper lambagaon
+    - GHS Khyanpatt U/C GSSS Rajpur
+    - GHS Lower Khera
+    - GHS Majherna
+    - GHS Menjha
+    - GHS Mungal U/C GHS Haler
+    - GHS Bhagotla U/C GSSS Bindraban
+    - GHS Nanoun
+    - GHS Pantehar U/C GSSS Rajpur
+    - GHS Rajnali U/c GSSS Bindraban
+    - GHS Rajot U/C GSSS Rakkar (Baijnath)
+    - GHS Rajehar U/C GSSS Kandbari
+    - GHS Sagoor  U/C GSSS Rakkar (Baijnath)
+    - GHS Sarsawa U/C GSSS Banuri
+    - GHS Sehal U/C GSSS Deol
+    - GHS Thandol
+    - GHS Tikkri Duhki
+    - GHS Uttrapur U/C GSSS Jaisinghpur
+    - GHS Uschar
+    - GHS Ustehar U/C GSSS Baijnath
+    - GHS Ropri U/C GSSS Kosri
+    - GHS Bandahu U/C GSSS Paplah
+    - GHS Langha U/C GSSS Bundla
+    - GHS Gopalpur U/C GSSS Jia
+    - GHS Tanda U/C GSSS Rajpur
+    - GHS Khajurnoo U/C GSSS Majhera
+    - GHS Khabli
+    - GHS Ketlu
+  - All Schools of District Kinnaur
+    - GSSS Giabong Distt. Kinnaur
+    - GSSS Barang Distt. Kinnaur
+    - GSSS Sangla Distt. Kinnaur
+    - GSSS Pangi
+    - GSSS Nigulsari Distt. Kinnaur
+    - GSSS Kanam Distt. Kinnaur
+    - GSSS Rakchham Distt. Kinnaur
+    - GSSS Sapni Distt.Kinnaur
+    - GSSS Kalpa Distt. Kinnaur
+    - GSSS Jangi Distt. Kinnaur
+    - GSSS Lippa Distt. Kinnaur
+    - GSSS Chagaon Distt. Kinnaur
+    - GSSS Katgaon Distt. Kinnaur
+    - GSSS Moorang Distt. Kinnaur
+    - GSSS Shong Distt. Kinnaur
+    - GSSS Kothi Distt. Kinnaur
+    - GSSS   Rarang Distt. Kinnaur
+    - GSSS Ribba Distt. Kinnaur
+    - GSS Pooh Distt. Kinnaur
+    - GSSS Kilba Distt.Kinnaur
+    - GSSS Miroo
+    - GSSS Urni
+    - GSSS C/Kamba
+    - GSSS  Rupi  Distt.
+    - GSSS Chhitkul
+    - GSSS Tangling Distt. Kinnaur
+    - GSSS    Liyo  Distt.
+    - GSSS Nichar Distt. Kinnaur
+    - GSSS R/Peo
+    - Gsss Brua
+    - GSSS Chango Distt. Kinnaur
+    - GHS Namgia Distt. Kinnaur
+    - GHS   Yulla
+    - GHS Bari
+    - GHS Kangos Distt. Kinnaur
+    - GHS Chholtu Distt. Kinnaur
+    - GHS Asrang
+    - GHS Chaura Distt. Kinnaur
+    - GHS Panvi
+    - GHS   Yangpa
+    - GHS   Nako
+    - GHS Chansu Distt. Kinnaur
+    - GHS Nathpa Distt. Kinnaur
+    - GHS Themgrang,Distt. Kinnaur
+    - GHS B/Kamba Distt. Kinnaur
+    - GHS Sungra
+    - GHS Shalkhar Distt. Kinnaur
+    - GHS    Hango
+    - GHS   Nesang
+    - GHS  Ramni  Distt. Kinnaur
+    - GHS  Thangi  Distt. Kinnaur
+    - GSSS Batseri
+  - All Schools of District Kullu
+    - GSSS Anni
+    - GSSS Anni(G)
+    - GSSS Arsoo
+    - GSSS Bagan
+    - GSSS Bagipul
+    - GSSS Bajaura
+    - GSSS Banjar
+    - GSSS Barshaini
+    - GSSS Bathad
+    - GSSS Bhalyani
+    - GSSS Bhunter
+    - GSSS Bhuthi
+    - GSSS Brehin
+    - GSSS Bran
+    - GSSS Buchair
+    - GSSS Chanon
+    - GSSS Chhamahan
+    - GSSS Chhenour
+    - GSSS Chowai
+    - GSSS Dalash
+    - GSSS Deem
+    - GSSS Degerh
+    - GSSS Deogi
+    - GSSS Deohari
+    - GSSS Diyar
+    - GSSS Dughilag
+    - GSSS Fozal
+    - GSSS Garsa
+    - GSSS Ghatu
+    - GSSS GoshalatBahang
+    - GSSS Goshani
+    - GSSS Haripur
+    - GSSS Hirrab
+    - GSSS Jagatsukh
+    - GSSS Jallugran
+    - GSSS Jaon
+    - GSSS Jaree
+    - GSSS Jibhi
+    - GSSS Kais
+    - GSSS Kalwari
+    - GSSS Kasholi
+    - GSSS Katrain
+    - GSSS Khalogi
+    - GSSS Khanag
+    - GSSS Kharahal
+    - GSSS Kharga
+    - GSSS Khaylani
+    - GSSS Khun
+    - GSSS Kothi
+    - GSSS Kotla
+    - GSSS Kullu(B)
+    - GSSS Kungush
+    - GSSS Kutwa
+    - GSSS Ladhagi
+    - GSSS Lagauti
+    - GSSS Luhari
+    - GSSS Manali
+    - GSSS Manglore
+    - GSSS Manikarn
+    - GSSS Mohal
+    - GSSS Mohini
+    - GSSS Nagar
+    - GSSS Nathan
+    - GSSS Namhog
+    - GSSS Neether
+    - GSSS Nirmand
+    - GSSS Neol
+    - GSSS Palach
+    - GSSS Pangan
+    - GSSS Peej
+    - GSSS Pinni
+    - GSSS Pujali
+    - GSSS Raila
+    - GSSS Raison
+    - GSSS Randal
+    - GSSS Sainj
+    - GSSS Samej
+    - GSSS Sarahan
+    - GSSS Sarahar
+    - GSSS Sari(Bhekhli)
+    - GSSS Shallang
+    - GSSS Shangarh
+    - GSSS Shansher
+    - GSSS Shiah
+    - GSSS Shilli-Janja
+    - GSSS Showad
+    - GSSS Sinvi
+    - GSSS Sultanpur(G)
+    - GSSS Tandi
+    - GSSS Tharas
+    - GSSS Tunan
+    - GSSS Twar
+    - GSSS Thatibir
+    - GSSS Thella
+    - GSSS Soyal
+    - GSSS Bashing
+    - GSSS Archhandi
+    - GHS Badah
+    - GHS Bahu
+    - GHS Banala
+    - GHS Bakhan
+    - GHS Baragran Bihal
+    - GHS Bhatnibai
+    - GHS Bhallan
+    - GHS Bhulang
+    - GHS Bhumteer
+    - GHS BURWA
+    - GHS Chansari
+    - GHS Chatani
+    - GHS Chesta
+    - GHS Chhuara
+    - GHS Dharakothi Chong
+    - GHS Doghari
+    - GHS Durah
+    - GHS FatiKarana
+    - GHS Hallan-1
+    - GHS Jana
+    - GHS Jaterh
+    - GHS Jesta
+    - GHS Jindour
+    - GHS Kanon
+    - GHS Karingcha
+    - GHS Koil
+    - GHS Khokhan
+    - GHS Kushwa
+    - GHS Laral
+    - GHS Majhan
+    - GHS Malana
+    - GHS Najan
+    - GHS Neri
+    - GHS Olwa
+    - GHS Pajohi
+    - GHS Palchan
+    - GHS Phallan
+    - GHS Prini
+    - GHS Rowa
+    - GHS Ruar
+    - GHS Rumasu
+    - GHS Sachani
+    - GHS Sarga
+    - GHS Sari
+    - GHS Sharvi
+    - GHS Shat
+    - GHS Shilla
+    - GHS Shilli
+    - GHS Shirar
+    - GHS Shrikot
+    - GHS Shush
+    - GHS Teel
+    - GHS Choparsa
+    - GHS Basturi
+    - GHS Panihar
+  - All Schools of District Lahul & Spiti
+    - GSSS Tindi
+    - GSSS Chimret
+    - GSSS Tingret
+    - GSSS Shakoli
+    - GSSS Trilokinath
+    - GSSS Udaipur
+    - GSSS Salgran
+    - GSSS Madgran
+    - GSSS Jahalaman
+    - GSSS Thirot
+    - GSSS Shansha
+    - GSSS Lote
+    - GSSS Malang
+    - GSSS Goushal
+    - GSSS Gondhla
+    - GSSS Keylong
+    - GSSS Kolang
+    - GSSS Sissu
+    - GSSS Darcha
+    - GHS Jobrang
+    - GHS Karpat
+    - GHS Mooling
+    - GHS Mooring
+    - GSSS Gulling
+    - GSSS Hansa
+    - GSSS Kaaza
+    - GSSS Kibber
+    - GSSS Lossar
+    - GSSS Mane Yogma
+    - GSSS Rangrik
+    - GSSS Sagnam
+    - GSSS Tabo
+    - GHS Demul
+    - GHS Dhankhar
+    - GHS Hikkim
+    - GHS Hull
+    - GHS Kee Gompa
+    - GHS Lalung
+  - All Schools of District Mandi
+    - GSSS Ahju, Joginder Nagar, Mandi
+    - GSSS Alsindi, Karsog, Mandi (HP)
+    - GSSS BC Thach, Thunag, Mandi
+    - GSSS Badhu, Chachiot, Mandi
+    - GSSS Badog,Sadar,Mandi (HP)
+    - GSSS Baggi (Balh),Balh, Mandi (HP)
+    - GSSS Baggi (Katoula), Sadar, Mandi (HP)
+    - GSSS Baggi (Tungal),Kotli, Mandi
+    - GSSS Bagla, Balh, Mandi (HP)
+    - GSSS Bagragalu, Sarkaghat, Mandi (HP)
+    - GSSS Bagsaid,Thunag, Mandi (HP)
+    - GSSS Bagshar, Karsog,Mandi (HP)
+    - GSSS Bakhali, Chachiot, Mandi (HP)
+    - GSSS Bakhrot Karsog, Mandi (HP)
+    - GSSS Balag, Nihri, Mandi (HP)
+    - GSSS Baldwara, Baldwara,
+    - GSSS Bali- Chowki, BaliChowki,
+    - GSSS Balu,Sadar,Mandi (HP)
+    - GSSS Bandal, Bali Chowki, Mandi
+    - GSSS Bandhi, Sadar, Mandi (HP)
+    - GSSS Bara, Chachiot, Mandi (HP)
+    - GSSS Bari- Gumanu, Sadar, Mandi
+    - GSSS Barot, Padhar, Mandi (HP)
+    - GSSS Baroti, Dharmpur, Mandi (HP)
+    - GSSS Barswan,Balh, Mandi
+    - GSSS Barto, Sunder Nagar, Mandi (HP)
+    - GSSS Baryara,Kotli,Mandi
+    - GSSS Baryogi,Thunag, Mandi
+    - GSSS Bassi  (C), Chachiot, Mandi (HP)
+    - GSSS Bassi (JNR), Joginder Nagar, Mandi (HP)
+    - GSSS Batheri,Padhar, Mandi (HP)
+    - GSSS Batwara,Sunder Nagar,Mandi (HP)
+    - GSSS Behli,Nihri, Mandi (HP)
+    - GSSS Bhaderwar, Sarkaghat, Mandi
+    - GSSS Bhagehar, LadBharol, Mandi
+    - GSSS Bhambla, Baldwara, Mandi
+    - GSSS Bhangrotu,Balh, Mandi (HP)
+    - GSSS Bhangrotu(G), Balh,Mandi
+    - GSSS Bhanthal,Karsog, Mandi
+    - GSSS Bharari, Sarkaghat, Mandi
+    - GSSS Bharari(Seraj), Thunag, Mandi
+    - GSSS Bhararoo, Joginder
+    - GSSS Bhararpatt, LadBharol, Mandi
+    - GSSS Bhatkidhar, Thunag ,Mandi
+    - GSSS Bihni,Thunag, Mandi
+    - GSSS Bihun,Joginder Nagar,Mandi (HP)
+    - GSSS Bir-Tungal,Sadar, Mandi
+    - GSSS Brang, Dharmpur, Mandi (HP)
+    - GSSS Brokhri, Chachiot, Mandi
+    - GSSS Chachiot, Chachiot, Mandi
+    - GSSS Chail- Chowk, Chachiot, Mandi
+    - GSSS Cha-Ka- Dohra,SunderNagar,Man
+    - GSSS Chandesh, Sarkaghat,
+    - GSSS Chauntra, Joginder Nagar, Mandi (HP)
+    - GSSS Cheuni,Thunag, Mandi
+    - GSSS Chhamyar,Balh, Mandi
+    - GSSS Chhatri,Thunag, Mandi
+    - GSSS Cholthra, Sarkaghat,
+    - GSSS Chowk,Baldwara, Mandi
+    - GSSS Chowki Chandrahan,
+    - GSSS Chukku,Padhar, Mandi
+    - GSSS Churag,Karsog, Mandi
+    - GSSS Dadoh, Chachiot,Mandi
+    - GSSS Dassehra, Balh,Mandi
+    - GSSS Dehar,Sunder Nagar,Mandi (HP)
+    - GSSS Deori,Sadar, Mandi
+    - GSSS Dev-Brarta, Sarkaghat, Mandi (HP)
+    - GSSS Dev Dhar Chachiot, Mandi (HP)
+    - GSSS Dev Dhar(B), BaliChowki, Mandi (HP)
+    - GSSS Dhaner PatriGhat,
+    - GSSS Dhangiara,Chachiot,
+    - GSSS Dhar,Padhar,Mandi (HP)
+    - GSSS DharamPur, Dharmpur, Mandi
+    - GSSS Dharmehar, Padhar
+    - GSSS Dharwar Thach, Thunag,Mandi
+    - GSSS Dhawal, Sunder Nagar,Mandi (HP)
+    - GSSS Doghari, Nihri, Mandi
+    - GSSS Dohag ,Joginder Nagar,Mandi (HP)
+    - GSSS Drahal,Joginder Nagar,Mandi (HP)
+    - GSSS Drang,Padhar,Mandi
+    - GSSS Drubal, Joginder Nagar, Mandi (HP)
+    - GSSS Farsh, Sadar, Mandi (HP)
+    - GSSS GadaGussain, BaliChowki, Mandi (HP)
+    - GSSS Gaddidhar, Sandhol,
+    - GSSS Gagal, Balh,Mandi (HP)
+    - GSSS Galma, Balh, Mandi (HP)
+    - GSSS Galoo, Joginder Nagar, Mandi (HP)
+    - GSSS Gawalpur, Karsog, Mandi
+    - GSSS Gehra, Sarkaghat, Mandi
+    - GSSS Ghain,Nihri, Mandi (HP)
+    - GSSS Ghaniar, BaliChowki, Mandi (HP)
+    - GSSS Gharan,Sadar,Mandi (HP)
+    - GSSS Gharwasra, Sarkaghat, Mandi (HP
+    - GSSS Ghasnoo,Balh, Mandi
+    - GSSS Ghat,Bali Chowki,Mandi
+    - GSSS Ghiri, SunderNagar, Mandi
+    - GSSS Gohar ,Chachiot, Mandi (HP)
+    - GSSS Gokhra, Sadar,Mandi (HP)
+    - GSSS Golwan, Lad Bharol, Mandi
+    - GSSS Gopalpur, Sarkaghat, Mandi (HP)
+    - GSSS Gumma, Joginder Nagar,Mandi (HP)
+    - GSSS Gurkotha,Balh, Mandi (HP)
+    - GSSS Halyater,Balh, Mandi (HP)
+    - GSSS Harabag,Joginder Nagar,Mandi (HP)
+    - GSSS Hataun,Sadar,Mandi
+    - GSSS Hatgarh,Balh,Mandi
+    - GSSS Hawani, Sarkaghat,Mandi
+    - GSSS HeunPehad, Dharmpur,Mandi
+    - GSSS J/Nagar (B), Joginder Nagar, Mandi (HP)
+    - GSSS J/Nagar (G), Joginder Nagar,Mandi
+    - GSSS Jahal,Chachiot, Mandi
+    - GSSS JaiDevi,Sunder Nagar,Mandi
+    - GSSS Jamani,Sarkaghat, Mandi
+    - GSSS Janjehali, Thunag, Mandi
+    - GSSS Jaral,Nihri,Mandi
+    - GSSS Jarol (SNR), Sunder Nagar,Mandi
+    - GSSS Jarol (Thunag), Thunag
+    - GSSS Jassal, Karsog, Mandi
+    - GSSS Jhangi, Dharmpur, Mandi
+    - GSSS Jhatingri,Padhar, Mandi
+    - GSSS Jhungi,Nihri,Mandi
+    - GSSS Kamand (D),Nihri,Mandi
+    - GSSS Kamand (S),Sadar,Mandi
+    - GSSS Kamlah- Fort, Dharmpur,Mandi
+    - GSSS Kanaid,Sunder Nagar,Mandi (HP)
+    - GSSS Kandha,Karsog, Mandi
+    - GSSS Kao,Karsog,Mandi
+    - GSSS Kapahi, SunderNagar, Mandi
+    - GSSS Karkoh,Kotli,Mandi (HP)
+    - GSSS Karsog,Karsog,Mandi
+    - GSSS Kashauhal, Karsog,
+    - GSSS Kashmaila, Baldwara,
+    - GSSS Kashmblidhar, BaliChowki,Mandi (HP)
+    - GSSS Kataula,Sadar,Mandi
+    - GSSS Kathog,Padhar, Mandi
+    - GSSS Katindhi,Sadar, Mandi
+    - GSSS Katwachi, Chachiot,
+    - GSSS Kehnwal,Sadar, Mandi
+    - GSSS Keolidhar, Chachiot,Mandi
+    - GSSS Khakhriana, Balh,.
+    - GSSS Khaneol Bagra, Karsog,Mandi
+    - GSSS Khani, BaliChowki,
+    - GSSS Khanot,Baldwara, Mandi
+    - GSSS Kharsi,Chachiot, Mandi
+    - GSSS Kheel, Karsog, Mandi
+    - GSSS Kholanal, Bali Chowki, Mandi
+    - GSSS Khuddar,Joginder Nagar,Mandi (HP)
+    - GSSS Khuddi,LadBharol,
+    - GSSS Khudi- Khahan, Sarkaghat,Mandi (HP)
+    - GSSS Khuhan, Bali Chowki,Mandi
+    - GSSS Khunachi, Bali Chowki,Mandi
+    - GSSS Killing,Chachiot, Mandi
+    - GSSS KolniDhalwan, Baldwara,Mandi
+    - GSSS Kot-Hatli, Baldwara,Mandi
+    - GSSS Kothi-Gehri, Balh,Mandi
+    - GSSS Kothuwan, Sandhol, Mandi
+    - GSSS Kotli,Kotli,Mandi (HP)
+    - GSSS Kot- Moras, Sadar,Mandi
+    - GSSS Kot Snore,Sadar, Mandi (HP)
+    - GSSS Kot- Tungal,Kotli, Mandi
+    - GSSS Kufri, Padhar,Mandi (HP)
+    - GSSS Kuhnoo,Karsog
+    - GSSS Kujja-Balh, Sandhol, Mandi
+    - GSSS Kummi, Balh,Mandi
+    - GSSS Kutgarh,Padhar
+    - GSSS Kuthed,Karsog, Mandi
+    - GSSS Kuthera,Joginder Nagar,Mandi
+    - GSSS Lad- Bharol, LadBharol,
+    - GSSS Lalag, Karsog,
+    - GSSS Langna,Joginder Nagar,Mandi
+    - GSSS Lapas, Padhar, Mandi
+    - GSSS Lohara,Balh,
+    - GSSS Longni, Sarkaghat, Mandi
+    - GSSS Mahadev,Sunder Nagar,Mandi
+    - GSSS Mahog, Karsog,Mandi
+    - GSSS Mahunag, Karsog,
+    - GSSS Maindhi,Karsog, Mandi
+    - GSSS Majhaith, Baldwara,
+    - GSSS Majhwar,Sadar, Mandi
+    - GSSS Makreri, JoginderNagar,Mandi
+    - GSSS Maloh,Sunder Nagar,Mandi
+    - GSSS Mandap, Dharmpur,Mandi
+    - GSSS Mandi ( B),Sadar, Mandi
+    - GSSS Mandi (G),Sadar, Mandi
+    - GSSS Marhi,Dharmpur, Mandi
+    - GSSS Marothi,Karsog
+    - GSSS Maseran, Sarkaghat,
+    - GSSS Matroo,Joginder Nagar,Mandi (HP)
+    - GSSS Mehridhar, Thunag, Mandi
+    - GSSS Meramsit ,Balh, Mandi
+    - GSSS Morla,Dharmpur, Mandi
+    - GSSS Moviseri, Chachiot, Mandi
+    - GSSS Mundroo, Balh, Mandi
+    - GSSS Murrah, BaliChowki, Mandi
+    - GSSS Nabahi,Sarkaghat, Mandi
+    - GSSS NagwaiN,Sadar, Mandi
+    - GSSS Nanawan,Sadar,
+    - GSSS Nandi,Chachiot, Mandi
+    - GSSS Nanj,Karsog, Mandi
+    - GSSS Narayangarh,Bali Chowki,Mandi
+    - GSSS Nasloh, Sadar, Mandi
+    - GSSS Nauhali,Joginder Nagar,Mandi
+    - GSSS Nau- Pnau,Sadar, Mandi (HP)
+    - GSSS Nihri,Nihri,Mandi (HP)
+    - GSSS Nihri- sunah, Padhar, Mandi
+    - GSSS Nimelari, Joginder Nagar, Mandi
+    - GSSS Nishoo,Sadar, Mandi
+    - GSSS Ootpur, Lad Bharol, Mandi
+    - GSSS Padhar, Padhar, Mandi
+    - GSSS Pairi ,Balh,Mandi (HP)
+    - GSSS Panarsa, Sadar,Mandi (HP)
+    - GSSS Pandoh,Sadar,Mandi
+    - GSSS Pandole, LadBharol, Mandi
+    - GSSS Pangna,Karsog, Mandi
+    - GSSS Panjain,Bali Chowki,
+    - GSSS Panjalag, LadBharol,
+    - GSSS Paplog, Sarkaghat, Mandi
+    - GSSS Parwara, Chachiot, Mandi
+    - GSSS Phangwas, SunderNagar,Mandi
+    - GSSS Pokhi, Karsog, Mandi
+    - GSSS Porla, Karsog
+    - GSSS Pounta, Sarkaghat, Mandi
+    - GSSS PouraKothi,Nihri, Mandi
+    - GSSS Pressi,Nihri,Mandi
+    - GSSS Rajgarh,Balh, Mandi (HP)
+    - GSSS Rajwari,Balh,Mandi
+    - GSSS Rakhoh, Sarkaghat, Mandi
+    - GSSS Rakhota, Sarkaghat,
+    - GSSS Randhara,Sadar, Mandi
+    - GSSS Rewalsar, Balh,Mandi
+    - GSSS Rissa,Sarkaghat, Mandi
+    - GSSS Rohanda, Nihri,Mandi
+    - GSSS Ropa,Padhar, Mandi
+    - GSSS Ropri Kalehru, Joginder Nagar, Mandi
+    - GSSS S/Ghat (B), Sunder Nagar, Mandi
+    - GSSS S/Nagar (B), Sarkaghat,Mandi
+    - GSSS S/Nagar (G), SunderNagar,Mandi
+    - GSSS Sadhot, Sarkaghat,Mandi 37
+    - GSSS Sadyana, Sadar,Mandi
+    - GSSS Sahal,Padhar, Mandi
+    - GSSS Saigaloo,Kotli,Mandi
+    - GSSS Sainj- Bagra,Karsog, Mandi
+    - GSSS Sainthal, Joginder Nagar, Mandi (HP)
+    - GSSS Salot, BaliChowki, Mandi
+    - GSSS Salwana, Sunder Nagar, Mandi
+    - GSSS Samaila, Baldwara, Mandi
+    - GSSS Samour, Dharmpur, Mandi
+    - GSSS Sandhol, Sandhol, Mandi
+    - GSSS Sangalwara,  Thunag,    Mandi
+    - GSSS Sarachi,Thunag, Mandi
+    - GSSS Sarani, Padhar, Mandi
+    - GSSS Saraunjh,  Padhar, Mandi
+    - GSSS Sari, Sarkaghat, Mandi
+    - GSSS Sarkaghat (G), Sarkaghat, Mandi
+    - GSSS Saroa,Chachiot, Mandi
+    - GSSS Sawal,Sunder Nagar,Mandi (HP)
+    - GSSS Seoh, Concerned School
+    - GSSS Seri- Chehatigarh, Sadar,
+    - GSSS Seri-Kothi,Nihri, Mandi
+    - GSSS SerlaKhaboo, Balh,Mandi
+    - GSSS Shaindhal,  Karsog
+    - GSSS Shakra,Karsog, Mandi
+    - GSSS Shalla,Chachiot, Mandi
+    - GSSS Shankardehra, Thunag, Mandi
+    - GSSS Sharti, Bali Chowki, Mandi
+    - GSSS Shikawari, Thunag, Mandi
+    - GSSS Shiva-Badar, Sadar,Mandi
+    - GSSS ShivaKuther, Thunag,
+    - GSSS Shorshan, Karsog,
+    - GSSS Sianj,Chachiot, Mandi
+    - GSSS Sianji,Balh,Mandi (HP)
+    - GSSS Sidhpur, Dharampur,Mandi
+    - GSSS Sidhyani,Balh, Mandi
+    - GSSS Slapper, SunderNagar, Mandi
+    - GSSS Soma Kothi, Karsog, Mandi
+    - GSSS Soma Nachni, Bali Chowki,
+    - GSSS Sudhar, Padhar, Mandi
+    - GSSS Swad, Padhar, Mandi
+    - GSSS T/Sidhyani, Baldwara,Mandi
+    - GSSS Taleli, SunderNagar, Mandi
+    - GSSS Talyahar,Sadar, Mandi
+    - GSSS Tandu, Sadar, Mandi
+    - GSSS Tanehar, Dharmpur,
+    - GSSS Tattapani,Karsog, Mandi
+    - GSSS Taur- Khola, Sandhol, Mandi
+    - GSSS Tawan,Balh,Mandi
+    - GSSS Tebban, Karsog,Mandi
+    - GSSS Thachi, BaliChowki, Mandi
+    - GSSS Thalout, Sadar,Mandi
+    - GSSS Thaltu- khod, Padhar, Mandi
+    - GSSS Thona, Sarkaghat, Mandi
+    - GSSS Thunag, Thunag, Mandi
+    - GSSS Tihra ,Sandhol, Mandi
+    - GSSS Tihri,Sadar,Mandi (HP)
+    - GSSS Tikaroo, Joginder Nagar, Mandi
+    - GSSS Tikkar, Sarkaghat, Mandi
+    - GSSSTraimbali, Sadar, Mandi
+    - GSSS Traur,Chachiot,.
+    - GSSS Trifalghat, Baldwara, Mandi
+    - GSSSTullah, LadBharol, Mandi
+    - GSSS Urla, Padhar, Mandi
+    - GHS Alipabo, Joginder Nagar,Mandi
+    - GHS Alsu, Sunder Nagar, Mandi
+    - GHS Arang, Padhar,Mandi
+    - GHS Aut, Sadar,Mandi
+    - GHS Babli, Padhar, Mandi
+    - GHS Badehan, Nihri, Mandi
+    - GHS Bag PANDOL, LadBharol,Mandi
+    - GHS Bagi Bhanwas, BaliChowki , Mandi
+    - GHS Bahri, Dharampur, Mandi
+    - GHS Balh, Padhar, Mandi
+    - GHS Balt, Balh, Mandi
+    - GHS Bandli, Nihri, Mandi
+    - GHS Banerdhi ,D/pur, Mandi
+    - GHS Bardhan, Padhar, Mandi
+    - GHS Bari, Sunder Nagar,Mandi
+    - GHS Beena, Sunder Nagar,
+    - GHS Behli Sapnot, Karsog,Mandi
+    - GHS Behna, Balh, Mandi
+    - GHS Belardhar, Karsog,
+    - GHS Beri, Sandhol, Mandi
+    - GHS Bhadiar, Dharampur,
+    - GHS Bhalan, Nihri, Mandi
+    - GHS BHAMSOI, Aut, Mandi
+    - GHS Bhargaon, Kotli, Mandi
+    - GHS Bihandhar, Sadar, Mandi
+    - GHS Bijian Dhalwan, Sadar,Mandi
+    - GHS Binaul, Sadar, Mandi
+    - GHS Borat, Nihri, Mandi
+    - GHS BurahtaGohar, Mandi
+    - GHS Chalaunti, Sadar,Mandi
+    - GHS Chambi, Sunder Nagar,Mandi
+    - GHS Chaplandidhar, Thunag,Mandi
+    - GHS Chaukri, Balh, Mandi
+    - GHS Chauridhar, Karsog,
+    - GHS Chhajwan Khaboo, Balh,Mandi
+    - GHS Chhandyara, Karsog,
+    - GHS Chhater Pipli, Dharampur,Mandi
+    - GHS Cholangarh, Dharampur, Mandi
+    - GHS Chouri, Sarkaghat,
+    - GHS DHABEHAR, Bali chowki,Mandi
+    - GHS DharKandhloo, Karsog, Mandi
+    - GHS Dharnda , Sunder Nagar,Mandi
+    - GHS Dharotdhar, Chachiot, Mandi
+    - GHS GAHANG, Padhar,
+    - GHS Garlog, DRANG, Mandi
+    - GHS Gatti,Balh,Mandi
+    - GHS GHAMBHAR ,Balh,
+    - GHS Ghanghnoo, Sunder Nagar,Mandi
+    - GHS Giun, Dharampur, Mandi
+    - GHS Golhan, Chachiot, Mandi
+    - GHS Graman, Padhar, Mandi
+    - GHS Gugardhar, Karsog,Mandi HP
+    - GHS Gwali, Padhar, Mandi
+    - GHS Hallan,Thunag, Mandi
+    - GHS Halog Ichhani, Sadar, Mandi
+    - GHS Haraboi, Nihri, Mandi
+    - GHS Hukkal, Sarkaghat,
+    - GHS Jakheru, Balh,Mandi
+    - GHS JANJHAR, Chachiot,
+    - GHS Jhor,Balh,Mandi
+    - GHS Kahnoo, Karsog, Mandi
+    - GHS Kalahod, Sunder Nagar,Mandi
+    - GHS Kalthar, Baldwara,
+    - GHS Kandar, Sunder Nagar,Mandi
+    - GHS Kandha, Thunag, Mandi
+    - GHS Kandha Sorta,Chachiot,Mandi
+    - GHS Kango Ka Gehra, Sarkaghat, Mandi
+    - GHS Karsal, LadBharol,
+    - GHS Kashour, Seraj,Mandi
+    - GHS Kathachi, Nihri, Mandi
+    - GHS Kathlag, Sadar, Mandi
+    - GHS Kehri, Baldwara, Mandi
+    - GHS KELTI, Thunag, Mandi HP
+    - GHS Khaddar, LadBharol,
+    - GHS Khalanoo, Kotli, Mandi
+    - GHS Kharihar, Lad Bharol,
+    - GHS Khauli, Bali chowki,Mandi HP
+    - GHS Khini, Sadar, Mandi
+    - GHS Kinder, Nihri, Mandi
+    - GHS Kolang, LadBharol,
+    - GHS Koon,Sandhol, Mandi HP
+    - GHS Koon,Seraj,Mandi
+    - GHS Koot,Nachan, Madi
+    - GHS Kothi, Balh, Mandi
+    - GHS Lamb Safar, Thunag, Mandi
+    - GHS Leda, Balh,Mandi
+    - GHS Majhagan, Nihri,Mandi
+    - GHS Majharnoo, Joginder Nagar,Mandi
+    - GHS Manaroo, Joginder Nagar, Mandi
+    - GHS Mandal, Balh, Mandi
+    - GHS Mani, BaliChowki, Mandi
+    - GHS Manjhkhetar, Sunder Nagar,Mandi
+    - GHS Matehal, Karsog,Mandi
+    - GHS Mathiana, Padhar, Mandi
+    - GHS Matiara, Baldwara, Mandi
+    - GHS Megal, Sadar, Mandi
+    - GHS Mehani, Sadar, Mandi
+    - GHS MuhluKhamradha Balichowki, Mandi
+    - GHS Nalan, Sadar, Mandi
+    - GHS Nalyana, Sandhol, Mandi
+    - GHS Narwadi, Nachan,Mandi
+    - GHS NAUN, Chachiot,Mandi
+    - GHS Oridhar, Sadar, Mandi
+    - GHS Palhota, Sunder Nagar,Mandi
+    - GHS Paplotu, LadBharol,Mandi
+    - GHS Parsada Hawani, Sarkaghat,Mandi
+    - GHS Phagwao, Sunder Nagar,Mandi
+    - GHS Pingla, Sarkaghat,Mandi
+    - GHS PIPLAGALOO, Chachiot,Mandi HP
+    - GHS RASAINGALU, Sarkaghat,Mandi
+    - GHS Ratti, Balh, Mandi
+    - GHS Rekhera, Dharampur, Mandi
+    - GHS Reonsi, Chachiot, Mandi
+    - GHS Reur,Balh,Mandi
+    - GHS Reur, Dharampur, Mandi
+    - GHS RICHHANI, Karsog,Mandi
+    - GHS RIYAGARI, Sadar,Mandi
+    - GHS Ropa, Sadar, Mandi
+    - GHS Sagnehar, Joginder Nagar,Mandi
+    - GHS Sahaj, Karsog, Mandi
+    - GHS Sakroha,Balh, Mandi
+    - GHS Sarkidahr u/c Rewalsar,Balh,Mandi HP
+    - GHS Segal, Nihri,Mandi
+    - GHS Sehli, Sunder Nagar,Mandi
+    - GHS Seri Batwara, BaliChowki,Mandi
+    - GHS Seru , J/Nagar, Mandi
+    - GHS, SHALA-NISHAR, Sadar, Mandi
+    - GHS Shodadhar, Thunag, Mandi
+    - GHS Silag, Padhar, Mandi
+    - GHS Simas, LadBharol,Mandi HP
+    - GHS Siun, Padhar,Mandi
+    - GHS Sohar, Sunder Nagar, Mandi
+    - GHS Sudhrani, BaliChowki, Mandi
+    - GHS Sulpurbahi, Sarkaghat,Mandi
+    - GHS Talehan ,Karsog, Mandi
+    - GHS Tandi, Sadar, Mandi HP175001
+    - GHS Tarswan, Padhar, Mandi
+    - GHS Tepar, Sadar, Mandi
+    - GHS Traimbali, Joginder Nagar, Mandi
+    - GHS Tumman, Karsog, Mandi
+    - GHS Tunna, Chachiot, Mandi
+    - GSSS Seribanglow, Karsog
+  - All Schools of District Shimla
+    - GSSS ARHAL
+    - GSSS B0UR
+    - GSSS BADHAL
+    - GSSS BADSHAL DHARARA
+    - GSSS BAGAIN
+    - GSSS BAGAL (BAGHAL)
+    - GSSS BAGALTI
+    - GSSS BAGHI
+    - GSSS BAHALI
+    - GSSS BAJROLIPUL
+    - GSSS BALAG
+    - GSSS BALDEYAN
+    - GSSS BALSA
+    - GSSS BAMTA
+    - GSSS BANUNA
+    - GSSS BARAGAON
+    - GSSS BARTHATA
+    - GSSS BARTOO
+    - GSSS BASADHAR
+    - GSSS BASANTPUR
+    - GSSS BEOLIA
+    - GSSS Bhaloon- Kainchi
+    - GSSS BHALU
+    - GSSS Bharach (Naingarh)
+    - GSSS BHARAN
+    - GSSS BHARARIA
+    - GSSS BHARNOO
+    - GSSS BHATTA KUFAR
+    - GSSS BHONT
+    - GSSS BHUTTI
+    - GSSS BIJMAL
+    - GSSS BOILAEUGANJ
+    - GSSS BOSARI
+    - GSSS BYCHARI
+    - GSSS CHALAL THACHI
+    - GSSS CHANAIR
+    - GSSS CHANAWAG
+    - GSSS CHARIDRAHAN
+    - GSSS CHEOG
+    - GSSS CHHOTA SHIMLA
+    - GSSS CHIKHAR
+    - GSSS CHIRGAON
+    - GSSS CHIRGAON (GIRLS)
+    - GSSS CHOPAL
+    - GSSS DADI-RAWAT
+    - GSSS DALGAON
+    - GSSS DANSA
+    - GSSS DARGI
+    - GSSS DARKALI
+    - GSSS DEEM
+    - GSSS DEHA
+    - GSSS DEIYA
+    - GSSS DELATH
+    - GSSS DEORI KHANETI
+    - GSSS DEOT
+    - GSSS DEOTHI (Rampur)
+    - GSSS DEVGARH
+    - GSSS DEwathi Balson
+    - GSSS DHABAS
+    - GSSS DHALLI
+    - GSSS DHAMANDRI
+    - GSSS Halog DHAMI
+    - GSSS DHAMWARI
+    - GSSS DHAR
+    - GSSS DHAR TARPUNOO
+    - GSSS DHARAMPUR
+    - GSSS DHAR- CHANDANA
+    - GSSS DHARECH
+    - GSSS DHAR-GAURA
+    - GSSS DHAROGRA
+    - GSSS DHOTALI
+    - GSSS DODRA
+    - GSSS DOFDA
+    - GSSS DOMEHAR
+    - GSSS DUBLU
+    - GSSS DUGIYANI
+    - GSSS DURGAPUR
+    - GSSS DUTT NAGAR
+    - GSSS GADDAKUFRI
+    - GSSS GANVI
+    - GSSS GAONSARI
+    - GSSS GAUNTH
+    - GSSS GHAINI
+    - GSSS GLANI
+    - GSSS GHANAHATTI
+    - GSSS GHOOND
+    - GSSS GILTRAI
+    - GSSS GINYAH
+    - GSSS GUMMA Nerwa
+    - GSSS GUMMA
+    - GSSS GUMMA Basantpur
+    - GSSS GUMMA(K)
+    - GSSS HALLAU
+    - GSSS HIMRI
+    - GSSS HIRAH
+    - GSSS IRA
+    - GSSS JAIS Jhokhar
+    - GSSS JANEDGHAT
+    - GSSS JANGLA
+    - GSSS JAUNI
+    - GSSS JEORI
+    - GSSS JHAGTAN
+    - GSSS JHAKRI
+    - GSSS JHARAG NAKRARI
+    - GSSS JHARKOT (SARAS)
+    - GSSS JHIKNIPUL
+    - GSSS JHINA
+    - GSSS JISKOON
+    - GSSS JUBAR
+    - GSSS JUBBAL (BOYS)
+    - GSSS JUBBAL (GIRLS)
+    - GSSS JUGGAR
+    - GSSS JUNGA
+    - GSSS KADIWAN
+    - GSSS KAFLAh
+    - GSSS KASHAPATH
+    - GSSS KAINA
+    - GSSS KALBOG
+    - GSSS KALOTI
+    - GSSS KANDA- BANAH
+    - GSSS KANDAL
+    - GSSS KANGAL
+    - GSSS KAOBIL
+    - GSSS KARASA
+    - GSSS KARYALI
+    - GSSS KATHOG
+    - GSSS KEDI
+    - GSSS KELVI
+    - GSSS KEWAR (DODRA)
+    - GSSS KHABAL
+    - GSSS KHADDAR
+    - GSSS KHAIRA
+    - GSSS KHALAG
+    - GSSS KHALINI
+    - GSSS KHAMADI
+    - GSSS KHANETI- SADOCH
+    - GSSS KHASHADHAR
+    - GSSS KHATNOL
+    - GSSS KHUNNI
+    - GSSS KIAR
+    - GSSS KIAR KOTI
+    - GSSS KIARA
+    - GSSS KIARI
+    - GSSS KIARTOO
+    - GSSS KINNU
+    - GSSS KOHBAGH
+    - GSSS KOT GEHA
+    - GSSS KOT SHILARU
+    - GSSS KOTGARH
+    - GSSS KOTI
+    - GSSS KOTIGHAT
+    - GSSS KOTKHAI (BOYS)
+    - GSSS KOTKHAI (GIRLS)
+    - GSSS KUDDU
+    - GSSS KUFRI
+    - GSSS KUI (BACHHUNCH)
+    - GSSS KUMARSAIN
+    - GSSS KUNGALBALTI
+    - GSSS KUPVI
+    - GSSS KUTARA
+    - GSSS KUTHAR (Balson)
+    - GSSS KUTHAR (Nerwa)
+    - GSSS KUTHARI
+    - GSSS LAKHADHAR
+    - GSSS LAKKAR BAZAR SHIMLA (GIRLS)
+    - GSSS LALPANI SHIMLA (BOYS)
+    - GSSS LOWER KOTI
+    - GSSS M/TIPPER
+    - GSSS MACHOTI
+    - GSSS MAHASU
+    - GSSS MAHORI
+    - GSSS MAILAN
+    - GSSS MAJHAR
+    - GSSS MAJHEOTI
+    - GSSS MALAT
+    - GSSS MALENDI
+    - GSSS MANDAL
+    - GSSS MANDHOL
+    - GSSS MANDHORGHAT
+    - GSSS MANEOTI
+    - GSSS MARAOG
+    - GSSS MASHOBRA
+    - GSSS MASLI
+    - GSSS MATAL Matiana
+    - GSSS MEHLI
+    - GSSS MELTHI
+    - GSSS MOOLKOTI
+    - GSSS MUNDAGHAT
+    - GSSS MUNISH BAHLI
+    - GSSS NAG JUBBAR
+    - GSSS NAHAUL
+    - GSSS NANAHAR
+    - GSSS NANDPUR
+    - GSSS NANKHARI
+    - GSSS NARAIN
+    - GSSS NARKANDA
+    - GSSS NAURA-BORA
+    - GSSS NEEN
+    - GSSS NERI NAGAR
+    - GSSS NERWA
+    - GSSS OGLI
+    - GSSS OKHRU
+    - GSSS PABAN
+    - GSSS PAHAL
+    - GSSS PANDOA
+    - GSSS PANDRANU
+    - GSSS PATTUKHAR
+    - GSSS PEKHA
+    - GSSS PHAGLI
+    - GSSS PIRAN
+    - GSSS PAURIA
+    - GSSS PORTMORE (GIRLS)
+    - GSSS PUJARLI-3
+    - GSSS PUJARLI-4
+    - GSSS PULBAHAL
+    - GSSS PURAG
+    - GSSS RACHOLI
+    - GSSS RAJHANA
+    - GSSS RAM NAGAR
+    - GSSS RAMPUR (BOYS)
+    - GSSS RAMPUR (GIRLS)
+    - GSSS RAMPURI KEONTHAL
+    - GSSS RANOL
+    - GSSS RATHAL
+    - GSSS RATNARI
+    - GSSS RAWLA-KIAR
+    - GSSS RINJAT
+    - GSSS ROHAL
+    - GSSS ROHRU (BOYS)
+    - GSSS ROHRU (GIRLS)
+    - GSSS RRM NOGLI
+    - GSSS RUSLAH
+    - GSSS SAINJ
+    - GSSS SAINTARI
+    - GSSS SAMOLI
+    - GSSS SANDHU
+    - GSSS SANJAULI
+    - GSSS SANSOG
+    - GSSS SARAHAN BUSHEHAR
+    - GSSS SARAIN
+    - GSSS SARI Chopal
+    - GSSS SARI
+    - GSSS SARIBASA
+    - GSSS SAROG
+    - GSSS SAROT
+    - GSSS SARPARA
+    - GSSS Saraswati Nagar
+    - GSSS SHAKRAH
+    - GSSS SHAMATHLA
+    - GSSS SHAMLAGHAT
+    - GSSS SHAMTHA
+    - GSSS SHARONTHA
+    - GSSS SHEEL
+    - GSSS SHILLA
+    - GSSS SHINGLA
+    - GSSS SHIWAN
+    - GSSS SHOGHI
+    - GSSS SHOLI
+    - GSSS SOLANG
+    - GSSS SUMMER HILL
+    - GSSS SUMMERKOT
+    - GSSS SUNNI
+    - GSSS TAKLECH
+    - GSSS TANGNU
+    - GSSS TAYALI
+    - GSSS TELOR
+    - GSSS THAILLA
+    - GSSS THAROACH
+    - GSSS THAROLA
+    - GSSS THELI CHAKTI
+    - GSSS THEOG (BOYS)
+    - GSSS THEOG (GIRLS)
+    - GSSS TIKKAR (J&K)
+    - GSSS TIKKER
+    - GSSS TIKKERI- NEWAL
+    - GSSS TOTU
+    - GSSS TUTIKANDI
+    - GSSS VIRGARH
+    - GHS,Bag
+    - GHS Bagri
+    - GHS Bajathal
+    - GHS Bandur
+    - GHS Charoli
+    - GHS Chowkia
+    - GHS Dakahal
+    - GHS Damyana
+    - GHS Janahan
+    - GHS Jorna
+    - GHS Kanda
+    - GHS Karati
+    - GHS Khagna
+    - GHS Kishore
+    - GHS Lingzar
+    - GHS Mashot
+    - GHS Mashrain
+    - GHS Nagan
+    - GHS Shaila
+    - GHS Shilan
+    - GHS Shawala
+    - GHS Soyal
+    - GHS Thooth
+    - GHS Alawang
+    - GHS Bakhol
+    - GHS Chebri
+    - GHS Dakhal
+    - GHS Deorighat
+    - GHS Galeha
+    - GHS Kharapathar
+    - GHS Kharla
+    - GHS Kothi
+    - GHS Nalaban
+    - GHS Nagan
+    - GHS Saskir
+    - GHS Seri
+    - GHS Tahu
+    - GHS Bagthal
+    - GHS Bharech
+    - GHS Chairh
+    - GHS Dabri
+    - GHS Dhali
+    - GHS Gharech
+    - GHS Nav Bahar
+    - GHS Patgehar
+    - GHS Padechi
+    - GHS Tikker
+    - GHS Vikas Nagar
+    - GHS Badhawali
+    - GHS Dev Nagar
+    - GHS Gahan
+    - GHS Jaghori
+    - GHS Jahu
+    - GHS Jarashi
+    - GHS Kareri
+    - GHS Kharahan
+    - GHS Kiyao
+    - GHS Koot
+    - GHS Kuhal
+    - GHS Lailan
+    - GHS Lalsa
+    - GHS Shahdhar
+    - GHS Mashnoo
+    - GHS Majhewali
+    - GHS Munish
+    - GHS Nirath
+    - GHS Palzara
+    - GHS Phancha
+    - GHS Sanarsa
+    - GHS Amboi
+    - GHS Andhra
+    - GHS Barall
+    - GHS Barara
+    - GHS Bhamnoli
+    - GHS Bashla
+    - GHS Chilala
+    - GHS Diswani
+    - GHS Jabal
+    - GHS Jakha
+    - GHS Janglik
+    - GHS Jarkot
+    - GHS Khangteri
+    - GHS Kharot
+    - GHS Munchhara
+    - GHS Seema
+    - GHS Shekhal
+    - GHS Shiladesh
+    - GHS Sunder Nagar
+    - GHS Todsa
+    - GHS Anandpur
+    - GHS Bamot
+    - GHS Banoti
+    - GHS Bharara
+    - GHS Chanog
+    - GHS Garkahan
+    - GHS Mandri
+    - GHS Jabri
+    - GHS Kashmal Ka Pani
+    - GHS Mool Bari
+    - GHS Nehra (B)
+    - GHS Nehra( G)
+    - GHS Sehal
+    - GHS Sandoa
+    - GHS Uprla Sanog
+    - GHS Annadale
+    - GHS Bharari
+    - GHS Chaura Maidan
+    - GHS Jakhu
+    - GHS Kaithu
+    - GHS krishna nagar
+    - GHS Bani
+    - GHS Bathlawag
+    - GHS Bharairi
+    - GHS Bhogra
+    - GHS Dadas
+    - GHS Janoti
+    - GHS Jarai
+    - GHS Kacheri
+    - GHS Mahog
+    - GHS Kihri
+    - GHS Majhrana
+    - GHS Mundu
+    - GHS Sehmal
+    - GHS Teshan
+    - GHS Thanedhar
+  - All Schools of District Sirmaur
+    - GSSS Ajoli, Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Amboya,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Apron, Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Bheron, Tehsil Nahan, Distt. Sirmour.
+    - GSSS Banour,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Bhagani,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Bhawai,Tehsil Sangarh,
+    - GSSS Beacher ka Bag, Tehsil Dadahu, Distt. sirmour.
+    - GSSS Bharog Baneri,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Bhatgarh,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Bhalar Bhalona,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Barma Papri,Tehsil Nahan, Distt. Sirmour.
+    - GSSS Bankla,Tehsil Nahan, Distt. Sirmour.
+    - GSSS BirlaTehsil Dadahu, Distt. sirmour.
+    - GSSS Banethi,Tehsil Nahan, Distt. Sirmour.
+    - GSSS Baghthan,Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Basahan,Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Bharoli, Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Bhanog ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Bakras, Tehsil Shillai, Distt. Sirmour.
+    - GSSS Barwas, Tehsil Kamroo. Distt.
+    - GSSS Boghdhar,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Bata Mandi,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Bandli Dadas, Tehsil Shillai, Distt. Sirmour.
+    - GSSS Bikram Bag, Tehsil Nahan, Distt. Sirmour.
+    - GSSS Bongli Khetch, ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Bhajond,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Chhachheti, Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Chakli,Tehsil Nahan,
+    - GSSS Chandni,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Chambidhar ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Charna,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Chhogtali ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Chowki Marigwal,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Dadahu,
+    - GSSS Dana Barag, Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Deva Manal,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Dhaun, Tehsil, Nahan
+    - GSSS Deothi Majhgaon ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Dharampur ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Daron Deveria, Tehsil Sarahan, Distt. Sirmour.
+    - DPEGSSS Dahan ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Dhar Tikkri ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Drabil, Tehsil Shillai, Distt.
+    - GSSS Daya, Tehsil Shillai, Distt.
+    - GSSS Dinger Kinner, Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Dudham Matiana ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Ghandoori,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Galanaghat,Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Gorkhuwala, Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Gagal shikore, Tehsil Sarahan, Distt. Sirmour.
+    - GHS Gadol pirag ,Teshil Rajgarh,
+    - GSSS Habban ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Hallan, Tehsil Shillai, Distt. Sirmour.
+    - GSSS Haripurdhar, Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Haripur Khol, Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS jamniwala,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS jamta,Tehsil Nahan,
+    - GSSS Jabbal Ka Bag,Tehsil Nahan,
+    - GSSS Jaihar,
+    - GSSS jadol Taproli ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS jarwa Juneli, Tehsil Shillai,
+    - GSSS Jhakhando, Tehsil Shillai, Distt. Sirmour.
+    - GSSS Jammu Koti, Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Jamna, Tehsil Kamroo. Distt. Sirmour.
+    - GSSS Khood,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS koti Dhiman, Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Kolar,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS kaulawala Bhood,Tehsil Nahan, Distt. Sirmour.
+    - GSSS kala Amb,Tehsil Nahan, Distt. Sirmour.
+    - GSSS Kiari,Tehsil Nahan, Distt. Sirmour.
+    - GSSS kaloh,Tehsil Sarahan, Distt. Sirmour.
+    - GSSS kangar Dharyar, Tehsil Sarahan, Distt. Sirmour.
+    - GSSS kamroo, Tehsil Kamroo. Distt.
+    - GSSS Kanti- Mashwa, Tehsil Kamroo. Distt. Sirmour.
+    - GSSS Kaffota, Tehsil Kamroo. Distt. Sirmour.
+    - GSSS Korga,Tehsil Paonta Sahib, Distt. Sirmour.
+    - GSSS Korag, Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Kathwar, Tehsil Kamroo. Distt.
+    - GSSS Kandiyari, Tehsil Shillai, Distt. Sirmour.
+    - GSSS Koti Bounch, Tehsil Shillai, Distt. Sirmour.
+    - GSSS Kota Pab, Tehsil Kamroo. Distt. Sirmour.
+    - GSSS Kujji,Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Killour,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Kotla Bangi ,Teshil Rajgarh,
+    - GSSS Kamlar,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Kharkan, Tehsil Shillai, Distt.
+    - GSSS Kotla Mangan, Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Kotla Barog ,Teshil Rajgarh,
+    - GSSS Ludhiana,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Lana Pallar,Tehsil Sangarh,
+    - GSSS Lana Chetta,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Manpur Devra, Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Majra, Tehsil Paonta Sahib,
+    - GSSS Moginand,Tehsil Nahan, Distt. Sirmour.
+    - GSSS Marighat,Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Mandiaghat, ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Mehando Bag, Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Mangarh,Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Millah, Tehsil Shillai, Distt.
+    - GSSS Mattar,Tehsil Nahan, Distt. Sirmour.
+    - GSSS Mandwatch,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Manal Douchi, Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Muglawala Kartarpur
+    - GSSS Misserwala,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Nihalgarh,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Nohradhar,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Nahan(B),Tehsil Nahan, Distt. Sirmour.
+    - GSSS Nahan(G),Tehsil Nahan, Distt. Sirmour.
+    - GSSS Naina Tikker, Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Narag,Tehsil Sarahan,
+    - GSSS Nagheta,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Nainidhar, Tehsil Shillai, Distt. Sirmour.
+    - GSSS Paonta(B),Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Paonta(G),Tehsil Paonta Sahib, Distt.
+    - GSSS Panar,Tehsil Dadahu, Distt. sirmour.
+    - GSSS Panog,
+    - GSSS Puruwala,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Pipliwala(G), Tehsil Paonta Sahib, Distt.
+    - GSSS Punnerdhar, Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Panjahal, Tehsil Nahan, Distt.
+    - GSSS Pallion,Tehsil Nahan, Distt. Sirmour.
+    - GSSS Palhori,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Phagoo ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Pabiana ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Panwa,Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Rajana,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Rampur Bharapur,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Rama,Tehsil Nahan,
+    - GSSS Rajgarh
+    - GSSS Ronhat,
+    - GSSS Rampurghat, Tehsil Paonta Sahib, Distt.
+    - GSSS Shargaon
+    - GSSS Sataun,Tehsil Paonta
+    - GSSS Shillai, Tehsil Shillai, Distt.
+    - GSSS Shivpur,Tehsil Paonta
+    - GSSS Sangrah,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Sangna Satahan, Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Sher Tendula, Tehsil
+    - GSSS Surla,Tehsil Nahan, Distt. Sirmour.
+    - GSSS Sainwala(N), Tehsil Nahan, Distt. Sirmour.
+    - GSSS Sanora , Teshil Rajgarh, Distt.
+    - GSSS Sarahan (B), Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Sarahan(G), Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Sarsoo,Tehsil Sarahan, Distt. Sirmour.
+    - GSSS Sharli, Tehsil Kamroo. Distt.
+    - GSSS Sanio Deedag ,Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Sainj
+    - GSSS Shawga , Teshil Rajgarh, Distt.
+    - GSSS Shadiyar,Tehsil Paonta Sahib, Distt. Sirmour
+    - GSSS Soda Dhiari, Teshil Rajgarh, Distt. Sirmour.
+    - GSSS Sirmouri Mandir, Tehsil Sarahan,
+    - GSSS Toka Nagla,Tehsil Paonta
+    - GSSS Trilokpur,Tehsil Nahan, Distt. Sirmour.
+    - GSSS Tatiana, Tehsil Kamroo. Distt.
+    - GSSS Timbi, Tehsil Shillai, Distt.
+    - GSSS Wasni,Tehsil Sarahan, Distt. Sirmour.
+    - GHS Anji Banuna,Tehsil Sarahan, Distt. Sirmour.
+    - GHS Ajroli, Tehsil Shillai, Distt. Sirmour.
+    - GHS Banona, Tehsil Sarahan, Distt. Sirmour.
+    - GHS Banah Ki ser, Tehsil Sarahan, Distt. Sirmour.
+    - GHS Barthal Madhana,Tehsil Paonta Sahib, Distt.
+    - GHS Behral,Tehsil Paonta
+    - GHS Bhuira
+    - GHS Bohlion,Tehsil Nahan,
+    - GHS Barol,Tehsil Sangarh,
+    - GHS Bankla- 2,Tehsil Nahan, Distt.
+    - GHS Bandal
+    - GHS Chou Boggar,Tehsil Sangarh, Distt. Sirmour.
+    - GHS Chamenji, Teshil Rajgarh, Distt. Sirmour.
+    - GHS Chokar, Tehsil Sangrah, Distt. Sirmour.
+    - GHS Choras,Tehsil Sangarh, Distt. Sirmour.
+    - GHS Dadahu (G), Tehsil Dadahu, Distt. sirmour.
+    - GHS Danda Pagar, Tehsil Paonta Sahib, Distt. Sirmour
+    - GHS Deori Kharan, Tehsil Shillai, Distt. Sirmour.
+    - GHS Deval Tikkari,Teshil Rajgarh, Distt. Sirmour.
+    - GHS Devna Thanga, Tehsil Sangarh, Distt. Sirmour.
+    - GHS Dhagera,Tehsil Nahan, Distt. Sirmour.
+    - GHS Dhar, Tehsil Kamroo. Distt. Sirmour.
+    - GHS Dharoti (Rajgarh), Teshil Rajgarh, Distt. Sirmour.
+    - GHS Dharoti (Sarahan), Tehsil Sarahan, Distt. Sirmour.
+    - GHS Dibber,Tehsil Sangarh, Distt. Sirmour.
+    - GHS Dang Ruhana, Tehsil Paonta, Distt. sirmour.
+    - GHS Dungi,Tehsil Sangarh, Distt. Sirmour.
+    - GHS Dhaili,Tehsil Sangarh, Distt. Sirmour.
+    - GHS Dhigyali,Tehsil Paonta Sahib, Distt. Sirmour
+    - GHS Digwa, Tehsil Shillai, Distt.
+    - GHS Dahkawala, Tehsil Nahan, Distt. Sirmour.
+    - GHS Dahar, Tehsil Kamroo. Distt. Sirmour.
+    - GHS Doon Deria,Teshil Rajgarh, Distt. Sirmour.
+    - GHS Gehal
+    - GHS Ghaton,Tehsil Sangarh, Distt. Sirmour.
+    - GHS Gojjar,Tehsil Paonta
+    - GHS Jamli,Tehsil Nahan,
+    - GHS Jangla bhood, Tehsil Nahan, Distt. Sirmour.
+    - GHS Jarag,Tehsil Dadahu, Distt. sirmour.
+    - GHS Jaswin, Tehsil Kamroo. Distt. Sirmour.
+    - GHS Kalatha,Tehsil Paonta
+    - GHS Kansar,Tehsil Paonta Sahib, Distt. Sirmour
+    - GHS Khala Kyar, Tehsil Kamroo.
+    - GHS Khodri Majri, Tehsil Paonta Sahib, Distt. Sirmour
+    - GHS Kishanpura, Tehsil Paonta Sahib, Distt.
+    - GHS  kotla Panjola, Teshil Rajgarh, Distt. Sirmour.
+    - GHS Kajwa,Tehsil Sangarh, Distt. Sirmour.
+    - GSSS Kurla Kharak, Tehsil Paonta Sahib, Distt. Sirmour
+    - GHS Kotri Bias, Tehsil Paonta Sahib, Distt. Sirmour
+    - GHS Kuffer Kaira, Tehsil Sangarh, Distt. Sirmour.
+    - GHS Kotla Molar, Tehsil Sangarh, Distt. Sirmour.
+    - GHS Lajhogari, Tehsil Sarahan, Distt. Sirmour.
+    - GHS Lohgarh,Tehsil Paonta Sahib, Distt.
+    - GHS maina
+    - GHS Malgaon,Tehsil Nahan, Distt. Sirmour.
+    - GHS Malhoti,Tehsil Sarahan, Distt. Sirmour.
+    - GHS Mandlahan, Tehsil Nahan, Distt. Sirmour.
+    - GHS Malgan,Tehsil Sarahan, Distt. Sirmour.
+    - GHS Mahipur,Tehsil Nahan, Distt. Sirmour.
+    - GHS Malonwala, Tehsil Nahan, Distt. Sirmour.
+    - GHS Naya, Tehsil Shillai, Distt.
+    - GHS Naya gaon, Tehsil Sarahan, Distt. Sirmour.
+    - GHS Nehar Sawar, Tehsil Dadahu, Distt. sirmour.
+    - GHS Nawada,Tehsil Paonta Sahib, Distt. Sirmour
+    - GHS Nihog,Tehsil Nahan, Distt. Sirmour.
+    - GHS Nahan (Cantt), Tehsil Nahan, Distt. Sirmour.
+    - GHS Naurangabad, Tehsil Paonta Sahib, Distt.
+    - GHS Nai Neti, Tehsil Rajgarh,
+    - GHS Parduni,Tehsil Paonta
+    - GHS Pamta, Tehsil Kamroo. Distt.
+    - GHS Pocca, Tehsil Paonta Sahib,
+    - GHS Pota Manal, Tehsil Kamroo. Distt. Sirmour.
+    - GHS Rajyon
+    - GHS Sainwala (Paonta), Tehsil Paonta Sahib, Distt.
+    - GHS Sakholi, Tehsil Paonta Sahib, Distt. sirmour.
+    - GHS Sunog,Tehsil Paonta Sahib, Distt.
+    - GHS Shauga kando, Tehsil Shillai, Distt.
+    - GHS Salwala,Tehsil Paonta
+    - GHS Shivpur,Tehsil Sangarh, Distt. Sirmour.
+    - GHS Sharia, Tehsil Sarahan, Distt.
+    - GHS Suin,Tehsil Sangarh,
+    - GHS Tali Chandrona, Tehsil Sangarh, Distt. Sirmour.
+    - GHS Thaina Basutri, Teshil Rajgarh, Distt. Sirmour.
+    - GHS Tarapur Chassi, Tehsil Nahan, Distt. Sirmour.
+    - GHS Thorniwar, Teshil
+    - GHS Thontha, Tehsil Kamroo. Distt. Sirmour.
+    - GHS Tokiyon,Tehsil Paonta
+  - All Schools of District Solan
+    - Govt. Sr. Sec. School Arki (Boys), District Solan (H.P.)
+    - Govt. Sr. Sec. School Arki (Girls) District Solan (H.P.)
+    - Govt. Sr. Sec. School Baddi, District Solan (H.P.) 173205
+    - Govt. Sr. Sec. School Badhalag, District Solan (H.P.) 173218
+    - Govt. Sr. Sec. School Bagheri, District Solan (H.P.) 174101
+    - Govt. Sr. Sec. School Baha, District Solan (H.P.) 174101
+    - Govt. Sr. Sec. School Balera, District Solan (H.P.) 173221
+    - Govt. Sr. Sec. School Bani Materni, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Barotiwala, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Baruna, District Solan (H.P.) 174103
+    - Govt. Sr. Sec. School, Basantpur, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Bathalang, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Bhatian, District Solan (H.P.)  174101
+    - Govt. Sr. Sec. School, Bhojnagar, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Bhumti, District Solan (H.P.) 173221
+    - Govt. Sr. Sec. School, Bisha, District Solan (H.P.)  173215
+    - Govt. Sr. Sec. School, Bughar, District Solan (H.P.) 171102
+    - Govt. Sr. Sec. School, Chail, District Solan (H.P.)  173218
+    - Govt. Sr. Sec. School Chamdhar, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Chamian, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Chandi (A), District Solan (H.P.)
+    - Govt. Sr. Sec. School, Chandi (S), District Solan (H.P.)
+    - Govt. Sr. Sec. School, Chhausha, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Chhiachhi, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Dabhota, District Solan (H.P.)  174101
+    - Govt. Sr. Sec. School Dagshai, District Solan (H.P.) 173229
+    - Govt. Sr. Sec. School, Danoghat, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Darlaghat, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Delgi, District Solan (H.P.) 173206
+    - Govt. Sr. Sec. School, Deothi, District Solan (H.P.) 173211
+    - Govt. Sr. Sec. School, Dhang, District Solan (H.P.) 174101
+    - Govt. Sr. Sec. School Dharampur, District Solan (H.P.)
+    - Govt. Sr. Sec. School Dhundan, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Diggal, District Solan (H.P.) 173218
+    - Govt. Sr. Sec. School Dhol-ka-Jubber, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Doli, District Solan (H.P.) 174102
+    - Govt. Sr. Sec. School, Domehar (A) , District Solan (H.P.)
+    - Govt. Sr. Sec. School, Domehar (K), District Solan (H.P.)
+    - Govt. Sr. Sec. SchoolGaura, District Solan (H.P.) 173212
+    - Govt. Sr. Sec. SchoolGaighat, District Solan (H.P.) 173209
+    - Govt. Sr. Sec. SchoolGhaintee, District Solan (H.P.)
+    - Govt. Sr. Sec. School,  Ghanagughat, District Solan (H.P.)
+    - Govt. Sr. Sec. SchoolGhariach, District Solan (H.P.)
+    - Govt. Sr. Sec. SchoolGharer, District Solan (H.P.) 173233
+    - Govt. Sr. Sec. SchoolGoela, District Solan (H.P.)  173206
+    - Govt. Sr. Sec. SchoolGoela Panner, District Solan (H.P.)
+    - Govt. Sr. Sec. SchoolGuggaghat, District Solan (H.P.)
+    - Govt. Sr. Sec. SchoolGullerwala (B), District Solan (H.P.) 174101
+    - Govt. Sr. Sec. SchoolGullerwala (K), District Solan (H.P.) 174101
+    - Govt. Sr. Sec. School Haripur, District Solan (H.P.) 173206
+    - Govt. Sr. Sec. School, Jaunaji, District Solan (H.P.) 173212
+    - Govt. Sr. Sec. School, Joghon, District Solan (H.P.)  174101
+    - Govt. Sr. Sec. School, Kadaur,District Solan (H.P.) 173215
+    - Govt. Sr. Sec. School, Kalhog,District Solan (H.P.) 173215
+    - Govt. Sr. Sec. School, Kanda, District Solan (H.P.) 173209
+    - Govt. Sr. Sec. School, Kandaghat,District Solan
+    - Govt. Sr. Sec. School, Kasauli, District Solan (H.P.)  173204
+    - Govt. Sr. Sec. School, Kawarag, District Solan (H.P.) 173215
+    - Govt. Sr. Sec. School, Khera-Nanowal, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Kot-Beja, District Solan (H.P.) 174102
+    - Govt. Sr. Sec. School, Kothi Deora, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Koti, District Solan (H.P.) 173207
+    - Govt. Sr. Sec. School, Kotla, District Solan (H.P.) 173212
+    - Govt. Sr. Sec. School, Kuftoo, District Solan (H.P.) 173207
+    - Govt. Sr. Sec. School, Kundlu, District Solan (H.P.)  174102
+    - Govt. Sr. Sec. School, Kunihar (B), District Solan (H.P.)
+    - Govt. Sr. Sec. School, Kunihar (G), District Solan (H.P.)
+    - Govt. Sr. Sec. School, Kuthar, District Solan (H.P.) 173206
+    - Govt. Sr. Sec. School, Lodhimajra, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Lagdaghat, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Loharghat, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Mamligh, District Solan (H.P.) 173222
+    - Govt. Sr. Sec. School, Mandhala, District Solan (H.P.)
+    - Govt. Sr. Sec. School Mangal, District Solan (H.P.) 171102
+    - Govt. Sr. Sec. School, Manjhol (D), District Solan (H.P.)
+    - Govt. Sr. Sec. School, Manjhol (K), District Solan (H.P.)
+    - Govt. Sr. Sec. School, Manjhol (N), District Solan (H.P.)
+    - Govt. Sr. Sec. School, Mangoo, District Solan (H.P.) 173208
+    - Govt. Sr. Sec. School, Manjhu, District Solan (H.P.)  173208
+    - Govt. Sr. Sec. School Manjhyait, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Manpura, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Mittian, District Solan (H.P.)  174101
+    - Govt. Sr. Sec. School Nalagarh (Boys), District Solan (H.P.)
+    - Govt. Sr. Sec. School , Nalagarh (Girls), District Solan (H.P.)
+    - Govt. Sr. Sec. School, Nand,District Solan (H.P.) 174101
+    - Govt. Sr. Sec. School, Navgaon, District Solan (H.P.) 171102
+    - Govt. Sr. Sec. School, Oachghat, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Panjal, District Solan (H.P.) 173221
+    - Govt. Sr. Sec. School, Panjhera, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Parwanoo, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Patta Brauri, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Patta Masul Khan
+    - Govt. Sr. Sec. School, Patta Mehlog, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Pratha, District Solan (H.P.) 173220
+    - Govt. Sr. Sec. School,  Rajri  Jabli, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Ramshehar, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Ratwari, District Solan (H.P.) 174101
+    - Govt. Sr. Sec. School, Reru, District Solan (H.P.) 174101
+    - Govt. Sr. Sec. School, Sai, District Solan (H.P.) 173205
+    - Govt. Sr. Sec. School, Salogra, District Solan (H.P.)  173214
+    - Govt. Sr. Sec. School, Saryanj, District Solan (H.P.) 171102
+    - Govt. Sr. Sec. School, Saur, District Solan (H.P.)  174102
+    - Govt. Sr. Sec. School, Shamror, District Solan (H.P.) 173223
+    - Govt. Sr. Sec. School, Solan (Boys), District Solan (H.P.)
+    - Govt. Sr. Sec.School Solan (Girls)
+    - Govt. Sr. Sec. School, Subathu (Boys), District Solan (H.P.)
+    - Govt. Sr. Sec. School, Subathu (Girls), District Solan (H.P.)
+    - Govt. Sr. Sec. School Sultanpur, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Surajpur (Arki), District Solan (H.P.)
+    - Govt. Sr. Sec. School, Shardaghat, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Syri, District Solan (H.P.)  173207
+    - Govt. Sr. Sec. School, Bohli, District Solan (H.P.) 173229
+    - Govt. Sr. Sec. School, Bowassi, District Solan (H.P.) 173218
+    - Govt. Sr. Sec. School, Kothon, District Solan (H.P.) 173212
+    - Govt. Sr. Sec. School, Kakkarhatti, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Durgapur Dhardi, District olan
+    - Govt. Sr. Sec. School, Rajpura, District Solan (H.P.)  174101
+    - Govt. Sr. Sec. School , Chanalmajra, District Solan (H.P.)
+    - Govt. Sr. Sec.. School Chewa, District Solan (H.P.) 173229
+    - Govt. Sr. Sec. School, Barian, District Solan (H.P.) 174101
+    - Govt. Sr. Sec School, Haripur- Sandholi, District Solan
+    - Govt. Sr. Sec. School, Bhojanji, District Solan (H.P.) 173211
+    - Govt. Sr. Sec. School, Darwa, District Solan (H.P.) 173211
+    - Govt. Sr. Sec. School, Manlog Kalan, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Dhayla, District Solan (H.P.) 173206
+    - Govt. Sr. Sec. School, Bakhalag, District Solan (H.P.)
+    - Govt. Sr. Sec. School, Thana, District Solan (H.P.) 174101
+    - Govt. Sr. Sec. School, Sanawar,
+    - Govt. Sr. Sec. School, Jadli, District Solan (H.P.)173206
+    - Govt. Sr. Sec. School, Rampur, District Solan (H.P.) 173206
+    - Govt. High School, Badhokhari, District Solan (H.P.)
+    - Govt. High School, Baila, District Solan (H.P.)174102
+    - Govt. High School, Batal, District Solan (H.P.)173208
+    - Govt. High School, Beral, District Solan (H.P.)171102
+    - Govt. High School, Bhararighat, District Solan (H.P.)
+    - Govt. High School, Bhiunkhari, District Solan (H.P.)
+    - Govt. High School, Badhonighat, District Solan (H.P.)
+    - Govt. High School, Bhaguri, District Solan (H.P.) 173233
+    - Govt. High School, Billanwalli, District Solan (H.P.)
+    - Govt. High School, Basha, District Solan (H.P.) 173215
+    - Govt. High School, Binoo, District Solan (H.P.) 173215
+    - Govt. High School, Bashol, District Solan (H.P.) 173215
+    - Govt. High School, Dakriana, District Solan (H.P.)
+    - Govt. High Schoo, Bagga, District Solan (H.P.)171102
+    - Govt. High School, Daunta, District Solan (H.P.) 173206
+    - Govt. High School, Dangheel, District Solan (H.P.)
+    - Govt. High School, Dharon-ki-Dhar, District Solan (H.P.)
+    - Govt. High School, Dharja, District Solan (H.P.) 173223
+    - Govt. High SchoolGanol, District Solan (H.P.) 173201
+    - Govt. High SchoolGalanag, District Solan (H.P.) 173212
+    - Govt. High SchoolGunaha, District Solan (H.P.) 174102
+    - Govt. High School, Hanuman Barog, District Solan (H.P.) 173208
+    - Govt. High School, Jobri, District Solan (H.P.) 173221
+    - Govt. High School, Jagjitnagar,District
+    - Govt. High School, Anhech ,District Solan (H.P.) 173229
+    - Govt. High School, Jethna, District Solan (H.P.) 173217
+    - Govt. High School, Jharmajri, District Solan (H.P.)
+    - Govt. High School Jubakhar, District Solan (H.P.)
+    - Govt. High School Kanswala, District Solan (H.P.)
+    - Govt. High School, Kashlog, District Solan (H.P.) 171102
+    - Govt. High School, Kotli, District Solan (H.P.) 173208
+    - Govt. High School, Khararhatti, District Solan (H.P.)
+    - Govt. High School, Kararaghat, District Solan (H.P.)
+    - Govt. High School, Kanah, District Solan (H.P.) 173212
+    - Govt. High School, Karog, District Solan (H.P.) 173217
+    - Govt. High School, Mangroor, District Solan (H.P.)
+    - Govt. High School, Malhaini, District Solan (H.P.) 174101
+    - Govt. High School, Mastanpura, District Solan (H.P.)
+    - Govt. High School, Nangal, District Solan (H.P.) 174101
+    - Govt. High School, Nawagram, District Solan (H.P.)
+    - Govt. High School, Pakoti banjan, District Solan (H.P.)
+    - Govt. High School, Palli, District Solan (H.P.) 174101
+    - Govt. High School, Paplol, District Solan (H.P.)173234
+    - Govt. High School, Purla, District Solan (H.P.) 174102
+    - Govt. High School, Raudi  (A), District Solan (H.P.)
+    - Govt. High School, Raudi  (D), District Solan (H.P.)
+    - Govt. High School, Sai Charog, District Solan (H.P.)
+    - Govt. High School, Shehrol, District Solan (H.P.) 173221
+    - Govt. High School, Sheran, District Solan (H.P.) 173221
+    - Govt. High School, Sakori, District Solan (H.P.) 173217
+    - Govt. High School, Bhud, District Solan (H.P.) 173205
+    - Govt. High School, Tikkari Tanaji, District Solan (H.P.)
+    - Govt. High School, Narayani, District Solan (H.P.)
+    - Govt. High School Ladog, District Solan (H.P.)
+    - Govt. High School Anji, District Solan (H.P.) 173213
+    - Govt. High School Kohu, District Solan (H.P.)173221
+    - Govt. High School Sarma, District Solan(H.P.)173221
+    - Govt. High School Bhatolikalan,
+    - Govt. High School Surajpur, District Solan (H.P.) 174103
+    - HEADMASTER, GHS BHARTI, DISTRICT SOLAN -173206
+    - HEADMASTER, GHS CHAMAT BHARECH, DISTRICT SOLAN - 173211
+    - HEADMASTER GHS DATYAR, DISTRICT SOLAN - 173209
+    - HEADMASTER, GHS DHANA, DISTRIT SOLAN - 174101
+    - HEADMASTER, GHS DHARAMPUR, DISTRICT SOLAN - 173205
+    - HEADMASTER, GHS GHYAN, DISTRICT SOLAN - 173206
+    - HEADMASTER, GHS GUNAI, DISTRICT SOLAN- 173233
+    - HEADMASTER, GHS KOTI, DISTRICT SOLAN - 173209
+    - HEADMASTER, GHS KUMARHATTI, DISTRICT SOLAN - 174101
+    - HEADMASTER, GHS NERI KALAN, DISTRICT SOLAN - 173229
+    - HEADMASTER,  GHS  RAMPUR PASWAIAN, DISTRICT  SOLAN - 174101
+    - HEADMASTER, GHS SUNNA, D1STRICT SOLAN - 174102
+    - HEADMASTER, GHS  TARANGALA, DISTRICT SOLAN - 173206
+    - HEADMASTER  GHS TUJHAR, DISTRICT SOLAN - 173206
+  - All Schools of District Una
+    - GSSS Ajouli
+    - GSSS Amb
+    - GSSS Ambehra
+    - GSSS Ambota
+    - GSSS Andoura
+    - GSSS Arloo
+    - GSSS Badehar
+    - GSSS Badhera Rajputana
+    - GSSS Badhera
+    - GSSS Badoli
+    - GSSS Balh
+    - GSSS Baliwal
+    - GSSS Bangana
+    - GSSS Basal
+    - GSSS Basdehra
+    - GSSS Basoli
+    - GSSS Bathri
+    - GSSS Bathu
+    - GSSS Beeton
+    - GSSS Behar
+    - GSSS Behdala
+    - GSSS Bhaderkali
+    - GSSS Bhadsali
+    - GSSS Bhanjal
+    - GSSS Bharwain
+    - GSSS Boul
+    - GSSS Budhan
+    - GSSS Butt Kalan
+    - GSSS Chahbag
+    - GSSS Chaksarai
+    - GSSS Chalet(G)
+    - GSSS Chalola
+    - GSSS Charara
+    - GSSS Charatgarh
+    - GSSS Chattara
+    - GSSS Chhetran
+    - GSSS Chintpurni
+    - GSSS Chaukimaniar
+    - GSSS Chururu
+    - GSSS Daloh
+    - GSSS Dangoli
+    - GSSS Daulatpur Chowk
+    - GSSS Dehlan
+    - GSSS Dhakki
+    - GSSS Dhamandri
+    - GSSS Dhanet
+    - GSSS Dharampur
+    - GSSS D/sal Mahantan
+    - GSSS Dhundla
+    - GSSS Dhusara
+    - GSSS Diara
+    - GSSS Dulehar
+    - GSSS Gagret
+    - GSSS Ghanari
+    - GSSS Ghangret
+    - GSSS Gindpur Malon
+    - GSSS Gondpur Banehra
+    - GSSS Gondpur Bulla
+    - GSSS Gondpur Jai Chand
+    - GSSS Guglehar
+    - GSSS Haroli
+    - GSSS Hatli
+    - GSSS Heeran
+    - GSSS Ispur
+    - GSSS Jadla
+    - GSSS Jakhera
+    - GSSS Jatehri
+    - GSSS Joh
+    - GSSS Jowar
+    - GSSS Kadh
+    - GSSS Kaloh
+    - GSSS Kalruhi
+    - GSSS Kangar
+    - GSSS Katohar Khurd
+    - GSSS Khad
+    - GSSS Kotla Kalan
+    - GSSS Kuneran
+    - GSSS Kungrat
+    - GSSS Kuriala
+    - GSSS Kuthar Beet
+    - GSSS Kuthar Kalan
+    - GSSS Kuthera Jaswalan
+    - GSSS Lalhri
+    - GSSS Lathiani
+    - GSSS Lohara
+    - GSSS Lower Badhera
+    - GSSS Mandli
+    - GSSS Marwari
+    - GSSS Mawa Kaholan
+    - Mawa Sindhian
+    - GSSS Mubarikpur
+    - GSSS Nagnoli
+    - GSSS Nangal Jarialan
+    - GSSS Nangal Kalan
+    - GSSS Nangal Khurd
+    - GSSS Nangran
+    - GSSS Nehri
+    - GSSS Oel
+    - GSSS Palkwah
+    - GSSS Pandoga
+    - GSSS Panjawar
+    - GSSS Paroian
+    - GSSS Piploo
+    - GSSS Pirthipur
+    - GSSS Polian Beet
+    - GSSS Polian Prohotan
+    - GSSS Pubowal
+    - GSSS Raipur Maidan
+    - GSSS Raipur Mallanda pid
+    - GSSS Raisari
+    - GSSS Ramnagar (Nakroh)
+    - GSSS Rapoh Misran
+    - GSSS Rora
+    - GSSS Saloh
+    - GSSS Saloh Beri
+    - GSSS Saloi
+    - GSSS Sanghnai
+    - GSSS Sanhal
+    - GSSS Sanoli
+    - GSSS Santokhgarh(B)
+    - GSSS Santokhgarh(G)
+    - GSSS Saroh
+    - GSSS Sasan
+    - GSSS Singan
+    - GSSS Samoorkalan
+    - GSSS Suri
+    - GSSS Takarla
+    - GSSS Takka
+    - GSSS Takoli
+    - GSSS Talai
+    - GSSS Talmehra
+    - GSSS Thana Kalan
+    - GSSS Thathal
+    - GSS Una(B)
+    - GSS Una(G)
+    - GSS Churdi
+    - GHS Bane Di Hatti
+    - GHS Bangarh
+    - GHS Baruhi
+    - GHS Bhadhauri
+    - GHS Bhaloun
+    - GHS Bharolian kalan
+    - GHS Bhater
+    - GHS Bhera
+    - GHS Bhiambi
+    - GHS Budhwar
+    - GHS Chhattarpur
+    - GHS D/sal Mahantan
+    - GHS Dangoh
+    - GHS Deoli
+    - GHS Dhalwari
+    - GHS Dhandri
+    - GHS Fatehwal
+    - GHS Ghagoh
+    - GHS Gharwasra
+    - GHS Gurplah
+    - GHS Harot
+    - GHS Jabersaroi
+    - GHS Jankaur
+    - GHS Jasana
+    - GHS Kiarian
+    - GHS Kinnu
+    - GHS Kohdra
+    - GHS Kot
+    - GHS Kuthera kherla
+    - GHS Kuthiari
+    - GHS Lamlehri
+    - GHS Loharli
+    - GHS Lower Basal
+    - GHS Mairi
+    - GHS Nandpur
+    - GHS Palkwah(L)
+    - GHS Pandoga(U)
+    - GHS Panjuana
+    - GHS Panoh
+    - GHS Raipur Sahoran
+    - GHS Samnal
+    - GHS Suhin
+    - GHS Tanoh
+    - GHS Teuri
+    - GHS Thakran
+    - GHS Thaplan
+    - GHS Jhorowal
+  - All Colleges of District Bilaspur
+    - Govt. College Bilaspur, Distt. Bilaspur,
+    - Govt. College Ghumarwin, Distt. Bilaspur
+    - Govt. College Jhanduta, Distt. Bilaspur
+    - Govt. College Jukhala, Distt. Bilaspur,
+    - Govt. College Sri Naina Devi Ji , Distt. Bilaspur, HP
+    - Principal, Govt. Degree College Ghandalwin, Distt. Bilaspur, HP
+  - All Colleges of District Chamba
+    - Govt. College Bhalei, Distt. Chamba, HP
+    - Govt. College Bharmour, Distt. Chamba
+    - Govt. College Chamba, Distt. Chamba,
+    - Govt. College Chowari, Distt. Chamba,
+    - Govt. College Lylh Kothi, Distt. Chamba
+    - Govt. College Pangi, Distt. Chamba,
+    - Govt. College Salooni, Distt. Chamba,
+    - Govt. College Sihunta, Distt. Chamba,
+    - Govt. College Telka, Distt. Chamba,
+    - Govt. College Tissa, Distt. Chamba
+  - All Colleges of District Hamirpur
+    - Govt. College Barsar, Distt. Hamirpur,
+    - Govt. College, Bhoranj, Distt.
+    - Govt. College Dhaneta, Distt
+    - NSCBM Govt. College Hamirpur, Distt. Hamirpur, H.P, 177005
+    - Principal Govt. College Nadaun, Distt.
+    - Govt. College, Sujanpur Tihra, Distt. Hamirpur, HP
+  - All Colleges of District Kangra
+    - Govt. College Baijnath,
+    - Govt. College Baroh, Distt. Kangra,
+    - Govt. College Dadasiba, Distt. Kangra,
+    - Govt. College Dehra, Distt. Kangra, HP
+    - Govt. College Dehri, Distt.
+    - Govt. College Dhaliara, Distt. Kangra, HP
+    - Govt. College Dharamshala, Distt.
+    - Govt. College Haripur (Guler), Distt. Kangra, HP
+    - Govt. College Indora, Distt. Kangra,
+    - Govt. College Jaisinghpur, Distt.
+    - Govt. College Jawala Ji, Distt. Kangra,
+    - Govt. College Jawali, Distt. Kangra, HP
+    - Govt. College Khundian, Distt.
+    - Govt. College Kotla Behad, Distt.
+    - Govt. College Lanj, Distt. Kangra, HP
+    - Govt. College Majheen, Distt. Kangra,
+    - Govt. College Matour, Distt. Kangra,
+    - Govt. College Multhan, Distt. Kangra,
+    - Govt. College Nagrota Bagwan, Distt. Kangra, HP
+    - Govt. College Nagrota Suriyan , Distt.
+    - Govt. College Naura, Distt. Kangra, HP
+    - Govt. College Nurpur, Distt. Kangra, HP
+    - Govt. College Palampur, Distt. Kangra, HP
+    - Govt. College Rakkar, Distt. Kangra, HP
+    - Govt. College Rey, Distt. Kangra,
+    - Govt. College Shahpur, Distt. Kangra, HP
+    - Govt. College Shivnagar, Distt. Kangra, HP
+    - Govt. College Sugh-Bhatoli, Distt. Kangra, HP
+    - Govt. College Takipur, Distt. Kangra, HP
+    - Govt. College Thural, Distt. Kangra, HP
+    - GCTE Dharamshala, Distt. Kangra, HP
+  - All Colleges of District Kinaur
+    - Govt. College Reckong-Peo, Distt. Kinnaur, HP
+  - All Colleges of District Kullu
+    - Govt. College, Anni at Haripur, Distt. Kullu, HP
+    - Govt. College Banjar, Distt. Kullu, HP
+    - Govt. College Gaddagusaini, Distt. Kullu, HP
+    - Govt College Haripur, Distt. Kullu, HP
+    - Govt. College Kullu, Distt. Kullu, HP
+    - Govt. College Nirmand, Distt. Kullu, HP
+    - Govt. College Sainj, Distt. Kullu, HP
+  - All Colleges of District Lahul & Spiti
+    - Govt. College, Kukumseri
+    - Govt. College Kaaza, Distt. Lahaul-Spiti, HP
+  - All Colleges of District Mandi
+    - Govt. College Baldwara, Distt. Mandi,
+    - Govt. College Bassa (Gohar), Distt.
+    - Govt. College Darang at Narla, Distt. Mandi, HP
+    - Govt. College Dehar, Distt. Mandi, HP
+    - Govt. College Dharampur, Distt.
+    - Govt. College Joginder Nagar, Distt. Mandi, HP
+    - Govt. College Karsog, Distt. Mandi, HP
+    - Govt. College Kotli, Distt. Mandi, HP
+    - Govt. College Ladbharol, Distt. Mandi,
+    - Govt. College Mandi, Distt. Mandi, HP
+    - Govt. College Nihri, Distt. Mandi, HP
+    - Govt. College Panarsa, Distt. Mandi,
+    - Govt. College Rewalsar, Distt. Mandi, HP
+    - Govt. College Sandhole, Distt. Mandi,
+    - Govt. College Sarkaghat, Distt. Mandi, HP
+    - Govt. College Seraj at Lamba Thach, Distt. Mandi, HP
+    - Govt. College Thachi, Distt. Mandi, HP
+  - All Colleges of District Shimla
+    - Govt. College Chail Koti, Distt. Shimla,
+    - Govt. College Chaura Maidan, Distt. Shimla, HP
+    - Govt. College Chopal, Distt. Shimla,
+    - Govt. College 16 Mile at Dhami, Distt. Shimla, HP
+    - Govt. College Jeori, Distt. Shimla, HP
+    - Govt. College Kumarsain, Distt. Shimla
+    - Govt. College Nankhari, Distt. Shimla, HP
+    - Govt. College Nerwa, Distt. Shimla,
+    - Govt. College Pawabo, Distt. Shimla, HP
+    - RKMV Shimla, Distt. Shimla, HP
+    - Govt. College Rampur-Bushhar, Distt. Shimla, HP
+    - Govt. College Sanjauli, Distt. Shimla, HP
+    - Govt. College Sunni, Distt. Shimla,
+    - Govt. College Theog, Distt. Shimla,
+    - Govt. College Tikker, Distt. Shimla,
+    - Jawahar Lal Nehru GDC of Fine Arts  Govt. College, Distt. Shimla,
+    - Govt. College Saraswati Nagar, Distt Shimla
+    - Govt. College Seema, Distt Shimla
+  - All Colleges of District Sirmaur
+    - Govt. College Bharali (Anjbhoj), Distt. Sirmour, HP
+    - Govt. College Dadahu, Distt. Sirmour, HP
+    - Govt. College Haripurdhar, Distt.
+    - Govt. College Kaffota, Distt. Sirmour, HP
+    - Govt. College Nahan, Distt. Sirmour, HP
+    - Govt. College Narag, Distt. Sirmour, HP
+    - Govt. College Pajhota at Phatti Patel, Distt. Sirmour, HP
+    - Govt. College Paonta Sahib, Distt. Sirmour, HP
+    - Govt. College Rajgarh, Distt. Sirmour, HP
+    - Govt. College Ronhat, Distt. Sirmour, HP
+    - Govt. College Sangrah, Distt. Sirmour,
+    - Govt. College Sarahan, Distt. Sirmour,
+    - Govt. College Shillai, Distt. Sirmour,
+
+</details>
+
+<details>
+  <summary><strong>HP</strong></summary>
+
+  - All Colleges of District Solan
+    - Govt. College Arki, Distt. Solan, HP
+    - Govt. College Barotiwala, Distt. Solan,
+    - Govt. College Darlaghat, Distt. Solan,
+    - Govt. College Dharampur, Distt.
+    - Govt. College Diggal, Distt. Solan, HP
+    - Govt. College Jai Nagar, Distt. Solan, HP
+    - Govt. College Kandaghat, Distt. Solan,
+    - Govt. College Nalagarh, Distt. Solan, HP
+    - Govt. College Ramshehar, Distt. Solan,
+    - Govt. College Solan, Distt. Solan, HP
+  - All Colleges of District Una
+    - Govt. College Amb, Distt. Una,
+    - Govt. College Bangana, Distt. Una, HP
+    - Govt. College Basdehra, Distt. Una, HP
+    - Govt. College Beetan, Distt. Una, HP
+    - Govt. College Chintpurni, Distt. Una,
+    - Govt. College Choki Manyar, Distt.
+    - Govt. College Daulatpur Chowk, Distt. Una, HP
+    - Govt. College Haroli, Distt. Una, HP
+    - Govt. College Khad, Distt. Una, HP
+    - Govt. College Una, Distt. Una, HP
+    - Govt. Degree  College, Kotla Khurd, Distt. Una, H.P.
+  - Govt. Sanskrit Colleges
+    - Govt. Skt. College, Kiartoo, Distt.
+    - Govt. Skt. College, Phagli Shimla, Distt. Shimla, HP
+    - Govt. Skt. College, Sarain, Distt. Shimla, HP
+    - Govt. Skt. College, Tungesh, Distt. Shimla, HP
+    - Govt. Skt. College, Nahan, Distt. Sirmour, HP
+    - Govt. Skt. College, Solan, Distt. Solan, HP
+    - Govt. Skt. College, Sunder Nagar, Distt. Mandi, HP
+    - Principal, Govt.  Sanskrit College, Chamba, Distt Chamba, HP
+  - All Schools of District Bilaspur
+    - GSSS Baddu Dadhog Teh.Sadar Distt.Bilaspur
+    - GSSS Bassi, District Bilaspur
+    - GSSS Behal Distt. Bilaspur
+    - GSSS Bhakra, Distt. Bilaspur HP
+    - G.S.S.S. Chhakoh Distt. Bilaspur
+    - GSSS Deoth, Distt. Bilaspur HP
+    - GSSS Jukhala Distt. Bilaspur HP
+    - GSSS Naila, Distt Bilaspur
+    - GSSS Nakrana, Teh Shri Naina Devi Ji Distt Bilaspur
+    - GSSS Namhol, Distt. Bilaspur HP
+    - GSSS Nange Thakur, Distt Bilaspur
+    - GSSS Rani- Kotla, Distt. Bilaspur HP
+    - GSSS Sohari, Distt. Bilaspur HP
+    - GSSS Tambol, Distt Bilaspur HP
+    - GSSS Toba, Distt Bilaspur
+    - GSSS CHHAROL VPO CHHAROL Distt Bilaspur
+    - GSSS Dabbat
+    - GSSS Dhalet Bilaspur
+    - GSSS Jamli, Distt. Bilaspur HP
+    - GSSS Kallar, Distt. Bilaspur HP
+    - GSSS kathla distt. Bilaspur HP.
+    - Govt. Sr. Sec. School Kothipura Distt Bilaspur.
+    - GSSS Lakhnoo Bilaspur
+    - GSSS Makri Distt Bilaspur
+    - GSSS Mehthi Distt. Bilaspur
+    - GSSS Majari, Distt. Bilaspur HP
+    - GSSS Kharkari, Distt. Bilaspur HP
+    - GSSS Saloa, Teh. Shri Naina Devi Ji, Distt. Bilaspur
+    - GSSS SIKROHA Distt. Bilaspur
+    - GSSS Soldha Distt Bilaspur HP
+    - GSSS Suin Surhar Tehsil Sadar Distt. Bilaspur
+    - GSSS SWAHAN, Distt Bilaspur
+    - GSSS Swarghat Distt. Bilaspur (H.P.)
+    - GSSS- TARSOOH Distt. Bilaspur
+    - GSSS Tarwar Distt. Bilaspur.
+    - GSSS Zakatkhana, Distt. Bilaspur
+    - GSSS Amarpur Distt.Bilaspur
+    - Gsss Auhar, Distt. Bilaspur
+    - GSSS Bharari Distt. Bilaspur HP
+    - GBSSS GHUMARWIN, DISTT. BILASPUR HP
+    - GSSS Chhat, Distt. Bilaspur HP.
+    - GSSS DUMEHRA TEHSIL GHUMARWIN DISTRICT BILASPUR H. P.
+    - GSSS Hatwar Tehsil Ghumarwin Distt. Bilaspur (HP)
+    - GSSS Kapahra Distt. Bilaspur HP
+    - Gsss Kathalag teh Ghumarwin Distt Bilaspur HP
+    - GSSS Kothi Distt. Bilaspur HP
+    - GSSS Marhana Distt. Bilaspur HP
+    - GSSS Mundkhar, Distt. Bilaspur HP.
+    - GSSS Panoh Distt. Bilaspur
+    - GSSS Salaon Distt. Bilaspur HP
+    - GSSS Barota Distt. Bilaspur
+    - GSSS Dadhol, Distt. Bilaspur HP.
+    - GSSS Dangar Distt. Bilaspur HP
+    - GSSS Gallian Distt.Bilaspur ,H.P.
+    - GGSSS Ghumarwin, Distt. Bilaspur
+    - GSSS Kot Distt Bilaspur HP 174028
+    - GSSS Chandpur Distt Bilaspur
+    - GSSS Balg Ka Ghat, Distt. Bilaspur HP.
+    - GSSS Balh Churani Distt. Bilaspur HP
+    - GSSS Boys Bilaspur Distt. Bilaspur
+    - GSSS Dasgaon Distt. Bilaspur
+    - Govt.SSS Dhar tatoh Distt. Bilaspur (HP)
+    - GSSS Ghagus, Distt. Bilaspur HP
+    - GGSSS BILASPUR, Distt. Bilaspur
+    - Gsss Harnora Teh and District Bilaspur
+    - Vice GSSS Hawan VPO Hawan Teh. Ghumarwin Distt. Bilaspur
+    - GSSS Kandraur Distt. Bilaspur
+    - GSSS Kuh-Majhwar Distt. Bilaspur
+    - GSSS Kuthera Distt. Bilaspur H.P
+    - GSSS Panjgain, Distt. Bilaspur HP
+    - GSSS Raghunathpura, Distt. Bilaspur
+    - GSSS Talyana VPO-Talyana Teh- Ghumarwin Distt. Bilaspur
+    - Govt. Sr. Sec. School Bandla Distt. Bilaspur
+    - GSSS Berdhin, Distt. Bilaspur HP.
+    - GSSS Barmana, Distt. Bilaspur
+    - GSSS Chalehli Distrcit Bilaspur HP
+    - GSSS Gwal- Muthani Distt. Bilaspur
+    - Govt. Sr. Sec. School Malyawar Distt. Bilaspur
+    - GSSS Morsinghi, Distt. Bilaspur
+    - GSSS Nalti, Distt. Bilaspur
+    - GSSS Talwara, Distt. Bilaspur
+    - GSSS Bala Distt. Bilaspur
+    - GSSS Baloh, Distt. Bilaspur
+    - GSSS Behna Jattan, Distt. Bilaspur
+    - GSSS.BERTHIN Distt. Bilaspur
+    - GSSS Bharolikalan Teh Jhandutta Distt Bilaspur
+    - GSSS BHERI, Distt. Bilaspur HP.
+    - GSSS DAHAD Distt. Bilaspur
+    - GSSS Dhani  Distt. Bilaspur HP
+    - GSSS Gandhir Distt. Bilaspur
+    - GSSS Gehrwin Distt. Bilaspur HP.
+    - GSSS Gharan, Distt. Bilaspur HP
+    - GSSS Jabloo Teh Jhandutta Distt. Bilaspur
+    - GSSS Zaddu-kulziar Bilaspur HP
+    - GSSS Jejwin, Distt. Bilaspur HP
+    - GSSS Jhandutta, Distt. Bilaspur HP
+    - GSSS KALOL Distt. Bilaspur
+    - GSSS Koserian, Distt. Bilaspur HP
+    - GSSS Naghiar Distt. Bilaspur H.P.
+    - GSSS Nakhlehra, Distt. Bilaspur
+    - GSSS Salwar, Distt. Bilaspur HP
+    - GSSS Samoh, Distt. Bilaspur HP
+    - GSSS SUNHANI TEH JHANDUTTA Distt. Bilaspur
+    - G.S.S.S. Talai Distt. bilaspur
+    - Gsss Badgaon Distt. Bilaspur HP
+    - GSSS DASLEHRA, Distt. Bilaspur
+    - GSSS Dhanather Distt. Bilaspur
+    - GSSS Malraon Bilaspur
+    - GSSS Rishikesh Distt. Bilaspur
+    - GSSS Sohal Distt. Bilaspur HP
+    - GHS Niharkhan Vasla Distt. Bilaspur
+    - GHS Bholi Distt. Bilaspur
+    - GHS Chhamb- Bhujan Distt. Bilaspur
+    - GHS Gara Distt. Bilaspur
+    - GHS Ghial Distt. Bilaspur
+    - GHS Luharda Distt. Bilaspur
+    - GHS Malokhar Distt. Bilaspur
+    - GHS Parohi Distt. Bilaspur
+    - GHS Sai Brahmna Distt. Bilaspur
+    - GHS Seola Distt. Bilaspur
+    - GHS Tepra Distt. Bilaspur
+    - GHS TEPRA KHAS Distt. Bilaspur
+    - GHS CHHANDOH Distt. Bilaspur
+    - GHS Chokhna Distt. Bilaspur
+    - GHS TAKRERA Distt. Bilaspur
+    - GHS, Bhager Distt. Bilaspur
+    - GHS Hambot Distt. Bilaspur
+    - GHS PANTERHA Distt. Bilaspur
+    - GHS Androli Distt. Bilaspur
+    - GHS Bari-Majerwan Distt. Bilaspur
+    - GHS Bhapral Distt. Bilaspur
+    - GHS Chuwari Distt. Bilaspur
+    - GHS Dabla Distt. Bilaspur
+    - GHS Gahar Distt. Bilaspur
+    - GHSl Kallar & GMS Duhak U/C GHS Kallar Distt. Bilaspur
+    - GHS Plasla Distt. Bilaspur
+    - GHS Tiunkhas Distt. Bilaspur
+    - GHS TARAUN Distt. Bilaspur
+    - GHS BAHOT KASHOL Distt. Bilaspur
+    - GHS LADDA CHAUGAN Distt. Bilaspur
+    - GHS Badhyat Distt. Bilaspur
+    - GHS Bah-Ranautan Distt. Bilaspur
+    - GHS Delag Distt. Bilaspur
+    - GHS Mangrot Distt. Bilaspur
+    - GHS Parnali Distt. Bilaspur
+    - GHS Sihra Distt. Bilaspur
+    - GHS Solag Jurasi Distt. Bilaspur
+    - GHS Baroha Distt. Bilaspur
+    - GHS Sungal Distt. Bilaspur
+    - GHS Dokru Distt. Bilaspur
+    - GHS Kharli  Distt. Bilaspur
+    - GHS BALGHAR  Distt. Bilaspur
+    - GHS Gah- Ghori  Distt. Bilaspur
+    - GHS Gangloh Distt. Bilaspur
+    - GHS Jeora Distt. Bilaspur
+    - GHS MALANGAN Distt. Bilaspur
+    - GHS, Marottan Distt. Bilaspur
+    - GHS Matla Distt. Bilaspur
+    - GHS, Silh Distt. Bilaspur
+    - GHS Thathal Jangal Distt. Bilaspur
+    - GHS dolan Distt. Bilaspur
+    - GHS, Jhirian Distt. Bilaspur
+    - GHS Salnoo Distt. Chamba
+  - HP State Council of Educational Research and Training (SCERT)
+    - O/o Principal SCERT Solan
+
+</details>
+
+<details>
+  <summary><strong>Himachal Academy of Arts Culture &amp; Languages</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Himachal Academy of Arts Culture & Languages, Head Office, Shimla-01
+
+</details>
+
+<details>
+  <summary><strong>Himachal Backward Classes Finance And Development Corporation Kangra</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Chief Accounts Officer (Throughout HP except Lahaul & spiti and Kinnaur Districts)
+
+</details>
+
+<details>
+  <summary><strong>Himachal Institute of Public Administration (HIPA)</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. Institute of of Public Administration Fairlawns, Shimla-12
+
+</details>
+
+<details>
+  <summary><strong>Himachal Pradesh Horticultural Produce Marketing and Processing Corporation Limited (HPMC)</strong></summary>
+
+  - Directorate/HQ/HOD
+    - HPMC Head Office, Nigam Vihar Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Himachal Pradesh National Law University</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Himachal Pradesh National Law University, Shimla, 16 Miles, Ghandal, Shimla-171014
+
+</details>
+
+<details>
+  <summary><strong>Himachal Pradesh Sate Medical Council</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Himachal Pradesh State Medical council , Shimla-01
+
+</details>
+
+<details>
+  <summary><strong>Himachal Pradesh SC, ST Development Corporation (Solan)</strong></summary>
+
+  - Directorate/HQ/HOD
+    - HP SC & ST Development Corporation, Head Office, Solan-173212
+  - District/Regional/Zone/Other
+    - District Manager Office, District Bilaspur, HP SC ST Dev. Corporation,
+    - District Manager Office, District Chamba, HP SC ST Dev. Corporation,
+    - District Manager Office, District Hamirpur, HP SC ST Dev. Corporation,
+    - District Manager Office at Dharamshala, District Kangra, HP SC ST Dev. Corporation,
+    - District Manager Office at Reckong Peo, District Kinnaur , HP SC ST Dev. Corporation,
+    - District Manager Office, District Kullu, HP SC ST Dev. Corporation,
+    - District Manager Office at Keylong, District Lahaul & Spiti , HP SC ST Dev. Corporation,
+    - District Manager Office, District Mandi , HP SC ST Dev. Corporation,
+    - District Manager Office, District Shimla , HP SC ST Dev. Corporation,
+    - District Manager Office at Nahan, District Sirmour , HP SC ST Dev. Corporation,
+    - District Manager Office, District Solan , HP SC ST Dev. Corporation,
+    - District Manager Office, District Una, HP SC ST Dev. Corporation,
+  - Others
+    - Bharmour
+    - Dehra
+    - Kaza
+    - Sarkaghat
+    - Jubbal
+
+</details>
+
+<details>
+  <summary><strong>Himachal Pradesh State Electricity Board (HPSEBL)</strong></summary>
+
+  - Board's Secretariat, HPSEBL, Shimla
+    - Board’s Sectt. Only.
+    - Office of Chief Engineer (P&M) only.
+    - O/O SE (IT) Cell Shimla only.
+  - Chief Engineer, (System Operation) HPSEBL, Shimla
+    - Office of Chief Engineer (SO) Shimla only.
+    - O/O SE SLDC Totu Shimla only.
+    - PLCC Divn. Sundernagar, PLCC S/Divn. Totu, Solan, Jogindernagar
+  - Chief Engineer (System Planning) HPSEBL, Shimla
+    - O/O Chief Engineer (SP) Shimla only.
+    - O/O SE (DSP) Shimla only.
+  - Chief Engineer (MM) HPSEBL, Shimla
+    - O/O Chief Engineer (MM) Shimla only.
+  - Chief Engineer (Commercial) HPSEBL, Shimla
+    - O/O Chief Engineer (Comm.) only.
+  - Finance and Accounts Wing HPSEBL, Shimla
+    - F&A Wing only.
+  - Chief Engineer (Operation) South HPSEBL, Shimla
+    - Matter related to the office of Chief Engineer (OP) South, Shimla only.
+    - Area under Operation Circle, Shimla.
+    - Area under Elect. Divn. No.1 Shimla only.
+    - Area under Elect. Divn. No. II, Shimla only
+    - Area under City Elect. Divn. Shimla only.
+    - Area under Elect. Divn. Chopal     only.
+    - Area under Electrical   Divn. Theog only.
+    - Area under Elect. Divn. Suni Only.
+    - Area under Operation Circle, Rampur only.
+    - Area under Elect. Divn. Rampur only.
+    - Area under Elect. Divn. Anni only.
+    - Area under Elect. Divn. Reckong-Peo only.
+    - Area under Elect. Divn. Kumarsain only.
+    - Area under Elect. Divn. Kaza only.
+    - Area under Operation Circle, Rohroo.
+    - Area under Elect. Divn. Rohru only.
+    - Area under Elect. Divn. Jubbal only.
+    - Area under Operation Circle Solan only.
+    - Area under Elect. Divn. Solan only.
+    - Area under Elect. Divn. Arki only.
+    - Area under Elect. Divn. Parwanoo only.
+    - Area under Elect. Divn. Nalagarh only.
+    - Area under Elect. Divn. Baddi only.
+    - Area under Operation Circle, Nahan only.
+    - Area under Elect. Divn. Nahan Only.
+    - Area under Elect. Divn. Rajgarh only.
+    - Area under Elect. Divn. Paonta only.
+  - Chief Engineer (Operation) Central Zone Mandi
+    - C.E (OP) Central Zone, Mandi only.
+    - Area under Operation Circle, Mandi only.
+    - Area under Elect. Divn. Mandi only.
+    - Area under Elect. Divn. Jogindernagar only.
+    - Area under Elect. Divn. Sarkaghat only.
+    - Area under Elect. Divn. Dharampur only.
+    - Area under Elect. Divn. Gohar only.
+    - Area under Operation Circle, Bilaspur only.
+    - Area under Elect. Divn. Bilaspur only.
+    - Area under Elect. Divn. Sundernagar only.
+    - Area under Elect. Divn. Karsog only.
+    - Area under Elect. Divn. Ghumarwin only.
+    - Area under Operation Circle, Kullu only
+    - Area under Elect. Divn. Kullu only.
+    - Area under Elect. Divn. Manali only.
+    - Area under Elect. Divn. Thalout only.
+    - Area under Elect. Divn. Keylong only.
+    - Area under Operation Circle, Hamirpur only.
+    - Area under Elect. Divn. Hamirpur only.
+    - Area under Elect. Divn. Nadaun only.
+    - Area under Elect. Divn. Barsar only.
+    - Area under M&T Circle Bilaspur only.
+    - Area under M&T Divn. Solan  only
+    - Area under M&T Divn. Sundernagar only
+    - Area under M&T Divn. Kangra only
+  - Chief Engineer (Operation) North, HPSEBL, Dharamshala
+    - Office of Chief Engineer (OP) North D/Shala only.
+    - Area under Operation Circle, Kangra only.
+    - Area under Elect. Divn. Kangra only.
+    - Area under Elect. Divn. Palampur only.
+    - Area under Elect. Divn. Baijnath only.
+    - Area under Elect. Divn. Lambagaon only.
+    - Area under Elect. Divn. D/shala only.
+    - HPSEBL Electrical Division Dehra
+    - Area under Elect. Divn. Shahpur only.
+    - Area under Elect. Divn. Nagrota Bagwan only.
+    - Area under Operation Circle Dalhousie only.
+    - Area under Elect. Divn. Chamba   only.
+    - Area under Elect. Divn. Jawali only.
+    - Area under Elect. Divn. Killar   only.
+    - Area under Elect. Divn. Dalhousie only.
+    - Area under Elect. Divn. Nurpur only.
+    - Area under Elect. Divn. Fatehpur only.
+    - Area under Operation Circle Una only.
+    - Area under Elect. Divn. Gagret only.
+    - Area under Elect. Divn. Una only.
+    - Area under Elect. Divn. Amb only.
+    - CHPSEBL Electrical Division Haroli District Una
+    - HPSEBL, Operation Circle Dehra
+    - HPSEBL Electrical Division Jawalamukhi
+    - Electrical Division Indora, HPSEBL (Electrical Sub-Division Damtal, Indora, Gangath)
+  - Chief Engineer (Electrical System) HPSEBL, Hamirpur
+    - Chief Engineer (ES) Hamirpur only.
+    - Area under Elect. System Circle, Shimla only.
+    - Area under Elect. System Divn. Shimla only.
+    - Area under Elect. System Divn. Nahan only.
+    - Area under 400 KV Elect. System Divn. Nalagarh only.
+    - Area under 400 KV Elect. System Divn.  Kunihar only.
+    - Area under Elect. System Divn. Solan only.
+    - Area under Elect. System Divn. Bhabanagar only.
+    - Area under 220 KV Elect. System Divn. Kunihar only
+    - Area under Elect. System Divn. Kotla Jeori only.
+    - Area under Electrical System Circle, Hamirpur only.
+    - Area under Elect. System Divn. Mandi only.
+    - Area under Elect. System Divn. Una only.
+    - Area under Elect. System Divn. Hamirpur only.
+    - Area under Elect. System Divn. Jassore only.
+    - Area under Elect. System Divn. Bilaspur only.
+    - Area under Elect. System Design, Hamirpur only.
+    - PIO-cum-Superintending Engineer (Protection & Testing) Circle, Hamirpur
+    - PIO-cum-Sr. Executive Engineer, Protection & Testing Division Solan.
+    - PIO-cum-Sr. Executive Engineer, Protection & Testing Division Sundernagar
+    - PIO-CUM-Sr. Executive Engineer Protection Testing Division kangra
+  - Chief Engineer (Generation) HPSEBL, Sundernagar
+    - Chief Engineer (Gen.) Sundernagar only.
+    - Area under Gen. Circle Nahan only.
+    - Area under Giri P/H Division Girinagar only.
+    - Area under O/O Andhra P/H Division Chirgaon only.
+    - Area under Generation Circle, Palampur only.
+    - Area under Binwa P/H Division Uttrala only.
+    - Area under Gaj P/H Division Gharoh.
+    - Area under Baner P/H Division Baner Jia only.
+    - Area under Bassi P/H Division Jogindernagar only.
+    - Area under Khouli P/H Division Darini only.
+    - Area under Generation Circle, Bhabanagar only.
+    - Area under Bhaba P/H Division Bhabanagar only.
+    - Area under Elect. Mtc. Division, Bhabanagar only.
+    - Area under EMD Division Bhabanagar only.
+    - Area under Ghanvi P/H Division Jeori only.
+    - Area under Generation Circle, Sarabai only.
+    - Area under RE Larji P/H Division Thalout Thirot only.
+    - Area under Addl. S.E. Arb. & Mtc. Divn. Thalout only.
+    - Area under Thalout Const. Division Pandoh
+    - Area under S.E. Design, P/H Elect.  Sundernagar only.
+    - Area under S.E. Design UHL-III HEP Sundernagar only.
+  - Chief Engineer (Projects) HPSEBL, Shimla
+    - Chief Engineer (PCA) Shimla only.
+    - Area under Maintenance Division, HPSEBL, Shimla only.
+    - Area under Superintending Engineer (CCA), Shimla only.
+    - Area under Superintending Engineer, BCC Bhabanagar only.
+    - Area under Sr. Ext. Engineer Ghanvi Const. Divn. Jeori only.
+    - Area under Superintending Engineer, planning circle, Mandi only.
+    - Area under Sr.Exetuive Engineer HID Divn. Chamba only.
+    - Area under Superintending Engineer (Plg.) Circle, No.1, Sundernagar only.
+  - Managing Director, Beas Valley Power Corporation Limited, Jogindernagar
+    - Area under Beas Valley Power Corporation Limited Jogindernagar only.
+    - Area under Electrical Divn. No.1, BVPCL Chulla.
+
+</details>
+
+<details>
+  <summary><strong>Himachal Pradesh State Forest Development Corporation Limited</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Works and Sale Sections
+    - Engineering Cell
+    - Store Section
+    - Establishment Section
+    - F&A Section
+    - Account Section
+    - Company Secy. Section
+    - Legal Cell
+    - Welfare Section
+  - Directorate (North)- Dharamshala
+    - O/O Director(North) HPSFDC LTD. Dharamshala
+    - Forest Working Division, Chamba
+    - Forest Working Division, Dharamshala
+    - Forest Working Division, Hamirpur
+    - Himkashth Sale Depot,  Nurpur, and Bhadroya, Distt. Kangra
+  - Directorate (South)-Shimla
+    - O/O the Director (South) H.P. State Forest Development Corporation Ltd; Kasumpti, Shimla-9
+    - Forest Working Division, Chopal
+    - Forest Working Division, Nahan
+    - Forest Working Division, Rampur
+    - Forest Working Division, Sawra
+    - Forest Working Division, Shimla
+    - Forest Working Division, Solan
+    - Himkashth Sale Depot, Mantaruwala, Distt. Sirmour
+    - Himkashth Sale Depot, Baddi, Distt. Solan
+  - Directorate (Central-Zone)-Mandi
+    - Forest Working Division, Kullu, Himkashth Sale Depot, Shamshi, Distt. Kullu
+    - Forest Working Division, Mandi
+    - Forest Working Division, Sundernagar
+    - Himkashth Sale Depot, Dhanotu, Distt. Mandi
+  - Rosin and Turpentine Factories
+    - R&T Factory, Nahan
+    - R&T Factory, Bilaspur.
+
+</details>
+
+<details>
+  <summary><strong>Himachal Pradesh State Load Despatch Center</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Himachal Pradesh State Load Despatch Center, Totu Shimla-11
+
+</details>
+
+<details>
+  <summary><strong>Himachal Pradesh Swasthya Bima Yojna Society</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Himachal Pradesh Swasthya Bima Yojna Society, Thakur Villa, Kasumpti, Shimla-09
+
+</details>
+
+<details>
+  <summary><strong>Home</strong></summary>
+
+  - Secretariat
+    - Home-A Section, H.P. Secretariat, Shimla-02
+    - Home-B Section, H.P. Secretariat, Shimla-02
+    - Home-C Section, H.P. Secretariat, Shimla-02
+    - Home-D Section, H.P. Secretariat, Shimla-02
+    - Home-E Section, H.P. Secretariat, Shimla-02
+    - Home-F Section, H.P. Secretariat, Shimla-02
+    - Home-G Section, H.P. Secretariat, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Home Guard &amp; Civil Defence</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Staff Officer (Training), Home Guards and Civil Defence, State H.Q.
+  - District/Battalion
+    - Home Guards 1st Bn. Kinnaur at Reckong-peo, H.P.
+    - Home Guards 2nd Bn. Shimla, Distt. Shimla-171002
+    - Home Guards 3rd Bn. Shimla, Distt. Shimla-171001
+    - Home Guards 4th Bn. Nahan, Distt. Sirmour-173001
+    - Home Guards 5th Bn. Bilaspur, Distt. Bilaspur-174001
+    - Home Guards 6th Bn. Mandi, Distt. Mandi-175001
+    - Home Guards 7th Bn. Kullu, Distt. Kullu-175101
+    - Home Guards 8th Bn. Chamba, Distt. Chamba-176310
+    - Home Guards 9th Bn. Dharamashala, Distt. Kangra-176215
+    - Home Guards 10th Bn. Hamirpur, Distt. Hamirpur-177001
+    - Home Guards 11th Bn. Solan, Distt. Solan -173212
+    - Home Guards 12th Bn. Una, Distt. Una-174303
+  - Others
+    - Commandant (Training) Home Guards CTI Sargheen, Distt. Shimla-171013
+
+</details>
+
+<details>
+  <summary><strong>Horticulture</strong></summary>
+
+  - Secretariat
+    - Horticulture Section, HP Secretariat
+  - Directorate/HQ/HOD
+    - Directorate, Horticulture, H.P. Shimla-02
+  - District/Regional/Zone/Other
+    - Shimla
+    - Solan
+    - Sirmour
+    - Bilaspur
+    - Mandi
+    - Kullu
+    - Kangra
+    - Hamirpur
+    - Una
+    - Chamba
+    - Kinnaur
+    - Lahaul & Spiti
+
+</details>
+
+<details>
+  <summary><strong>Hospitality &amp; Protocol Department</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Hospitality & Protocol Department, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Housing(RERA/HIMUDA)</strong></summary>
+
+  - Secretariat
+    - Housing Section H.P. Secretariat, Shimla-02
+  - H.P. Housing & Urban Development Authority(HIMUDA)
+    - Full Jurisdiction of HIMUDA(HQ)
+    - Full Jurisdiction of HIMUDA, Division Shimla.
+    - Full Jurisdiction of HIMUDA, Division, Nahan
+    - Full Jurisdiction of HIMUDA, Division, Parwanoo.
+    - Full Jurisdiction of HIMUDA, Division, Mandi
+    - Full Jurisdiction of HIMUDA, Division, Dharamshala
+    - Full Jurisdiction of HIMUDA Electrical  Division, Shimla & Dharamshala
+  - Housing (Real Estate Regulatory Authority(RERA))
+    - Office of Chairperson, Himachal Pradesh Real Estate Regulatory Authority
+
+</details>
+
+<details>
+  <summary><strong>HP Agro Industries Corporation Limited</strong></summary>
+
+  - Directorate/HQ/HOD
+    - HP Agro Industries Corporation Limited, Nigam Vihar Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>HP Agro Industries Packaging India Limited</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Assistant Research Officer, Agro Industries Packaging Limited
+
+</details>
+
+<details>
+  <summary><strong>HP Board of School Education, Dharamshala</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. Board of School Education Dharamshala, Distt. Kangra -176213
+
+</details>
+
+<details>
+  <summary><strong>HP Building and Other Construction Workers Welfare Board</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Assistant Controller (HPF&amp;AS)-cum- PIO HP Building and Other Construction Workers Welfare Board
+  - District/Regional/Zone/Other
+    - Labour Welfare Office, Bilaspur Distt Bilaspur
+    - labour Welfare Office Kullu, District Kullu
+    - Labour Welfare Office Hamirpur, District Hamirpur
+    - Labour Welfare Office Una, District. Una
+    - Labour Welfare Office Mandi, District Mandi
+    - Labour Welfare Office Shimla, District Shimla
+    - Labour Welfare Office Solan, District  Solan
+    - Labour Welfare Office Nahan, District Sirmour
+    - Labour Welfare Office Rampur, District Shimla
+    - Labour Welfare Office Chamba, District Chamba
+    - Labour Welfare Office Dharamshala, District Kangra
+    - Labour Welfare Office Kinnaur at Reckongpeo
+
+</details>
+
+<details>
+  <summary><strong>HP Council for Science Technology and Environment</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Head Office HP Council for Science, Technology and Environment, Kasumpti Shimla-09
+
+</details>
+
+<details>
+  <summary><strong>HP Energy Development Agency (Himurja)</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Assistant Controller (F&A) HIMURJA, Head Office, Kasumpti, Shimla-09
+    - Project Manager (Solar), Himurja Head Office, Kasmupti, Shimla-09
+    - Project Manager (Hydro) Himurja Head Office, kasumpti, Shimla-09
+
+</details>
+
+<details>
+  <summary><strong>HP Ex-Servicemen Corporation, Hamirpur</strong></summary>
+
+  - Directorate/HQ/HOD
+    - PIO
+
+</details>
+
+<details>
+  <summary><strong>HP Financial Corporation</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. Financial Corporation, Shimla-01
+
+</details>
+
+<details>
+  <summary><strong>HP General Industries Corporation</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Dy. Manager H.P General Industries Corporation, Head Office, Shimla-01
+
+</details>
+
+<details>
+  <summary><strong>HP High Court</strong></summary>
+
+  - Directorate/HQ/HOD
+    - High Court of H.P
+  - District/Regional/Zone/Other
+    - District Bilaspur
+    - District Chamba
+    - District  Hamirpur
+    - District Kangra
+    - District kinnaur. Sub Division Rampur District Shimla, Sub Division Anni (District Kullu) & Sub Division Spiti (District Lahaul and Spiti)
+    - District Kullu (except Anni) & Sub Division lahaul
+    - District Mandi
+    - District Shimla (except Sub Division Rampur)
+    - District Sirmaur
+    - District Solan
+    - District una
+
+</details>
+
+<details>
+  <summary><strong>HP Human Right Commission</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Office Of Human Rights Commission, Pines Grove Building, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>HP Kaushal Vikas Nigam</strong></summary>
+
+  - Directorate/HQ/HOD
+    - HP Kaushal Vikas Nigam, Head Office, Kasumpti, Shimla-09
+
+</details>
+
+<details>
+  <summary><strong>HP Khadi and Village Ind. Board</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Superintendent Gr.II
+    - Assistant Development Officer
+  - District/Regional/Zone/Other
+    - Kullu
+    - Sirmour District
+    - Solan District
+    - Shimla District
+    - Mandi District
+    - Hamirpur District
+    - Kangra District
+    - Una  District
+    - Chamba District
+    - Bilaspur District
+    - Kinnaur District
+    - lahaul & Spiti District
+
+</details>
+
+<details>
+  <summary><strong>HP Power Corporation Limited</strong></summary>
+
+  - Others
+    - Personnel & Administration
+    - Environment and R&R
+    - Land Acquisition Office
+    - Civil Contract
+    - Electrical Contract
+    - Corporate Planning & Monitoring Cell
+    - Finance Section
+    - Civil Design Office Sunder Nagar, Mandi
+    - Electrical Design Unit-I, Sunder Nagar, Mandi
+    - Electrical Design Unit-I, Sunder Nagar, Mandi
+    - FTC & QC Sunder Nagar, Mandi
+    - SKHP & Chirgaon Majgao HEP.
+    - Sainj HEP, Sarabai, Bhunter, Kullu
+    - Renuka Dam Projects
+    - Integrated Kashang HEP
+    - Shongtong Karcham HEP.
+    - Section Officer, Ravi & Chenab Projects, HPPCL, Hardaspura, Distt. Chamba
+    - Manager (Civil) TM&TP HEPs, HPPCL, Kotli, Distt. Mandi
+
+</details>
+
+<details>
+  <summary><strong>HP Power Transmission Corporation</strong></summary>
+
+  - Directorate/HQ/HOD
+    - PIO, HP Power Transmission Corporation
+
+</details>
+
+<details>
+  <summary><strong>HP Private. Educational Institute Regulatory Commission</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. Private educational Institution Regulatory Commission, Head Office, New Shimla-09
+
+</details>
+
+<details>
+  <summary><strong>HP Roads &amp; Other Infrastructure Dev. Corporation Ltd</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Assistant Er. (Hort.) O/o CE-cum-PD, State Roads Project, HPRIDC
+
+</details>
+
+<details>
+  <summary><strong>HP State AIDS Control Society</strong></summary>
+
+  - Directorate/HQ/HOD
+    - HP State Aids Control Society, Shimla
+
+</details>
+
+<details>
+  <summary><strong>HP State Civil Supplies Corporation Ltd</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. State Civil Supplies Corporation ltd, Head Office Shimla, 171009
+  - District/Regional/Zone/Other
+    - Shimla Area (Distt. Shimla, Kinnaur, Kaza, Sub-division of Distt. Lahaur&Spiti, Anni, Sub-division of Distt. Kullu)
+    - D.M. Office, Solan
+    - Nahan Area (Distt. Sirmour, Kupvi Sub-tehsil of Distt. Shimla)
+    - Area Manager, Solan Area (Distt. Solan&Distt. Bilaspur).
+    - D’Shala Area (Distt. Kangra
+    - Mandi Area (Distt. Mandi, Distt. Kullu except for Anni Sub-division, Distt. LahaulSpiti except for Kaza Sub-division and Pangi Sub-division of Distt. Chamba).
+    - D. M. Office, D’Shala
+    - Hamirpur Area
+    - Chamba Area (entire ChambaDistt. Except for Pangi Sub-divison).
+  - Others
+
+</details>
+
+<details>
+  <summary><strong>HP State Commission for Women</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. State Commission for Women, Head Office, Himland, Shimla-01
+
+</details>
+
+<details>
+  <summary><strong>HP State Cooperative marketing &amp; Consumers Federation (HIMFED)</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Account Officer, HIMFED
+
+</details>
+
+<details>
+  <summary><strong>HP State Cooperative Milk Producers Federation Ltd</strong></summary>
+
+  - Directorate/HQ/HOD
+    - HP State Cooperative Milk Producers Federation Ltd., Head Office,  Totu Shimla-11
+  - District/Regional/Zone/Other
+    - Mandi, Bilspur & Kullu
+    - Shimla, Kinnaur and Seraj area of Kullu
+    - Kangra & Chamba
+    - Sirmour
+    - Solan
+    - Technical Supdt. H.P. Milkfed Cattle Feed Plant Bhour Hamirpur
+
+</details>
+
+<details>
+  <summary><strong>HP State Electronic Development Corporation</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Head Office H.P. State Electronic Development Corporation Ltd. IT Bhawan, Mehli, Shimla-13
+
+</details>
+
+<details>
+  <summary><strong>HP State Industrial Development Corporation Ltd.</strong></summary>
+
+  - Directorate/HQ/HOD
+    - HPSIDC Ltd Shimla-1
+  - Division
+    - HPSIDC Division Baddi, District Solan (H.P.)
+    - HPSIDC Division Mehatpur, District  Una (H.P)
+    - HPSIDC Division Sansarpur-Terrace, District Kangra (H.P.)
+
+</details>
+
+<details>
+  <summary><strong>HP State Legal Services Authorities</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Senior Law Officer H.P. State Legal Services Authority, Shimla
+  - District/Regional/Zone/Other
+    - Senior Civil Judge-cum-CJM, Hamirpur
+    - Senior Civil Judge-cum-CJM, Kullu
+    - Senior Civil Judge-cum-CJM Sirmaur at Nahan
+    - Senior Civil Judge-cum-CJM, Mandi
+    - Senior Civil Judge-cum-CJM, Bilaspur
+    - Senior Civil Judge-cum-CJM, Solan
+    - Senior Civil Judge-cum-CJM, Kangra at Dharamshala
+    - Senior Civil Judge-cum-CJM, Shimla
+    - Senior Civil Judge-cum-CJM, Una
+    - Senior Civil Judge-cum-CJM,Chamba
+    - Senior Civil Judge-cum-CJM, Kinnaur at Reckong Peo
+
+</details>
+
+<details>
+  <summary><strong>HP State Pollution Control Board</strong></summary>
+
+  - Directorate/HQ/HOD
+    - All matters of concerning of HPSPCB various provisions under Air & Water Acts
+    - All of H.P. concerning HPSPCB Bio-Medical Waste Management Rules 2016, Hazardous Waste Management under Noise Regulation under Noise Pollution
+    - All matters related to Establishment/Accounts & Legal
+  - District/Regional/Zone/Other
+    - All matters concerning jurisdiction of Distt. Shimla. Except Rampur Region of Shimla District.
+    - All matters concerning jurisdiction of Distt. Solan except Baddi Barotiwala, Nalagarh.
+    - All matters concerning jurisdiction of Rampur region of Shimla, Distt. Kinnaur and Ani area of Distt. Kullu.
+    - All matters concerning jurisdiction of Distt. Bilaspur
+    - All matters concerning jurisdiction of Distt. Una
+    - All matters concerning jurisdiction of Distt. Sirmour
+    - All matters concerning jurisdiction i.e. Baddi Barotiwala & Nalagarh area of Distt. Solan.
+    - All matters concerning jurisdiction of Distt. Chamba
+    - All matters concerning jurisdiction of Distt. Kangra
+    - All matters concerning jurisdiction Kullu, Lahaul & spiti Districts
+    - All matters related to analysis of effluents, anbient air & water quality monitoring Sample and BMWM Distt. Solan,
+    - All matters related to analysis of effluents, ambient air & water quality monitoring and for BMWM Distt. Sirmour
+    - All matters related to analysis of effluents, ambient air & water quality monitoring and BMWM of Kangra & Chamba
+    - All matters related to analysis of effluents, ambient air & water quality monitoring of Distt. Bilaspur, Mandi, Kullu and Lahaul & Spiti, and for BMWM Distt. Mandi, Bilaspur Lahaul & Spiti, Kullu.
+    - All matters related to analysis of effluents, ambient air & water quality monitoring of  Distt.Shimla, Kinnaur and Ani area of Kullu District.
+    - All matters concerning jurisdiction of District Hamirpur
+    - All matters concerning jurisdiction of District Mandi
+    - All matters related to analysis of effluents, ambient air & water quality monitoring and BMWM of District Hamirpur and Una
+
+</details>
+
+<details>
+  <summary><strong>HP State Seed &amp; Organic Produce Certification Agency</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. State Seed & Organic Produce Certification Agency, Shimla-05
+  - District/Regional/Zone/Other
+    - Shimla & Kinnaur
+    - Mandi
+    - Kullu & Lahaul Spiti
+    - Una
+    - Solan, Bilaspur & Hamirpur
+    - Sirmour
+    - Kangra & Chamba
+
+</details>
+
+<details>
+  <summary><strong>HP State Social Welfare Board</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Secretary, H.P. State Social Welfare Board
+
+</details>
+
+<details>
+  <summary><strong>HP Takniki Shiksha Board Dharamshala</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. Takniki Shiksha Board Dharamshala
+
+</details>
+
+<details>
+  <summary><strong>HP Waqf Board</strong></summary>
+
+  - Head Office
+    - PIO-cum- Administrative Officer, HP State Waqf Board, Hari Ashram Building, Lower Chakkar, Shimla-05
+  - District/Branch
+    - Estate Officer, Branch Office Shimla, , Hari Asharam Building, Lower Chakkar, Shimla-05 (PIO for District Shimla, Kinnaur, and Lahaul Spiti)
+    - Estate Officer, Branch Office Solan, Thakur Niewas Bye Pass, Chambaghat, Solan  (PIO for District Solan and Sirmour)
+    - Estate Officer, Branch Office Dharamshala, Near Indane Gas Agency, Kotwali Bazar, Dharamshala, Kangra (PIO for District Kangra, Kullu & Chamba & Mandi)
+    - Estate Officer, Branch Office Una, Old Post Office Building, Pulwala Bazar, Una (PIO for District Una, Bilaspur & Hamirpur)
+
+</details>
+
+<details>
+  <summary><strong>HRTC</strong></summary>
+
+  - Regional Manager
+    - Manager (Tech.), DW Jassur
+  - HP Bus Stands Management and Development Authority
+    - Head Office ISBT Tutikandi Shimla-4.
+  - Shimla Division
+    - Regional Manager, Taradevi
+    - Regional Manager, Rural Unit, Dhalli
+    - Regional Manager, Local Unit, Dhalli
+    - Regional Manager, Rekong Peo
+    - Regional Manager, Rampur
+    - Regional Manager, Rohroo
+    - Regional Manager,  Solan
+    - Regional Manager, Nahan
+    - Regional Manager, Parwanoo
+    - Works Manager,   Karsog
+    - Dy. Divisional Manager (Tech.), D/W Taradevi.
+  - Hamirpur Division
+    - Regional Manager, Hamirpur
+    - Regional Manager, Dehra
+    - Regional Manager,   Una
+    - Regional Manager, Bilaspur
+    - Regional Manager, Nalagarh
+  - Mandi Division
+    - Regional Manager, Mandi
+    - Regional Manager, Kullu
+    - Regional Manager, Keylong
+    - Regional Manager, Sarkaghat
+    - Dy. Divisional Manager (Tech.), Sundernagar
+    - Manager (Tech.), DW Mandi
+  - Dharamshala Division
+    - Regional Manager, Chamba
+    - Regional Manager, Dharamshala
+    - Regional Manager, Palampur
+    - Regional Manager, Baijnath
+    - Regional Manager Pathankot
+    - Regional Manager, Nagrota
+  - Directorate/HQ/HOD
+    - Regional Manager (Legal) Public information Officer (P.I.O.), Head Office, Shimla-3
+
+</details>
+
+<details>
+  <summary><strong>Industries</strong></summary>
+
+  - Secretariat
+    - Industries-A Section, H.P. Secretariat
+    - Industries-B Section, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - Directorate of Industries Himachal Pradesh
+  - Sericulture Wing
+    - Sericulture Division, Shimla.
+    - Sericulture Division, Nadaun
+    - Sericulture Division, Dehra
+    - Sericulture Division, Palampur, Distt. Kangra.
+    - Sericulture Division, Mandi.
+    - Sericulture Division Sirmour District.
+    - Sericulture Division, Ghumarwin
+  - DIC/BBNA/SWCA Area
+    - DIC Sirmour
+    - DIC Lahaul & Spiti
+    - DIC Dharamshala
+    - SWCA, Kala-Amb
+    - DIC Solan
+    - DIC Kinnaur
+    - SWCA, Nalagarh
+    - DIC Kullu
+    - SWCA, Paonta Sahib.
+    - DIC Shimla
+    - DIC Chamba
+    - O/o  Member Secretary, Single Window Clearance Agency, (SWCA), Goalthai, District Bilsapur, H.P.
+    - DIC Mandi
+    - SWCA, Parwanoo.
+    - DIC Una
+    - SWCA, Sansarpur Terrace.
+    - DIC Bilaspur
+    - SWCA, Baddi.
+    - DIC Hamirpur
+    - SWCA, Damtal, Distt. Kangra.
+  - Mining/Geological Wing
+    - Geological Wing, Directorate of Industries, Shimla
+    - Mining Office, Mandi
+    - Mining Office, Bilaspur
+    - Mining Office Fatepur, Nurpur, and Jawali of Distt Kangra, H.P.
+    - Mining Office, Chamba
+    - Mining Office, Nahan
+    - Mining Office, Keylong, Distt. Lahaul & Spiti
+    - Mining Office, Dharamshala
+    - Mining Office Solan
+    - Mining Office, Reckong Peo, Distt. Kinnaur.
+    - Mining Office, Una
+    - Mining Office, Shimla
+    - Mining Office, Kullu
+    - Mining Office, Hamirpur
+
+</details>
+
+<details>
+  <summary><strong>Information and Public Relations</strong></summary>
+
+  - Secretariat
+    - Information and Public Relations, H.P. Secretariat, Shimla-02
+  - Directorate/HQ/HOD
+    - Directorate of Information and Public Relations, Shimla-02
+  - District/Regional/Zone/Other
+    - PIO at Himachal Pradesh Press Liaison Office New Delhi as a whole
+    - PIO at Himachal Pradesh Press Liaison Office Chandigarh as a whole
+    - PIO at Zonal Office Dharamshala as a whole
+    - PIO at Central Zone Mandi as whole
+    - District Public Relations Officer, Shimla, District Shimla,
+    - District Public Relations Officer, Solan District Solan
+    - District Public Relations Officer, Bilaspur, District Bilaspur
+    - District Public Relations Officer, Mandi,  District Mandi
+    - District Public Relations Officer, Kullu, District Kullu
+    - District Public Relations Officer, Hamirpur, District Hamirpur,
+    - District Public Relations Officer, Kangra at Dharamshala
+    - District Public Relations Officer, Chamba, District Chamba,
+    - District Public Relations Officer, Una, District Una
+    - District Public Relations Officer, Kinnaur at Reclong Pio,
+    - District Public Relations Officer, Sirmour at Nahan
+    - PIO of the office of APRO Keylong(Lahul)
+    - PIO of the office of APRO Kaza (Spiti)
+  - Zone
+
+</details>
+
+<details>
+  <summary><strong>Jal Shakti Vibhagh</strong></summary>
+
+  - Secretariat
+    - Jal Shakti Section-A, H.P. Secretariat
+    - Jal Shakti Section-B, H.P. Secretariat
+  - Directorate/HQ/HOD/E-in-C
+    - JSD Head Office Shimla-5
+  - District/Regional/Zone/Other
+    - Zonal office Shimla-5
+    - Zonal office  Dharamshala
+    - Zonal office  Mandi
+    - Zonal office  Hamirpur
+  - Circles
+    - Entire area Shimla-9 Circle
+    - Entire Area Rohru Circle.
+    - Entire area Reckong Peo, Circle.
+    - Entire area Nahan, Circle.
+    - Entire area Solan, Circle
+    - Entire area Sundar Nagar, Circle
+    - Entire area Kullu, Circle
+    - Entire area Hamirpur, Circle
+    - Entire area Dharamshala, Circle
+    - Entire area Chamba, Circle
+    - Entire area Nurpur, Circle
+    - Entire area Bilaspur, Circle
+    - Entire area Una, Circle
+    - Entirearea (SRFM) Una, Circle.
+  - Division
+    - Entire area under Shimla Division
+    - Entire area under Sunni Division
+    - Entirearea under Matiana Division
+    - Entire area under Nerwa Division
+    - Entire area under Solan Division
+    - Entire area under Nalagarh Division
+    - Entire area under Arki Division
+    - Entire area under jurisdiction of Rohru Division
+    - Entire area under Jubbal Division
+    - Entire area under Reckong Peo Division
+    - Entire area under Kaza Division
+    - Entire area under Pooh Division
+    - Entire area under Rampur Division
+    - Entire Area under Nahan Division
+    - Entire area under Paonta Division
+    - Entirearea under Noharadhar Division
+    - Entire area under shillai Divison
+    - Entire area under Sundernagar Division.
+    - Entire area under Mandi Division.
+    - Entire area under Padhar Division
+    - Entire area under Baggi Division
+    - Entire area under Karsog Division
+    - Entire area under Thunag Division.
+    - Entire area under Chauntra Division.
+    - Entire area under Kullu Division No.-1.
+    - Entire area under (FC-Division)
+    - Entire area under Keylong Division.
+    - Entire area under Anni Division
+    - Entire area under Hamirpur Division
+    - Entire area under Barsar Division.
+    - Entirearea under Sarkaghat Division
+    - Entire area under Dharampur (Bharari) Division.
+    - Entire area under Bhoranj Division
+    - Entire area under Dharamshala Division
+    - Entire area under Palampur Division
+    - Entire area under Thural Division
+    - Entire area under Shahpur Division
+    - Entire area under Nagrota Bagwan Division
+    - Entire area under Pragpur Division
+    - Entire area under Dehra Division
+    - Entire area under Chamba Division
+    - Entire area under Dalhousie Division
+    - Entire area under Salooni Division
+    - Entire area under Tissa at Bhanjraru Division
+    - Entire area under Bharmour Division
+    - Entire area under Nurpur Division
+    - Entire area under Indora Division Division
+    - Entire area under Jawali Division
+    - Entire area under Phina Singh Project
+    - Entire area under Fatehpur Division
+    - Entire area under S/Terrace Division
+    - Entire area under Division No-1 Una
+    - Entire area under Division No-II Una
+    - Entire area under FC Tubewell Division Gagret
+    - Entire Himachal Pradesh for Ground water
+    - Entire area under Bilaspur Division
+    - Entire area under Ghumarwin Division
+    - Entire area under Jhandutta Division
+    - Entire area under FP Division Gagret
+    - Entire area under SRFMD Haroli Division
+    - Jal Shakti Division Nadaun, District Hamirpur
+    - Jal Shakti Division Chowari, District Chamba
+    - Jal Shakti Division Jagatkhana,  District Bilaspur
+    - Jal Shakti Division Haroli
+    - Jal Shakti Division Amb
+  - Others
+    - WSSO activities in whole H.P.
+    - Hydrology project  Himachal Pradesh
+  - SJPNL
+    - O/o Jal Prabandhan Nigam Limited SJPNL Shimla-1 (MC Area Shimla)
+    - Entire area under M.C Shimla
+    - Entire area under Shimla Urban
+
+</details>
+
+<details>
+  <summary><strong>Labour &amp; Employment Department</strong></summary>
+
+  - Secretariat
+    - Labour & Employment Section, H.P. Secretariat, Shimla
+  - Directorate/HQ/HOD
+    - Directorate of Labour & Employment, H.P. Shimla-01
+  - District/Regional/Zone/Other
+    - For District Una, Chamba, Kangra, Mandi, Hamirpur, Kullu, Lahaul & Spiti, and Baddi Barotiwala & Nalagarh Industrial area of District Solan for Factories Act, 1948
+    - For Jurisdiction of  Regional Employment Exchange comprising of District Shimla
+    - For Jurisdiction of  Regional Employment Exchange comprising of District Mandi
+    - For Jurisdiction of  Regional Employment Exchange comprising of District Kangra
+    - For Jurisdiction of  Regional Employment Exchange comprising of District, Solan
+    - For Jurisdiction of  Regional Employment Exchange comprising of District Sirmour
+    - For Jurisdiction of  Regional Employment Exchange comprising of District, Bilaspur
+    - For Jurisdiction of  Regional Employment Exchange comprising of District, Kullu
+    - For Jurisdiction of  Regional Employment Exchange comprising of District, Una
+    - For Jurisdiction of  Regional Employment Exchange comprising of District, Hamirpur
+    - For Jurisdiction of  Regional Employment Exchange comprising of District, Chamba
+    - For Jurisdiction of District Employment Exchange, comprising of District, Keylong
+    - For jurisdiction of District Employment Exchange, comprising of District Kinnaur
+    - For jurisdiction of Labour Zone Shimla comprising of Sub Division of Shimla (Urban), Shimla Rural and Chopal Sub Division & Tehsil Theog of Shimla District
+    - For jurisdiction of Labour Zone Rampur comprising of Rampur, Rohru & Dodra Kwar Sub-Division Anni of Kullu District.
+    - For Jurisdiction of  labour Zone Dharamshala District Kangra comprising of  Kangra District District
+    - For jurisdiction of Labour zone solan comprising of Solan District (except Baddi, Barotiwala & Nalagarh Industrial Area of Solan District
+    - For Jurisdiction of  labour Zone Mandi comprising of Labour Offices of Mandi District
+    - For Jurisdiction of  labour Zone Bilaspur comprising of Bilaspur & Hamirpur Districts.
+    - For Jurisdiction of  labour Zone Chamba comprising of Chamba District
+    - For Jurisdiction of  labour Zone Kullu comprising of Kullu District(except sub-division Anni) and Udaipur and Keylong Sub Division of Lahaul & Spiti.
+    - For Jurisdiction of  labour Zone Kinnaur comprising of Kinnaur District and Sub-Division Kaza of Lahaul & Spiti District.
+    - For Jurisdiction of  labour Zone Sirmour comprising of Sirmour District.
+    - For Jurisdiction of  labour Zone Baddi comprising of Nalagarh Tehsil and Barotwala Industrial Area of Kasauli Tehsil of Solan District.
+    - For Jurisdiction of  labour Zone Una comprising of Una District
+
+</details>
+
+<details>
+  <summary><strong>Land Records, Consolidation of Holding</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Directorate of Land Records, Shimla-09
+    - Directorate Agriculture Census, Shimla-09
+
+</details>
+
+<details>
+  <summary><strong>Language Art &amp; Culture (LAC)</strong></summary>
+
+  - Secretariat
+    - Language, Art & Culture Section, H.P. Secretariat, Shimla-02
+  - District/Regional/Zone/Other
+    - Shimla
+    - Solan
+    - Sirmour
+    - Bilaspur
+    - Mandi
+    - Kullu
+    - Kangra
+    - Hamirpur
+    - Una
+    - Chamba
+    - Kinnaur
+    - Kala Sangrhalya at Dharamshala  Kangra
+    - State Museum Shimla
+    - Bhuri Singh Musuem Chamba
+
+</details>
+
+<details>
+  <summary><strong>Law</strong></summary>
+
+  - Secretariat
+    - Law Section
+    - Litigation Section
+    - Principal Legislation/ Subordinate Legislation/ Opinion/ Codification/ Notary Public
+    - Official Language Wing
+
+</details>
+
+<details>
+  <summary><strong>Lokayukta</strong></summary>
+
+  - Directorate/HQ/HOD
+    - PIO, Lokayukta Office, H.P.
+
+</details>
+
+<details>
+  <summary><strong>Medical Education</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Directorate of Medical Education & Research, H.P.
+  - District/Regional/Zone/Other
+    - I.G. Medical College Shimla
+    - Dr. RPGMC, Tanda
+    - SLBSGMC, Nerchowk Mandi
+    - Dr. YSPGMC, Nahan.
+    - Pt. JLNGMC, Chamba
+    - Dr. RKGMC, Hamirpur.
+    - HP Govt. Dental College, Shimla
+    - Medical Supdt. I.G. Hospital Shimla
+    - Medical Supdt. KNH Shimla
+    - Medical Supdt. Dr. RPGMC, Tanda
+    - Medical Supdt. Pt. JLNGMC,Chamba
+    - Medical Supdt. Dr. RKGMC, Hamirpur
+    - Principal Office, AIMSS Chamiana, Shimla, H.P
+    - Medical Superintendent Office, AIMSS Chamiana, Shimla, H.P
+
+</details>
+
+<details>
+  <summary><strong>MPP &amp; Power</strong></summary>
+
+  - Secretariat
+    - MPP & Power Section, H.P. Secretariat
+
+</details>
+
+<details>
+  <summary><strong>National Health Mission</strong></summary>
+
+  - Directorate/HQ/HOD
+    - PIO Heal Office National Health Mission, HP
+
+</details>
+
+<details>
+  <summary><strong>Non Conventional Energy Source(NES)</strong></summary>
+
+  - Secretariat
+    - Non Conventional Sources (NES) Section, H.P. Secretariat
+
+</details>
+
+<details>
+  <summary><strong>Panchayati Raj</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Directorate of Panchayati Raj Department, H.P. Shimla-09
+  - District/Regional/Zone/Other
+    - Bilaspur
+    - Chamba
+    - Hamirpur
+    - Kangra
+    - Kinnaur
+    - Kullu
+    - Lahul & Spiti
+    - Mandi
+    - Shimla
+    - Sirmaur
+    - Solan
+    - Una
+    - PRTI Mashobra
+    - PRTI Baijnath
+    - PRTI Thunag
+    - District Shimla, Kullu(Anni & Nirmand), Solan, Sirmour and Kinnaur) Rural Development and Panchayati Raj Department, H.P.
+    - Mandi Zone, O/o Executive Engineer, Rural Development & Panchayati Raj Department  Mandi
+    - Dharamshala Zone, O/o Executive Engineer, Rural Development & Panchayati Raj Department Dharamshala
+    - Una Zone, Rural Development & Panchayati Raj Department  Bangana, District Una, H.P.
+  - Panchayat
+    - Behnajatta , Block: Jhandutta, Distt: Bilaspur
+    - Badgaon , Block: Jhandutta, Distt: Bilaspur
+    - Badol , Block: Jhandutta, Distt: Bilaspur
+    - Balghad , Block: Jhandutta, Distt: Bilaspur
+    - Balhsina , Block: Jhandutta, Distt: Bilaspur
+    - Bargaon Galu , Block: Jhandutta, Distt: Bilaspur
+    - Barthin , Block: Jhandutta, Distt: Bilaspur
+    - Behna Brahmna , Block: Jhandutta, Distt: Bilaspur
+    - Beri Miyan , Block: Jhandutta, Distt: Bilaspur
+    - Bhadolikalan , Block: Jhandutta, Distt: Bilaspur
+    - Baloh , Block: Jhandutta, Distt: Bilaspur
+    - Jangla , Block: Jhandutta, Distt: Bilaspur
+    - Dahad , Block: Jhandutta, Distt: Bilaspur
+    - Damli , Block: Jhandutta, Distt: Bilaspur
+    - Dari Bhari , Block: Jhandutta, Distt: Bilaspur
+    - Duslehra , Block: Jhandutta, Distt: Bilaspur
+    - Rohal , Block: Jhandutta, Distt: Bilaspur
+    - Dhani , Block: Jhandutta, Distt: Bilaspur
+    - Dudiyan , Block: Jhandutta, Distt: Bilaspur
+    - Galian , Block: Jhandutta, Distt: Bilaspur
+    - Geharwin , Block: Jhandutta, Distt: Bilaspur
+    - Ghandeer , Block: Jhandutta, Distt: Bilaspur
+    - Gharan , Block: Jhandutta, Distt: Bilaspur
+    - Hirapur , Block: Jhandutta, Distt: Bilaspur
+    - Jejwin , Block: Jhandutta, Distt: Bilaspur
+    - Jhabola , Block: Jhandutta, Distt: Bilaspur
+    - Jhandutta , Block: Jhandutta, Distt: Bilaspur
+    - Kalol , Block: Jhandutta, Distt: Bilaspur
+    - Kosariyan , Block: Jhandutta, Distt: Bilaspur
+    - Kuljyar , Block: Jhandutta, Distt: Bilaspur
+    - Malangan , Block: Jhandutta, Distt: Bilaspur
+    - Malraon , Block: Jhandutta, Distt: Bilaspur
+    - Naghiyar , Block: Jhandutta, Distt: Bilaspur
+    - Nakhlehra , Block: Jhandutta, Distt: Bilaspur
+    - Paploa , Block: Jhandutta, Distt: Bilaspur
+    - Salwar , Block: Jhandutta, Distt: Bilaspur
+    - Samoh , Block: Jhandutta, Distt: Bilaspur
+    - Sanihra , Block: Jhandutta, Distt: Bilaspur
+    - Sunhani , Block: Jhandutta, Distt: Bilaspur
+    - NA , Block: Jhandutta, Distt: Bilaspur
+    - Amarpur , Block: Ghumarwin, Distt: Bilaspur
+    - Auhar , Block: Ghumarwin, Distt: Bilaspur
+    - Bakroa , Block: Ghumarwin, Distt: Bilaspur
+    - Barota , Block: Ghumarwin, Distt: Bilaspur
+    - Bhapral , Block: Ghumarwin, Distt: Bilaspur
+    - Bharari , Block: Ghumarwin, Distt: Bilaspur
+    - Bhalswai , Block: Ghumarwin, Distt: Bilaspur
+    - Gahar , Block: Ghumarwin, Distt: Bilaspur
+    - Bum , Block: Ghumarwin, Distt: Bilaspur
+    - Kot , Block: Ghumarwin, Distt: Bilaspur
+    - Chhat , Block: Ghumarwin, Distt: Bilaspur
+    - Kothi , Block: Ghumarwin, Distt: Bilaspur
+    - Dabhla , Block: Ghumarwin, Distt: Bilaspur
+    - Dadhol , Block: Ghumarwin, Distt: Bilaspur
+    - Dangar , Block: Ghumarwin, Distt: Bilaspur
+    - Fatoh , Block: Ghumarwin, Distt: Bilaspur
+    - Gatwar , Block: Ghumarwin, Distt: Bilaspur
+    - Ghandalwin , Block: Ghumarwin, Distt: Bilaspur
+    - Ghumarwin , Block: Ghumarwin, Distt: Bilaspur
+    - Hambot , Block: Ghumarwin, Distt: Bilaspur
+    - Harlog , Block: Ghumarwin, Distt: Bilaspur
+    - Hatwar , Block: Ghumarwin, Distt: Bilaspur
+    - Hawan , Block: Ghumarwin, Distt: Bilaspur
+    - Karloti , Block: Ghumarwin, Distt: Bilaspur
+    - Ksaru , Block: Ghumarwin, Distt: Bilaspur
+    - Kotlu Brahmna , Block: Ghumarwin, Distt: Bilaspur
+    - Kuhmajhwar , Block: Ghumarwin, Distt: Bilaspur
+    - Kuthera , Block: Ghumarwin, Distt: Bilaspur
+    - Ladda , Block: Ghumarwin, Distt: Bilaspur
+    - Lehri Sarel , Block: Ghumarwin, Distt: Bilaspur
+    - Luharwin , Block: Ghumarwin, Distt: Bilaspur
+    - Malyawar , Block: Ghumarwin, Distt: Bilaspur
+    - Marhana , Block: Ghumarwin, Distt: Bilaspur
+    - Mehri Kathla , Block: Ghumarwin, Distt: Bilaspur
+    - Mor Singi , Block: Ghumarwin, Distt: Bilaspur
+    - Kapahra , Block: Ghumarwin, Distt: Bilaspur
+    - Padyalag , Block: Ghumarwin, Distt: Bilaspur
+    - Pantehra , Block: Ghumarwin, Distt: Bilaspur
+    - Paplah , Block: Ghumarwin, Distt: Bilaspur
+    - Pater , Block: Ghumarwin, Distt: Bilaspur
+    - Patta , Block: Ghumarwin, Distt: Bilaspur
+    - Rohin , Block: Ghumarwin, Distt: Bilaspur
+    - Saloan Uparli , Block: Ghumarwin, Distt: Bilaspur
+    - Sariyunkhas , Block: Ghumarwin, Distt: Bilaspur
+    - Seu , Block: Ghumarwin, Distt: Bilaspur
+    - Nanawa , Block: Ghumarwin, Distt: Bilaspur
+    - Talwara , Block: Ghumarwin, Distt: Bilaspur
+    - Talyana , Block: Ghumarwin, Distt: Bilaspur
+    - Tadoun , Block: Ghumarwin, Distt: Bilaspur
+    - Balh Bhalwana , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Bamta , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Bandla , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Barmana , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Beri Rajyadiya , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Binola , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Chandpur , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Chhakoh , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Chhadol , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Kotla , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Deoli , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Deoth , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Dhar Tatoh , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Dhaun Kothi , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Dobha , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Ghyal , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Harnoda , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Jukhala , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Kacholi , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Kallar , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Kandror , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Kothipura , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Kuddi , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Makari Markand , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Meithi , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Namhol , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Nichli Bhater , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Nauni , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Panjail Khurd , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Panjgai , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Raghunath Pura , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Rajpura , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Ranikotla , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Sai Kharsi , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Syahula , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Sihra , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Sikroha , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Soldha , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Sui Surhad , Block: Bilaspur Sadar, Distt: Bilaspur
+    - Basi , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Bhakhra , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Behal , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Dharot , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Dabhat , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Ghavandal , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Kharkari , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Kotkhas , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Kutehla , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Lehri , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Makri , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Mandyali , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Nakrana , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Kodawalan , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Ree , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Roudjaman , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Majari , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Saloa , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Swahan , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Tali , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Tanbol , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Tarsuh , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Tarwar , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Toba Sagwana , Block: Shri Naina Devi Ji  (Swarghat), Distt: Bilaspur
+    - Athluien , Block: Mehla, Distt: Chamba
+    - Baat , Block: Mehla, Distt: Chamba
+    - Baili , Block: Mehla, Distt: Chamba
+    - Bakan , Block: Mehla, Distt: Chamba
+    - Bakhtpur , Block: Mehla, Distt: Chamba
+    - Baloth , Block: Mehla, Distt: Chamba
+    - Bandla , Block: Mehla, Distt: Chamba
+    - Basodhan , Block: Mehla, Distt: Chamba
+    - Bhadiyan , Block: Mehla, Distt: Chamba
+    - Brehi , Block: Mehla, Distt: Chamba
+    - Gehra , Block: Mehla, Distt: Chamba
+    - Chadi , Block: Mehla, Distt: Chamba
+    - Chhatrari , Block: Mehla, Distt: Chamba
+    - Dadwin , Block: Mehla, Distt: Chamba
+    - Sarahan , Block: Mehla, Distt: Chamba
+    - Dulada , Block: Mehla, Distt: Chamba
+    - Gagla , Block: Mehla, Distt: Chamba
+    - Gurad , Block: Mehla, Distt: Chamba
+    - Guwad , Block: Mehla, Distt: Chamba
+    - Janghi , Block: Mehla, Distt: Chamba
+    - Jatkari , Block: Mehla, Distt: Chamba
+    - Kariyan , Block: Mehla, Distt: Chamba
+    - Khundel , Block: Mehla, Distt: Chamba
+    - Kilod , Block: Mehla, Distt: Chamba
+    - Kiri , Block: Mehla, Distt: Chamba
+    - Kolka , Block: Mehla, Distt: Chamba
+    - Kunr , Block: Mehla, Distt: Chamba
+    - Kuned , Block: Mehla, Distt: Chamba
+    - Kuphada , Block: Mehla, Distt: Chamba
+    - Kuthed , Block: Mehla, Distt: Chamba
+    - Lech , Block: Mehla, Distt: Chamba
+    - Lothal , Block: Mehla, Distt: Chamba
+    - Luddu , Block: Mehla, Distt: Chamba
+    - Mangla , Block: Mehla, Distt: Chamba
+    - Mehla , Block: Mehla, Distt: Chamba
+    - Piyuhra , Block: Mehla, Distt: Chamba
+    - Preena , Block: Mehla, Distt: Chamba
+    - Radi , Block: Mehla, Distt: Chamba
+    - Rajera , Block: Mehla, Distt: Chamba
+    - Rathiyar , Block: Mehla, Distt: Chamba
+    - Sunara , Block: Mehla, Distt: Chamba
+    - Uteep , Block: Mehla, Distt: Chamba
+    - Auda , Block: Chamba, Distt: Chamba
+    - Baror , Block: Chamba, Distt: Chamba
+    - Bhanota , Block: Chamba, Distt: Chamba
+    - Chakloo , Block: Chamba, Distt: Chamba
+    - Chandi , Block: Chamba, Distt: Chamba
+    - Cheel Bangla , Block: Chamba, Distt: Chamba
+    - Udaipur , Block: Chamba, Distt: Chamba
+    - Dradha , Block: Chamba, Distt: Chamba
+    - Dramman , Block: Chamba, Distt: Chamba
+    - Dulahar , Block: Chamba, Distt: Chamba
+    - Haripur , Block: Chamba, Distt: Chamba
+    - Jadera , Block: Chamba, Distt: Chamba
+    - Jhulada , Block: Chamba, Distt: Chamba
+    - Kaila , Block: Chamba, Distt: Chamba
+    - Kandla , Block: Chamba, Distt: Chamba
+    - Khajjiyar , Block: Chamba, Distt: Chamba
+    - Kiyani , Block: Chamba, Distt: Chamba
+    - Kohladi , Block: Chamba, Distt: Chamba
+    - Kuthed , Block: Chamba, Distt: Chamba
+    - Masroond , Block: Chamba, Distt: Chamba
+    - Padhar , Block: Chamba, Distt: Chamba
+    - Paluhin , Block: Chamba, Distt: Chamba
+    - Palyur , Block: Chamba, Distt: Chamba
+    - Panjoh , Block: Chamba, Distt: Chamba
+    - Prahnavi , Block: Chamba, Distt: Chamba
+    - Protha , Block: Chamba, Distt: Chamba
+    - Pukhari , Block: Chamba, Distt: Chamba
+    - Rajindu , Block: Chamba, Distt: Chamba
+    - Rajnagar , Block: Chamba, Distt: Chamba
+    - Rajpura , Block: Chamba, Distt: Chamba
+    - Rinda , Block: Chamba, Distt: Chamba
+    - Rupani , Block: Chamba, Distt: Chamba
+    - Sach , Block: Chamba, Distt: Chamba
+    - Sarol , Block: Chamba, Distt: Chamba
+    - Sillaghrat , Block: Chamba, Distt: Chamba
+    - Singi , Block: Chamba, Distt: Chamba
+    - Sirhkund , Block: Chamba, Distt: Chamba
+    - Sungal , Block: Chamba, Distt: Chamba
+    - Tikkri , Block: Chamba, Distt: Chamba
+    - Khanora , Block: Bhattiyat, Distt: Chamba
+    - Awhan , Block: Bhattiyat, Distt: Chamba
+    - Bagdhar , Block: Bhattiyat, Distt: Chamba
+    - Baili , Block: Bhattiyat, Distt: Chamba
+    - Balana , Block: Bhattiyat, Distt: Chamba
+    - Balera , Block: Bhattiyat, Distt: Chamba
+    - Banet , Block: Bhattiyat, Distt: Chamba
+    - Banikhet , Block: Bhattiyat, Distt: Chamba
+    - Bathri , Block: Bhattiyat, Distt: Chamba
+    - Binna , Block: Bhattiyat, Distt: Chamba
+    - Chalama , Block: Bhattiyat, Distt: Chamba
+    - Chhalada , Block: Bhattiyat, Distt: Chamba
+    - Chuhan , Block: Bhattiyat, Distt: Chamba
+    - Manola , Block: Bhattiyat, Distt: Chamba
+    - Dhalog , Block: Bhattiyat, Distt: Chamba
+    - Dharun , Block: Bhattiyat, Distt: Chamba
+    - Dhulara , Block: Bhattiyat, Distt: Chamba
+    - Gadana , Block: Bhattiyat, Distt: Chamba
+    - Gahar , Block: Bhattiyat, Distt: Chamba
+    - Garnota , Block: Bhattiyat, Distt: Chamba
+    - Ghatasani , Block: Bhattiyat, Distt: Chamba
+    - Gola , Block: Bhattiyat, Distt: Chamba
+    - Hatli , Block: Bhattiyat, Distt: Chamba
+    - Hobar , Block: Bhattiyat, Distt: Chamba
+    - Jandrog , Block: Bhattiyat, Distt: Chamba
+    - Jatroon , Block: Bhattiyat, Distt: Chamba
+    - Jiyunta , Block: Bhattiyat, Distt: Chamba
+    - Jolna , Block: Bhattiyat, Distt: Chamba
+    - Kahari , Block: Bhattiyat, Distt: Chamba
+    - Kakira Kasba , Block: Bhattiyat, Distt: Chamba
+    - Kakira Jarei , Block: Bhattiyat, Distt: Chamba
+    - Kakroti , Block: Bhattiyat, Distt: Chamba
+    - Kamla , Block: Bhattiyat, Distt: Chamba
+    - Kathet , Block: Bhattiyat, Distt: Chamba
+    - Kathla , Block: Bhattiyat, Distt: Chamba
+    - Khadera , Block: Bhattiyat, Distt: Chamba
+    - Khargat , Block: Bhattiyat, Distt: Chamba
+    - Kuddi , Block: Bhattiyat, Distt: Chamba
+    - Kudnu , Block: Bhattiyat, Distt: Chamba
+    - Mail , Block: Bhattiyat, Distt: Chamba
+    - Malunda , Block: Bhattiyat, Distt: Chamba
+    - Manhuta , Block: Bhattiyat, Distt: Chamba
+    - Mornu , Block: Bhattiyat, Distt: Chamba
+    - Morthu , Block: Bhattiyat, Distt: Chamba
+    - Motla , Block: Bhattiyat, Distt: Chamba
+    - Nagli , Block: Bhattiyat, Distt: Chamba
+    - Naini Khad , Block: Bhattiyat, Distt: Chamba
+    - Osal , Block: Bhattiyat, Distt: Chamba
+    - Padhrotu , Block: Bhattiyat, Distt: Chamba
+    - Perchhod , Block: Bhattiyat, Distt: Chamba
+    - Perciyara , Block: Bhattiyat, Distt: Chamba
+    - Pukhri , Block: Bhattiyat, Distt: Chamba
+    - Raipur , Block: Bhattiyat, Distt: Chamba
+    - Rejein , Block: Bhattiyat, Distt: Chamba
+    - Ruliyani , Block: Bhattiyat, Distt: Chamba
+    - Sadal , Block: Bhattiyat, Distt: Chamba
+    - Samleu , Block: Bhattiyat, Distt: Chamba
+    - Samaut , Block: Bhattiyat, Distt: Chamba
+    - Sherpur , Block: Bhattiyat, Distt: Chamba
+    - Sihunta , Block: Bhattiyat, Distt: Chamba
+    - Sudli , Block: Bhattiyat, Distt: Chamba
+    - Surpra , Block: Bhattiyat, Distt: Chamba
+    - Tapper , Block: Bhattiyat, Distt: Chamba
+    - Taragarh , Block: Bhattiyat, Distt: Chamba
+    - Thulel , Block: Bhattiyat, Distt: Chamba
+    - Tikkri , Block: Bhattiyat, Distt: Chamba
+    - Tundi , Block: Bhattiyat, Distt: Chamba
+    - Tunuhatti , Block: Bhattiyat, Distt: Chamba
+    - Turkara , Block: Bhattiyat, Distt: Chamba
+    - Aura , Block: Bharmour, Distt: Chamba
+    - Badgran , Block: Bharmour, Distt: Chamba
+    - Bajol , Block: Bharmour, Distt: Chamba
+    - Bharmour , Block: Bharmour, Distt: Chamba
+    - Chanhota , Block: Bharmour, Distt: Chamba
+    - Diyol , Block: Bharmour, Distt: Chamba
+    - Khani , Block: Bharmour, Distt: Chamba
+    - Chobia , Block: Bharmour, Distt: Chamba
+    - Durghati , Block: Bharmour, Distt: Chamba
+    - Garola , Block: Bharmour, Distt: Chamba
+    - Ghared , Block: Bharmour, Distt: Chamba
+    - Greema , Block: Bharmour, Distt: Chamba
+    - Hadsar , Block: Bharmour, Distt: Chamba
+    - Holi , Block: Bharmour, Distt: Chamba
+    - Jagat , Block: Bharmour, Distt: Chamba
+    - Kuthehed , Block: Bharmour, Distt: Chamba
+    - Kugti , Block: Bharmour, Distt: Chamba
+    - Kuleth , Block: Bharmour, Distt: Chamba
+    - Kuwarasi , Block: Bharmour, Distt: Chamba
+    - Lamu , Block: Bharmour, Distt: Chamba
+    - Nayagran , Block: Bharmour, Distt: Chamba
+    - Poolan , Block: Bharmour, Distt: Chamba
+    - Paranghala , Block: Bharmour, Distt: Chamba
+    - Ruhnukothi , Block: Bharmour, Distt: Chamba
+    - Sachuin , Block: Bharmour, Distt: Chamba
+    - Sahan , Block: Bharmour, Distt: Chamba
+    - Sinyur , Block: Bharmour, Distt: Chamba
+    - Tundah , Block: Bharmour, Distt: Chamba
+    - Ulansa , Block: Bharmour, Distt: Chamba
+    - Ohra , Block: Salooni, Distt: Chamba
+    - Badka , Block: Salooni, Distt: Chamba
+    - Bhadela , Block: Salooni, Distt: Chamba
+    - Bhajotra , Block: Salooni, Distt: Chamba
+    - Bhalei , Block: Salooni, Distt: Chamba
+    - Bhandal , Block: Salooni, Distt: Chamba
+    - Bhunad , Block: Salooni, Distt: Chamba
+    - Byana , Block: Salooni, Distt: Chamba
+    - Brangal , Block: Salooni, Distt: Chamba
+    - Dand , Block: Salooni, Distt: Chamba
+    - Dighai , Block: Salooni, Distt: Chamba
+    - Diur , Block: Salooni, Distt: Chamba
+    - Drekari , Block: Salooni, Distt: Chamba
+    - Gawalu , Block: Salooni, Distt: Chamba
+    - Himgiri , Block: Salooni, Distt: Chamba
+    - Kandhwara , Block: Salooni, Distt: Chamba
+    - Kanged , Block: Salooni, Distt: Chamba
+    - Karwal , Block: Salooni, Distt: Chamba
+    - Khadjota , Block: Salooni, Distt: Chamba
+    - Kharal , Block: Salooni, Distt: Chamba
+    - Khrauthi , Block: Salooni, Distt: Chamba
+    - Kihar , Block: Salooni, Distt: Chamba
+    - Kilod , Block: Salooni, Distt: Chamba
+    - Ligga , Block: Salooni, Distt: Chamba
+    - Lanot , Block: Salooni, Distt: Chamba
+    - Manjeer , Block: Salooni, Distt: Chamba
+    - Manjhali , Block: Salooni, Distt: Chamba
+    - Mouda , Block: Salooni, Distt: Chamba
+    - Naddal , Block: Salooni, Distt: Chamba
+    - Panjei , Block: Salooni, Distt: Chamba
+    - Pichla Diur , Block: Salooni, Distt: Chamba
+    - Pukhri , Block: Salooni, Distt: Chamba
+    - Salooni , Block: Salooni, Distt: Chamba
+    - Salwan , Block: Salooni, Distt: Chamba
+    - Seri , Block: Salooni, Distt: Chamba
+    - Simni , Block: Salooni, Distt: Chamba
+    - Singhadhar , Block: Salooni, Distt: Chamba
+    - Siula , Block: Salooni, Distt: Chamba
+    - Sanooh , Block: Salooni, Distt: Chamba
+    - Sundla , Block: Salooni, Distt: Chamba
+    - Suri , Block: Salooni, Distt: Chamba
+    - Thakrimatti , Block: Salooni, Distt: Chamba
+    - Wangal , Block: Salooni, Distt: Chamba
+    - Aial , Block: Tissa, Distt: Chamba
+    - Baghei Garh , Block: Tissa, Distt: Chamba
+    - Bairagarh , Block: Tissa, Distt: Chamba
+    - Banantar , Block: Tissa, Distt: Chamba
+    - Bhanjradu , Block: Tissa, Distt: Chamba
+    - Bharara , Block: Tissa, Distt: Chamba
+    - Dehra , Block: Tissa, Distt: Chamba
+    - Bounderi , Block: Tissa, Distt: Chamba
+    - Chanju , Block: Tissa, Distt: Chamba
+    - Charda , Block: Tissa, Distt: Chamba
+    - Charodi , Block: Tissa, Distt: Chamba
+    - Cheeh , Block: Tissa, Distt: Chamba
+    - Choli , Block: Tissa, Distt: Chamba
+    - Dehgran , Block: Tissa, Distt: Chamba
+    - Devi Kothi , Block: Tissa, Distt: Chamba
+    - Diyola , Block: Tissa, Distt: Chamba
+    - Gadfarie , Block: Tissa, Distt: Chamba
+    - Ghulei , Block: Tissa, Distt: Chamba
+    - Guila , Block: Tissa, Distt: Chamba
+    - Guwadi , Block: Tissa, Distt: Chamba
+    - Hartwas , Block: Tissa, Distt: Chamba
+    - Jasurgarh , Block: Tissa, Distt: Chamba
+    - Jhajja Kothi , Block: Tissa, Distt: Chamba
+    - Junas , Block: Tissa, Distt: Chamba
+    - Jungra , Block: Tissa, Distt: Chamba
+    - Kalhel , Block: Tissa, Distt: Chamba
+    - Kareri , Block: Tissa, Distt: Chamba
+    - Khajua , Block: Tissa, Distt: Chamba
+    - Khush Nagri , Block: Tissa, Distt: Chamba
+    - Kohal , Block: Tissa, Distt: Chamba
+    - Kuther Bhadhoda , Block: Tissa, Distt: Chamba
+    - Leswin , Block: Tissa, Distt: Chamba
+    - Mangli , Block: Tissa, Distt: Chamba
+    - Padhar , Block: Tissa, Distt: Chamba
+    - Sanwal , Block: Tissa, Distt: Chamba
+    - Saproth , Block: Tissa, Distt: Chamba
+    - Satyaas , Block: Tissa, Distt: Chamba
+    - Sei Kothi , Block: Tissa, Distt: Chamba
+    - Shalela Badi , Block: Tissa, Distt: Chamba
+    - Tepa , Block: Tissa, Distt: Chamba
+    - Thalli , Block: Tissa, Distt: Chamba
+    - Thanei Kothi , Block: Tissa, Distt: Chamba
+    - Tikkri Garh , Block: Tissa, Distt: Chamba
+    - Tissa-I , Block: Tissa, Distt: Chamba
+    - Tissa-Ii , Block: Tissa, Distt: Chamba
+    - Dharwas , Block: Pangi, Distt: Chamba
+    - Hudhan Bhatori , Block: Pangi, Distt: Chamba
+    - Karel , Block: Pangi, Distt: Chamba
+    - Karyas , Block: Pangi, Distt: Chamba
+    - Kothi , Block: Pangi, Distt: Chamba
+    - Killar , Block: Pangi, Distt: Chamba
+    - Kumar , Block: Pangi, Distt: Chamba
+    - Luj , Block: Pangi, Distt: Chamba
+    - Mindhal , Block: Pangi, Distt: Chamba
+    - Purthi , Block: Pangi, Distt: Chamba
+    - Rei , Block: Pangi, Distt: Chamba
+    - Sach , Block: Pangi, Distt: Chamba
+    - Sahli , Block: Pangi, Distt: Chamba
+    - Sechu , Block: Pangi, Distt: Chamba
+    - Shoon , Block: Pangi, Distt: Chamba
+    - Sural , Block: Pangi, Distt: Chamba
+    - Aghaar , Block: Bhoranj, Distt: Hamirpur
+    - Amroh , Block: Bhoranj, Distt: Hamirpur
+    - Badehar , Block: Bhoranj, Distt: Hamirpur
+    - Bahanwi , Block: Bhoranj, Distt: Hamirpur
+    - Bhakera , Block: Bhoranj, Distt: Hamirpur
+    - Bhalwani , Block: Bhoranj, Distt: Hamirpur
+    - Bhaunkhar , Block: Bhoranj, Distt: Hamirpur
+    - Bhoranj , Block: Bhoranj, Distt: Hamirpur
+    - Bhukkar , Block: Bhoranj, Distt: Hamirpur
+    - Dhamrol , Block: Bhoranj, Distt: Hamirpur
+    - Dhirad , Block: Bhoranj, Distt: Hamirpur
+    - Garsaad , Block: Bhoranj, Distt: Hamirpur
+    - Hanoh , Block: Bhoranj, Distt: Hamirpur
+    - Jahu , Block: Bhoranj, Distt: Hamirpur
+    - Jharlog , Block: Bhoranj, Distt: Hamirpur
+    - Karohata , Block: Bhoranj, Distt: Hamirpur
+    - Kakkar , Block: Bhoranj, Distt: Hamirpur
+    - Karha , Block: Bhoranj, Distt: Hamirpur
+    - Kharwad , Block: Bhoranj, Distt: Hamirpur
+    - Manvin , Block: Bhoranj, Distt: Hamirpur
+    - Ludar Mahadev , Block: Bhoranj, Distt: Hamirpur
+    - Mehal , Block: Bhoranj, Distt: Hamirpur
+    - Mundkhar , Block: Bhoranj, Distt: Hamirpur
+    - Nandhan , Block: Bhoranj, Distt: Hamirpur
+    - Pandwin , Block: Bhoranj, Distt: Hamirpur
+    - Paplah , Block: Bhoranj, Distt: Hamirpur
+    - Patta , Block: Bhoranj, Distt: Hamirpur
+    - Sadhrian , Block: Bhoranj, Distt: Hamirpur
+    - Sahanwin , Block: Bhoranj, Distt: Hamirpur
+    - Taal , Block: Bhoranj, Distt: Hamirpur
+    - Tikkar Didwin , Block: Bhoranj, Distt: Hamirpur
+    - Tikkar Minhansa , Block: Bhoranj, Distt: Hamirpur
+    - Ukhali , Block: Bhoranj, Distt: Hamirpur
+    - Amlehad , Block: Nadaun, Distt: Hamirpur
+    - Badaran , Block: Nadaun, Distt: Hamirpur
+    - Balduhak , Block: Nadaun, Distt: Hamirpur
+    - Basaral , Block: Nadaun, Distt: Hamirpur
+    - Batran , Block: Nadaun, Distt: Hamirpur
+    - Bhadrol , Block: Nadaun, Distt: Hamirpur
+    - Bhadru , Block: Nadaun, Distt: Hamirpur
+    - Behrad , Block: Nadaun, Distt: Hamirpur
+    - Bharmoti Khurd , Block: Nadaun, Distt: Hamirpur
+    - Bara , Block: Nadaun, Distt: Hamirpur
+    - Bela , Block: Nadaun, Distt: Hamirpur
+    - Bhumpal , Block: Nadaun, Distt: Hamirpur
+    - Buni , Block: Nadaun, Distt: Hamirpur
+    - Kamlah , Block: Nadaun, Distt: Hamirpur
+    - Choudu , Block: Nadaun, Distt: Hamirpur
+    - Dangri , Block: Nadaun, Distt: Hamirpur
+    - Dhaneta , Block: Nadaun, Distt: Hamirpur
+    - Faste , Block: Nadaun, Distt: Hamirpur
+    - Gahli , Block: Nadaun, Distt: Hamirpur
+    - Galod Khas , Block: Nadaun, Distt: Hamirpur
+    - Gauna , Block: Nadaun, Distt: Hamirpur
+    - Gwal Pathar , Block: Nadaun, Distt: Hamirpur
+    - Ghaloon , Block: Nadaun, Distt: Hamirpur
+    - Goeis , Block: Nadaun, Distt: Hamirpur
+    - Hareta , Block: Nadaun, Distt: Hamirpur
+    - Hathol , Block: Nadaun, Distt: Hamirpur
+    - Jalari , Block: Nadaun, Distt: Hamirpur
+    - Jasai , Block: Nadaun, Distt: Hamirpur
+    - Jhalan , Block: Nadaun, Distt: Hamirpur
+    - Jole Sappar , Block: Nadaun, Distt: Hamirpur
+    - Kaloor , Block: Nadaun, Distt: Hamirpur
+    - Karandola Plasi , Block: Nadaun, Distt: Hamirpur
+    - Karaur , Block: Nadaun, Distt: Hamirpur
+    - Kashmir , Block: Nadaun, Distt: Hamirpur
+    - Kitpal , Block: Nadaun, Distt: Hamirpur
+    - Kohla , Block: Nadaun, Distt: Hamirpur
+    - Kotla Chilian , Block: Nadaun, Distt: Hamirpur
+    - Lahar Kotlu , Block: Nadaun, Distt: Hamirpur
+    - Lahra , Block: Nadaun, Distt: Hamirpur
+    - Mair , Block: Nadaun, Distt: Hamirpur
+    - Majhiyar , Block: Nadaun, Distt: Hamirpur
+    - Malag , Block: Nadaun, Distt: Hamirpur
+    - Manjheli , Block: Nadaun, Distt: Hamirpur
+    - Mann , Block: Nadaun, Distt: Hamirpur
+    - Mansai , Block: Nadaun, Distt: Hamirpur
+    - Badaiher , Block: Nadaun, Distt: Hamirpur
+    - Naryah , Block: Nadaun, Distt: Hamirpur
+    - Panyali , Block: Nadaun, Distt: Hamirpur
+    - Pansai , Block: Nadaun, Distt: Hamirpur
+    - Phahal , Block: Nadaun, Distt: Hamirpur
+    - Putdiyal , Block: Nadaun, Distt: Hamirpur
+    - Rail , Block: Nadaun, Distt: Hamirpur
+    - Rangas , Block: Nadaun, Distt: Hamirpur
+    - Sanahi , Block: Nadaun, Distt: Hamirpur
+    - Saproh , Block: Nadaun, Distt: Hamirpur
+    - Saredi , Block: Nadaun, Distt: Hamirpur
+    - Uttap , Block: Nadaun, Distt: Hamirpur
+    - Amman , Block: Bamson, Distt: Hamirpur
+    - Badhani , Block: Bamson, Distt: Hamirpur
+    - Bafdin , Block: Bamson, Distt: Hamirpur
+    - Bagwara , Block: Bamson, Distt: Hamirpur
+    - Bajdoh , Block: Bamson, Distt: Hamirpur
+    - Bajrol , Block: Bamson, Distt: Hamirpur
+    - Baloh , Block: Bamson, Distt: Hamirpur
+    - Barara , Block: Bamson, Distt: Hamirpur
+    - Barin , Block: Bamson, Distt: Hamirpur
+    - Bherder , Block: Bamson, Distt: Hamirpur
+    - Bhated , Block: Bamson, Distt: Hamirpur
+    - Bohni , Block: Bamson, Distt: Hamirpur
+    - Chamboh , Block: Bamson, Distt: Hamirpur
+    - Chamned , Block: Bamson, Distt: Hamirpur
+    - Charian-Di-Dhar , Block: Bamson, Distt: Hamirpur
+    - Dadu , Block: Bamson, Distt: Hamirpur
+    - Darvyar , Block: Bamson, Distt: Hamirpur
+    - Dari , Block: Bamson, Distt: Hamirpur
+    - Tikkar Buhla , Block: Bamson, Distt: Hamirpur
+    - Dhalot , Block: Bamson, Distt: Hamirpur
+    - Dhanwan , Block: Bamson, Distt: Hamirpur
+    - Dharog , Block: Bamson, Distt: Hamirpur
+    - Dimmi , Block: Bamson, Distt: Hamirpur
+    - Duggha , Block: Bamson, Distt: Hamirpur
+    - Gasota , Block: Bamson, Distt: Hamirpur
+    - Gawardu , Block: Bamson, Distt: Hamirpur
+    - Jandaru , Block: Bamson, Distt: Hamirpur
+    - Kakkar , Block: Bamson, Distt: Hamirpur
+    - Kale Amb , Block: Bamson, Distt: Hamirpur
+    - Kanjyan , Block: Bamson, Distt: Hamirpur
+    - Keharwin , Block: Bamson, Distt: Hamirpur
+    - Khanauli , Block: Bamson, Distt: Hamirpur
+    - Kot Langsa , Block: Bamson, Distt: Hamirpur
+    - Lamblu , Block: Bamson, Distt: Hamirpur
+    - Nadsin , Block: Bamson, Distt: Hamirpur
+    - Pandehad , Block: Bamson, Distt: Hamirpur
+    - Panjot , Block: Bamson, Distt: Hamirpur
+    - Patnaun , Block: Bamson, Distt: Hamirpur
+    - Paunhanj , Block: Bamson, Distt: Hamirpur
+    - Samirpur , Block: Bamson, Distt: Hamirpur
+    - Sarahakar , Block: Bamson, Distt: Hamirpur
+    - Swahal , Block: Bamson, Distt: Hamirpur
+    - Sikandar , Block: Bamson, Distt: Hamirpur
+    - Tapre , Block: Bamson, Distt: Hamirpur
+    - Uhal , Block: Bamson, Distt: Hamirpur
+    - Utpur , Block: Bamson, Distt: Hamirpur
+    - Amroh , Block: Hamirpur, Distt: Hamirpur
+    - Anu , Block: Hamirpur, Distt: Hamirpur
+    - Bajuri , Block: Hamirpur, Distt: Hamirpur
+    - Bassi-Jhaniara , Block: Hamirpur, Distt: Hamirpur
+    - Balh , Block: Hamirpur, Distt: Hamirpur
+    - Brahladi , Block: Hamirpur, Distt: Hamirpur
+    - Changer , Block: Hamirpur, Distt: Hamirpur
+    - Dei Ka Naun , Block: Hamirpur, Distt: Hamirpur
+    - Darogan Patikot , Block: Hamirpur, Distt: Hamirpur
+    - Daruhi , Block: Hamirpur, Distt: Hamirpur
+    - Ropa , Block: Hamirpur, Distt: Hamirpur
+    - Dhaned , Block: Hamirpur, Distt: Hamirpur
+    - Pharnol , Block: Hamirpur, Distt: Hamirpur
+    - Jangal Ropa , Block: Hamirpur, Distt: Hamirpur
+    - Khiahlohakharian , Block: Hamirpur, Distt: Hamirpur
+    - Kuthera , Block: Hamirpur, Distt: Hamirpur
+    - Laleen , Block: Hamirpur, Distt: Hamirpur
+    - Majhog Sultani , Block: Hamirpur, Distt: Hamirpur
+    - Mati Tihra , Block: Hamirpur, Distt: Hamirpur
+    - Nalti , Block: Hamirpur, Distt: Hamirpur
+    - Nara , Block: Hamirpur, Distt: Hamirpur
+    - Neri , Block: Hamirpur, Distt: Hamirpur
+    - Sasan , Block: Hamirpur, Distt: Hamirpur
+    - Ser Balauni , Block: Hamirpur, Distt: Hamirpur
+    - Tibbi , Block: Hamirpur, Distt: Hamirpur
+    - Balh Bihal , Block: Bijhri, Distt: Hamirpur
+    - Balyah , Block: Bijhri, Distt: Hamirpur
+    - Banni , Block: Bijhri, Distt: Hamirpur
+    - Badagran , Block: Bijhri, Distt: Hamirpur
+    - Badsar , Block: Bijhri, Distt: Hamirpur
+    - Bhel , Block: Bijhri, Distt: Hamirpur
+    - Bhakreri , Block: Bijhri, Distt: Hamirpur
+    - Bijhari , Block: Bijhri, Distt: Hamirpur
+    - Chakmoh , Block: Bijhri, Distt: Hamirpur
+    - Dalcehada , Block: Bijhri, Distt: Hamirpur
+    - Dandru , Block: Bijhri, Distt: Hamirpur
+    - Dandvi , Block: Bijhri, Distt: Hamirpur
+    - Dhavdiyana , Block: Bijhri, Distt: Hamirpur
+    - Dhangota , Block: Bijhri, Distt: Hamirpur
+    - Garli , Block: Bijhri, Distt: Hamirpur
+    - Ghangotkalan , Block: Bijhri, Distt: Hamirpur
+    - Ghori Dhaviri , Block: Bijhri, Distt: Hamirpur
+    - Gyaragran , Block: Bijhri, Distt: Hamirpur
+    - Jajri , Block: Bijhri, Distt: Hamirpur
+    - Jamli , Block: Bijhri, Distt: Hamirpur
+    - Jyoli Devi , Block: Bijhri, Distt: Hamirpur
+    - Jhajhyani , Block: Bijhri, Distt: Hamirpur
+    - Jore Amb , Block: Bijhri, Distt: Hamirpur
+    - Kalauhan , Block: Bijhri, Distt: Hamirpur
+    - Kalwal , Block: Bijhri, Distt: Hamirpur
+    - Kanoh , Block: Bijhri, Distt: Hamirpur
+    - Karer , Block: Bijhri, Distt: Hamirpur
+    - Kadsai , Block: Bijhri, Distt: Hamirpur
+    - Kathiyana , Block: Bijhri, Distt: Hamirpur
+    - Kyara Bag , Block: Bijhri, Distt: Hamirpur
+    - Kulehra , Block: Bijhri, Distt: Hamirpur
+    - Lohdar , Block: Bijhri, Distt: Hamirpur
+    - Maharal , Block: Bijhri, Distt: Hamirpur
+    - Makkar , Block: Bijhri, Distt: Hamirpur
+    - Morasu Sultani , Block: Bijhri, Distt: Hamirpur
+    - Nanawan , Block: Bijhri, Distt: Hamirpur
+    - Pahlu , Block: Bijhri, Distt: Hamirpur
+    - Pathliyar , Block: Bijhri, Distt: Hamirpur
+    - Raili , Block: Bijhri, Distt: Hamirpur
+    - Sakroh , Block: Bijhri, Distt: Hamirpur
+    - Samaila , Block: Bijhri, Distt: Hamirpur
+    - Samtana , Block: Bijhri, Distt: Hamirpur
+    - Sathwin , Block: Bijhri, Distt: Hamirpur
+    - Saur , Block: Bijhri, Distt: Hamirpur
+    - Sohari , Block: Bijhri, Distt: Hamirpur
+    - Tikkar Rajputan , Block: Bijhri, Distt: Hamirpur
+    - Tippar , Block: Bijhri, Distt: Hamirpur
+    - Usnad Kalan , Block: Bijhri, Distt: Hamirpur
+    - Banal , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Baghera , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Chabutra , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Chaloh , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Chamyana , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Darla , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Dera , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Dhamriyana , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Jangal , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Jole , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Karot , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Kheri , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Lambri , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Panoh , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Patlandar , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Rangar , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Ree , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Spahal , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Tihra , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Bairi , Block: Tihra Sujanpur, Distt: Hamirpur
+    - Abdullapur , Block: Kangra, Distt: Kangra
+    - Ansoli , Block: Kangra, Distt: Kangra
+    - Chakban Samirpur , Block: Kangra, Distt: Kangra
+    - Balol , Block: Kangra, Distt: Kangra
+    - Balu Galoa , Block: Kangra, Distt: Kangra
+    - Nandehad , Block: Kangra, Distt: Kangra
+    - Rajal , Block: Kangra, Distt: Kangra
+    - Rajiana Khas , Block: Kangra, Distt: Kangra
+    - Bhangwar , Block: Kangra, Distt: Kangra
+    - Bhati , Block: Kangra, Distt: Kangra
+    - Birta , Block: Kangra, Distt: Kangra
+    - Bohad Kwalu , Block: Kangra, Distt: Kangra
+    - Chakwan Gheen , Block: Kangra, Distt: Kangra
+    - Chandrot , Block: Kangra, Distt: Kangra
+    - Daulatpur , Block: Kangra, Distt: Kangra
+    - Dhamer , Block: Kangra, Distt: Kangra
+    - Ghana , Block: Kangra, Distt: Kangra
+    - Ghurkari , Block: Kangra, Distt: Kangra
+    - Haar Jalari , Block: Kangra, Distt: Kangra
+    - Haled Kalan , Block: Kangra, Distt: Kangra
+    - Ichhi Khas , Block: Kangra, Distt: Kangra
+    - Busal , Block: Kangra, Distt: Kangra
+    - Janyankad , Block: Kangra, Distt: Kangra
+    - Dadoli , Block: Kangra, Distt: Kangra
+    - Jhikli Ichhi , Block: Kangra, Distt: Kangra
+    - Jogipur , Block: Kangra, Distt: Kangra
+    - Kachhyari , Block: Kangra, Distt: Kangra
+    - Kholi , Block: Kangra, Distt: Kangra
+    - Gahaliyan , Block: Kangra, Distt: Kangra
+    - Kohala , Block: Kangra, Distt: Kangra
+    - Kulthi , Block: Kangra, Distt: Kangra
+    - Mataur , Block: Kangra, Distt: Kangra
+    - Morath Jasai , Block: Kangra, Distt: Kangra
+    - Nandrool , Block: Kangra, Distt: Kangra
+    - Palera , Block: Kangra, Distt: Kangra
+    - Rajiyana 53 Mile , Block: Kangra, Distt: Kangra
+    - Ranitaal , Block: Kangra, Distt: Kangra
+    - Ratiyar , Block: Kangra, Distt: Kangra
+    - Lunj Khas , Block: Kangra, Distt: Kangra
+    - Sadarpur , Block: Kangra, Distt: Kangra
+    - Salol , Block: Kangra, Distt: Kangra
+    - Samela , Block: Kangra, Distt: Kangra
+    - Sohda , Block: Kangra, Distt: Kangra
+    - Takipur , Block: Kangra, Distt: Kangra
+    - Tarkhankad , Block: Kangra, Distt: Kangra
+    - Tarsuh , Block: Kangra, Distt: Kangra
+    - Thakurdwara , Block: Kangra, Distt: Kangra
+    - Thana Khaas , Block: Kangra, Distt: Kangra
+    - Thanpuri , Block: Kangra, Distt: Kangra
+    - Tiara , Block: Kangra, Distt: Kangra
+    - Uperla Lunj , Block: Kangra, Distt: Kangra
+    - Samirpur Khas , Block: Kangra, Distt: Kangra
+    - Zamanabad , Block: Kangra, Distt: Kangra
+    - Adhwani , Block: Dehra Gopipur, Distt: Kangra
+    - Aluha , Block: Dehra Gopipur, Distt: Kangra
+    - Amb Pathiyar , Block: Dehra Gopipur, Distt: Kangra
+    - Bangoli , Block: Dehra Gopipur, Distt: Kangra
+    - Bhati Bohan , Block: Dehra Gopipur, Distt: Kangra
+    - Balsun Darkata , Block: Dehra Gopipur, Distt: Kangra
+    - Bankhandi , Block: Dehra Gopipur, Distt: Kangra
+    - Ghaloda , Block: Dehra Gopipur, Distt: Kangra
+    - Bari Kalan , Block: Dehra Gopipur, Distt: Kangra
+    - Bari Khas , Block: Dehra Gopipur, Distt: Kangra
+    - Bhatoli Fakorian , Block: Dehra Gopipur, Distt: Kangra
+    - Bhater Vasa , Block: Dehra Gopipur, Distt: Kangra
+    - Kathog , Block: Dehra Gopipur, Distt: Kangra
+    - Dareen , Block: Dehra Gopipur, Distt: Kangra
+    - Dhanot , Block: Dehra Gopipur, Distt: Kangra
+    - Dohag Dehriyan , Block: Dehra Gopipur, Distt: Kangra
+    - Dohag Paloti , Block: Dehra Gopipur, Distt: Kangra
+    - Dol Khariyana , Block: Dehra Gopipur, Distt: Kangra
+    - Gahliyan , Block: Dehra Gopipur, Distt: Kangra
+    - Barog Lahad , Block: Dehra Gopipur, Distt: Kangra
+    - Ghalour , Block: Dehra Gopipur, Distt: Kangra
+    - Baungta , Block: Dehra Gopipur, Distt: Kangra
+    - Gharna , Block: Dehra Gopipur, Distt: Kangra
+    - Ghed , Block: Dehra Gopipur, Distt: Kangra
+    - Ghurkal , Block: Dehra Gopipur, Distt: Kangra
+    - Gummer , Block: Dehra Gopipur, Distt: Kangra
+    - Haripur , Block: Dehra Gopipur, Distt: Kangra
+    - Hiraan , Block: Dehra Gopipur, Distt: Kangra
+    - Bug , Block: Dehra Gopipur, Distt: Kangra
+    - Kaller , Block: Dehra Gopipur, Distt: Kangra
+    - Kamlota , Block: Dehra Gopipur, Distt: Kangra
+    - Dhwala , Block: Dehra Gopipur, Distt: Kangra
+    - Khavli , Block: Dehra Gopipur, Distt: Kangra
+    - Drang , Block: Dehra Gopipur, Distt: Kangra
+    - Kheryian , Block: Dehra Gopipur, Distt: Kangra
+    - Khundiyan , Block: Dehra Gopipur, Distt: Kangra
+    - Kopra , Block: Dehra Gopipur, Distt: Kangra
+    - Lagru , Block: Dehra Gopipur, Distt: Kangra
+    - Hadoli , Block: Dehra Gopipur, Distt: Kangra
+    - Luthan , Block: Dehra Gopipur, Distt: Kangra
+    - Majheen , Block: Dehra Gopipur, Distt: Kangra
+    - Jagotha , Block: Dehra Gopipur, Distt: Kangra
+    - Jaklehad , Block: Dehra Gopipur, Distt: Kangra
+    - Mehwa , Block: Dehra Gopipur, Distt: Kangra
+    - Jarundi , Block: Dehra Gopipur, Distt: Kangra
+    - Muhal , Block: Dehra Gopipur, Distt: Kangra
+    - Nahalian , Block: Dehra Gopipur, Distt: Kangra
+    - Paiesa , Block: Dehra Gopipur, Distt: Kangra
+    - Pihri , Block: Dehra Gopipur, Distt: Kangra
+    - Pukhru , Block: Dehra Gopipur, Distt: Kangra
+    - Rajol , Block: Dehra Gopipur, Distt: Kangra
+    - Salihar , Block: Dehra Gopipur, Distt: Kangra
+    - Naushehra , Block: Dehra Gopipur, Distt: Kangra
+    - Shiv Nath , Block: Dehra Gopipur, Distt: Kangra
+    - Sihorpai , Block: Dehra Gopipur, Distt: Kangra
+    - Silh , Block: Dehra Gopipur, Distt: Kangra
+    - Siylkad , Block: Dehra Gopipur, Distt: Kangra
+    - Surani , Block: Dehra Gopipur, Distt: Kangra
+    - Thakur Dwara , Block: Dehra Gopipur, Distt: Kangra
+    - Thil , Block: Dehra Gopipur, Distt: Kangra
+    - Tihri , Block: Dehra Gopipur, Distt: Kangra
+    - Tippri , Block: Dehra Gopipur, Distt: Kangra
+    - Trippel , Block: Dehra Gopipur, Distt: Kangra
+    - Ser Lohar , Block: Dehra Gopipur, Distt: Kangra
+    - Aerla , Block: Nagrota Bagwan, Distt: Kangra
+    - Ambari , Block: Nagrota Bagwan, Distt: Kangra
+    - Amtrahad , Block: Nagrota Bagwan, Distt: Kangra
+    - Bag Gulehad , Block: Nagrota Bagwan, Distt: Kangra
+    - Baldhar , Block: Nagrota Bagwan, Distt: Kangra
+    - Barana , Block: Nagrota Bagwan, Distt: Kangra
+    - Khaba , Block: Nagrota Bagwan, Distt: Kangra
+    - Bhuned , Block: Nagrota Bagwan, Distt: Kangra
+    - Danoa , Block: Nagrota Bagwan, Distt: Kangra
+    - Mundla , Block: Nagrota Bagwan, Distt: Kangra
+    - Ghalun , Block: Nagrota Bagwan, Distt: Kangra
+    - Ghodav , Block: Nagrota Bagwan, Distt: Kangra
+    - Hatwas , Block: Nagrota Bagwan, Distt: Kangra
+    - Jalot , Block: Nagrota Bagwan, Distt: Kangra
+    - Jasur , Block: Nagrota Bagwan, Distt: Kangra
+    - Kaled , Block: Nagrota Bagwan, Distt: Kangra
+    - Kandi , Block: Nagrota Bagwan, Distt: Kangra
+    - Kawadi , Block: Nagrota Bagwan, Distt: Kangra
+    - Keer Chamba , Block: Nagrota Bagwan, Distt: Kangra
+    - Khart Khas , Block: Nagrota Bagwan, Distt: Kangra
+    - Kothi Jhikli , Block: Nagrota Bagwan, Distt: Kangra
+    - Lakha Mandal , Block: Nagrota Bagwan, Distt: Kangra
+    - Lilly , Block: Nagrota Bagwan, Distt: Kangra
+    - Luhna , Block: Nagrota Bagwan, Distt: Kangra
+    - Malan , Block: Nagrota Bagwan, Distt: Kangra
+    - Massal , Block: Nagrota Bagwan, Distt: Kangra
+    - Muhalkar Chahri , Block: Nagrota Bagwan, Distt: Kangra
+    - Mumta , Block: Nagrota Bagwan, Distt: Kangra
+    - Palah Chaklu , Block: Nagrota Bagwan, Distt: Kangra
+    - Pathiar , Block: Nagrota Bagwan, Distt: Kangra
+    - Patialkar , Block: Nagrota Bagwan, Distt: Kangra
+    - Raunkher , Block: Nagrota Bagwan, Distt: Kangra
+    - Rumehad , Block: Nagrota Bagwan, Distt: Kangra
+    - Sarotri , Block: Nagrota Bagwan, Distt: Kangra
+    - Saruhat , Block: Nagrota Bagwan, Distt: Kangra
+    - Sera Thana , Block: Nagrota Bagwan, Distt: Kangra
+    - Sihund , Block: Nagrota Bagwan, Distt: Kangra
+    - Sunehar , Block: Nagrota Bagwan, Distt: Kangra
+    - Sunhi , Block: Nagrota Bagwan, Distt: Kangra
+    - Tharu , Block: Nagrota Bagwan, Distt: Kangra
+    - Touru , Block: Nagrota Bagwan, Distt: Kangra
+    - Ustehad , Block: Nagrota Bagwan, Distt: Kangra
+    - Salah Jandrah , Block: Nagrota Bagwan, Distt: Kangra
+    - Sandu Badgran , Block: Nagrota Bagwan, Distt: Kangra
+    - Aghar , Block: Nurpur, Distt: Kangra
+    - Anoh , Block: Nurpur, Distt: Kangra
+    - Aund , Block: Nurpur, Distt: Kangra
+    - Baduhi , Block: Nurpur, Distt: Kangra
+    - Khanni Jhikli , Block: Nurpur, Distt: Kangra
+    - Basa Bajeera , Block: Nurpur, Distt: Kangra
+    - Naga Bari , Block: Nurpur, Distt: Kangra
+    - Bhadwar , Block: Nurpur, Distt: Kangra
+    - Bhaleta , Block: Nurpur, Distt: Kangra
+    - Bhaloon , Block: Nurpur, Distt: Kangra
+    - Charudi , Block: Nurpur, Distt: Kangra
+    - Chhatroli , Block: Nurpur, Distt: Kangra
+    - Danni , Block: Nurpur, Distt: Kangra
+    - Dhaneti Garla , Block: Nurpur, Distt: Kangra
+    - Baranda , Block: Nurpur, Distt: Kangra
+    - Hadal , Block: Nurpur, Distt: Kangra
+    - Hatli Jambala , Block: Nurpur, Distt: Kangra
+    - Jach , Block: Nurpur, Distt: Kangra
+    - Kamnala , Block: Nurpur, Distt: Kangra
+    - Kandwal , Block: Nurpur, Distt: Kangra
+    - Khanni Uparli , Block: Nurpur, Distt: Kangra
+    - Khajjan , Block: Nurpur, Distt: Kangra
+    - Khel , Block: Nurpur, Distt: Kangra
+    - Kopra , Block: Nurpur, Distt: Kangra
+    - Kot Palahari , Block: Nurpur, Distt: Kangra
+    - Gehi Lagod , Block: Nurpur, Distt: Kangra
+    - Kulhan , Block: Nurpur, Distt: Kangra
+    - Ladauri , Block: Nurpur, Distt: Kangra
+    - Haathidhar , Block: Nurpur, Distt: Kangra
+    - Mamu Gurchaal , Block: Nurpur, Distt: Kangra
+    - Milakh , Block: Nurpur, Distt: Kangra
+    - Nagni , Block: Nurpur, Distt: Kangra
+    - Kheriyan , Block: Nurpur, Distt: Kangra
+    - Pandrehad , Block: Nurpur, Distt: Kangra
+    - Punder , Block: Nurpur, Distt: Kangra
+    - Sadwan , Block: Nurpur, Distt: Kangra
+    - Mijhgran , Block: Nurpur, Distt: Kangra
+    - Sukhar Chaudhariyan , Block: Nurpur, Distt: Kangra
+    - Sulyali , Block: Nurpur, Distt: Kangra
+    - Panjahada , Block: Nurpur, Distt: Kangra
+    - Thehad , Block: Nurpur, Distt: Kangra
+    - Thoda Bhaloon , Block: Nurpur, Distt: Kangra
+    - Rit Uparli , Block: Nurpur, Distt: Kangra
+    - Agojar , Block: Panchrukhi, Distt: Kangra
+    - Andreta , Block: Panchrukhi, Distt: Kangra
+    - Badehar , Block: Panchrukhi, Distt: Kangra
+    - Banoori Khas , Block: Panchrukhi, Distt: Kangra
+    - Bharwana , Block: Panchrukhi, Distt: Kangra
+    - Bhirdi , Block: Panchrukhi, Distt: Kangra
+    - Bhuana , Block: Panchrukhi, Distt: Kangra
+    - Bhulana , Block: Panchrukhi, Distt: Kangra
+    - Chadhiyar , Block: Panchrukhi, Distt: Kangra
+    - Chandropa , Block: Panchrukhi, Distt: Kangra
+    - Chhek , Block: Panchrukhi, Distt: Kangra
+    - Daroog , Block: Panchrukhi, Distt: Kangra
+    - Diyogra , Block: Panchrukhi, Distt: Kangra
+    - Gadyara , Block: Panchrukhi, Distt: Kangra
+    - Biyada , Block: Panchrukhi, Distt: Kangra
+    - Jandpur , Block: Panchrukhi, Distt: Kangra
+    - Kailashpur , Block: Panchrukhi, Distt: Kangra
+    - Ladoh , Block: Panchrukhi, Distt: Kangra
+    - Makol , Block: Panchrukhi, Distt: Kangra
+    - Moli Chak , Block: Panchrukhi, Distt: Kangra
+    - Muhal Banoori , Block: Panchrukhi, Distt: Kangra
+    - Nauri Jhikli , Block: Panchrukhi, Distt: Kangra
+    - Rajot , Block: Panchrukhi, Distt: Kangra
+    - Rajpur , Block: Panchrukhi, Distt: Kangra
+    - Rakker Bheri , Block: Panchrukhi, Distt: Kangra
+    - Sagoor , Block: Panchrukhi, Distt: Kangra
+    - Salyana , Block: Panchrukhi, Distt: Kangra
+    - Muhal Holta , Block: Panchrukhi, Distt: Kangra
+    - Simbel Khola , Block: Panchrukhi, Distt: Kangra
+    - Simbel , Block: Panchrukhi, Distt: Kangra
+    - Sungal , Block: Panchrukhi, Distt: Kangra
+    - Tanda , Block: Panchrukhi, Distt: Kangra
+    - Tatehail , Block: Panchrukhi, Distt: Kangra
+    - Pathiyarkar , Block: Panchrukhi, Distt: Kangra
+    - Tikker Khas , Block: Panchrukhi, Distt: Kangra
+    - Vand Vihar , Block: Panchrukhi, Distt: Kangra
+    - Tarehal , Block: Panchrukhi, Distt: Kangra
+    - Aima , Block: Bhawarna, Distt: Kangra
+    - Arla , Block: Bhawarna, Distt: Kangra
+    - Arath Jhikli , Block: Bhawarna, Distt: Kangra
+    - Bagauda , Block: Bhawarna, Distt: Kangra
+    - Bandla , Block: Bhawarna, Distt: Kangra
+    - Banghiyar , Block: Bhawarna, Distt: Kangra
+    - Bhagotla , Block: Bhawarna, Distt: Kangra
+    - Balla , Block: Bhawarna, Distt: Kangra
+    - Bhatt Samula , Block: Bhawarna, Distt: Kangra
+    - Bhawarna , Block: Bhawarna, Distt: Kangra
+    - Bindraban , Block: Bhawarna, Distt: Kangra
+    - Chachiyan , Block: Bhawarna, Distt: Kangra
+    - Gopalpur , Block: Bhawarna, Distt: Kangra
+    - Chandpur , Block: Bhawarna, Distt: Kangra
+    - Chowki , Block: Bhawarna, Distt: Kangra
+    - Dadh , Block: Bhawarna, Distt: Kangra
+    - Darognu , Block: Bhawarna, Distt: Kangra
+    - Dehan , Block: Bhawarna, Distt: Kangra
+    - Badsar , Block: Bhawarna, Distt: Kangra
+    - Dhoarn , Block: Bhawarna, Distt: Kangra
+    - Ghadh , Block: Bhawarna, Distt: Kangra
+    - Ghugar , Block: Bhawarna, Distt: Kangra
+    - Hangloh , Block: Bhawarna, Distt: Kangra
+    - Kaloond , Block: Bhawarna, Distt: Kangra
+    - Kasba Jugehar , Block: Bhawarna, Distt: Kangra
+    - Drang , Block: Bhawarna, Distt: Kangra
+    - Khalet , Block: Bhawarna, Distt: Kangra
+    - Drati , Block: Bhawarna, Distt: Kangra
+    - Faredh , Block: Bhawarna, Distt: Kangra
+    - Kothi Pahara , Block: Bhawarna, Distt: Kangra
+    - Ghaneta , Block: Bhawarna, Distt: Kangra
+    - Lahla , Block: Bhawarna, Distt: Kangra
+    - Lamlehad , Block: Bhawarna, Distt: Kangra
+    - Lohna , Block: Bhawarna, Distt: Kangra
+    - Malahu , Block: Bhawarna, Distt: Kangra
+    - Jiya Khas , Block: Bhawarna, Distt: Kangra
+    - Kalyarkar , Block: Bhawarna, Distt: Kangra
+    - Paraur , Block: Bhawarna, Distt: Kangra
+    - Punner , Block: Bhawarna, Distt: Kangra
+    - Rakh , Block: Bhawarna, Distt: Kangra
+    - Maihja , Block: Bhawarna, Distt: Kangra
+    - Saloh , Block: Bhawarna, Distt: Kangra
+    - Sidhpur Sarkari , Block: Bhawarna, Distt: Kangra
+    - Thala Uarla , Block: Bhawarna, Distt: Kangra
+    - Thandol , Block: Bhawarna, Distt: Kangra
+    - Ramehad , Block: Bhawarna, Distt: Kangra
+    - Alampur , Block: Lambagraon, Distt: Kangra
+    - Ashapuri , Block: Lambagraon, Distt: Kangra
+    - Baag Kuljan , Block: Lambagraon, Distt: Kangra
+    - Balakrupi , Block: Lambagraon, Distt: Kangra
+    - Bandahu , Block: Lambagraon, Distt: Kangra
+    - Bardam , Block: Lambagraon, Distt: Kangra
+    - Bhagetter , Block: Lambagraon, Distt: Kangra
+    - Bijapur , Block: Lambagraon, Distt: Kangra
+    - Budh , Block: Lambagraon, Distt: Kangra
+    - Chambi , Block: Lambagraon, Distt: Kangra
+    - Dagoh , Block: Lambagraon, Distt: Kangra
+    - Sandhol , Block: Lambagraon, Distt: Kangra
+    - Sari , Block: Lambagraon, Distt: Kangra
+    - Dhaneeri , Block: Lambagraon, Distt: Kangra
+    - Dhupkiyara , Block: Lambagraon, Distt: Kangra
+    - Draman , Block: Lambagraon, Distt: Kangra
+    - Gandar , Block: Lambagraon, Distt: Kangra
+    - Haled , Block: Lambagraon, Distt: Kangra
+    - Harsi , Block: Lambagraon, Distt: Kangra
+    - Jagroop Nagar , Block: Lambagraon, Distt: Kangra
+    - Jaisinghpur , Block: Lambagraon, Distt: Kangra
+    - Jalag , Block: Lambagraon, Distt: Kangra
+    - Jalet , Block: Lambagraon, Distt: Kangra
+    - Jangal , Block: Lambagraon, Distt: Kangra
+    - Karanghat , Block: Lambagraon, Distt: Kangra
+    - Kosri , Block: Lambagraon, Distt: Kangra
+    - Kotlu , Block: Lambagraon, Distt: Kangra
+    - Kudang , Block: Lambagraon, Distt: Kangra
+    - Kuhan , Block: Lambagraon, Distt: Kangra
+    - Lahru , Block: Lambagraon, Distt: Kangra
+    - Lambagaon , Block: Lambagraon, Distt: Kangra
+    - Harot , Block: Lambagraon, Distt: Kangra
+    - Maila , Block: Lambagraon, Distt: Kangra
+    - Majhera , Block: Lambagraon, Distt: Kangra
+    - Matyal , Block: Lambagraon, Distt: Kangra
+    - Molag , Block: Lambagraon, Distt: Kangra
+    - Mungal , Block: Lambagraon, Distt: Kangra
+    - Nahalna , Block: Lambagraon, Distt: Kangra
+    - Paplah , Block: Lambagraon, Distt: Kangra
+    - Rit (Gugga) , Block: Lambagraon, Distt: Kangra
+    - Sakoh , Block: Lambagraon, Distt: Kangra
+    - Sol Bunehad , Block: Lambagraon, Distt: Kangra
+    - Suan , Block: Lambagraon, Distt: Kangra
+    - Talwad , Block: Lambagraon, Distt: Kangra
+    - Tamber , Block: Lambagraon, Distt: Kangra
+    - Thandol , Block: Lambagraon, Distt: Kangra
+    - Upper Thehru , Block: Lambagraon, Distt: Kangra
+    - Aloh , Block: Pragpur, Distt: Kangra
+    - Amroh , Block: Pragpur, Distt: Kangra
+    - Baddal , Block: Pragpur, Distt: Kangra
+    - Bagli , Block: Pragpur, Distt: Kangra
+    - Baliyana , Block: Pragpur, Distt: Kangra
+    - Bani , Block: Pragpur, Distt: Kangra
+    - Bara , Block: Pragpur, Distt: Kangra
+    - Bari , Block: Pragpur, Distt: Kangra
+    - Bassi , Block: Pragpur, Distt: Kangra
+    - Bathra , Block: Pragpur, Distt: Kangra
+    - Beehan , Block: Pragpur, Distt: Kangra
+    - Bharoli Jadeed , Block: Pragpur, Distt: Kangra
+    - Dodra , Block: Pragpur, Distt: Kangra
+    - Chalali , Block: Pragpur, Distt: Kangra
+    - Kanol , Block: Pragpur, Distt: Kangra
+    - Chanaur , Block: Pragpur, Distt: Kangra
+    - Chaplah , Block: Pragpur, Distt: Kangra
+    - Chudhred , Block: Pragpur, Distt: Kangra
+    - Dada Sibba , Block: Pragpur, Distt: Kangra
+    - Dhajag , Block: Pragpur, Distt: Kangra
+    - Dhaliyara , Block: Pragpur, Distt: Kangra
+    - Badhu , Block: Pragpur, Distt: Kangra
+    - Gangot , Block: Pragpur, Distt: Kangra
+    - Garli , Block: Pragpur, Distt: Kangra
+    - Ghamroor , Block: Pragpur, Distt: Kangra
+    - Ghati , Block: Pragpur, Distt: Kangra
+    - Gurnwad , Block: Pragpur, Distt: Kangra
+    - Haled , Block: Pragpur, Distt: Kangra
+    - Bhuned , Block: Pragpur, Distt: Kangra
+    - Jambal , Block: Pragpur, Distt: Kangra
+    - Jandaur , Block: Pragpur, Distt: Kangra
+    - Chouli , Block: Pragpur, Distt: Kangra
+    - Kaloha , Block: Pragpur, Distt: Kangra
+    - Kasba Jageer , Block: Pragpur, Distt: Kangra
+    - Kasba Kotla , Block: Pragpur, Distt: Kangra
+    - Dhounta , Block: Pragpur, Distt: Kangra
+    - Katoh Tikker , Block: Pragpur, Distt: Kangra
+    - Diyal , Block: Pragpur, Distt: Kangra
+    - Ghiyori , Block: Pragpur, Distt: Kangra
+    - Kotla Behad , Block: Pragpur, Distt: Kangra
+    - Kuhna , Block: Pragpur, Distt: Kangra
+    - Goral Dhar , Block: Pragpur, Distt: Kangra
+    - Gudara , Block: Pragpur, Distt: Kangra
+    - Haar , Block: Pragpur, Distt: Kangra
+    - Maniyala , Block: Pragpur, Distt: Kangra
+    - Kadoa , Block: Pragpur, Distt: Kangra
+    - Nahan Nagrota , Block: Pragpur, Distt: Kangra
+    - Naleti , Block: Pragpur, Distt: Kangra
+    - Nalsuha , Block: Pragpur, Distt: Kangra
+    - Nangal Chawk , Block: Pragpur, Distt: Kangra
+    - Nichla Bhalwal , Block: Pragpur, Distt: Kangra
+    - Koulapur , Block: Pragpur, Distt: Kangra
+    - Pragpur , Block: Pragpur, Distt: Kangra
+    - Kudna , Block: Pragpur, Distt: Kangra
+    - Punani , Block: Pragpur, Distt: Kangra
+    - Ladiyara , Block: Pragpur, Distt: Kangra
+    - Rakker , Block: Pragpur, Distt: Kangra
+    - Lug , Block: Pragpur, Distt: Kangra
+    - Samnoli , Block: Pragpur, Distt: Kangra
+    - Moohi , Block: Pragpur, Distt: Kangra
+    - Sehri , Block: Pragpur, Distt: Kangra
+    - Nyad , Block: Pragpur, Distt: Kangra
+    - Sunehat , Block: Pragpur, Distt: Kangra
+    - Peer Saloohi , Block: Pragpur, Distt: Kangra
+    - Tippri , Block: Pragpur, Distt: Kangra
+    - Ujhe Khas , Block: Pragpur, Distt: Kangra
+    - Rauri Kori , Block: Pragpur, Distt: Kangra
+    - Rel , Block: Pragpur, Distt: Kangra
+    - Ridi Kuthera , Block: Pragpur, Distt: Kangra
+    - Shantla , Block: Pragpur, Distt: Kangra
+    - Siyul , Block: Pragpur, Distt: Kangra
+    - Surd Dogri , Block: Pragpur, Distt: Kangra
+    - Swana , Block: Pragpur, Distt: Kangra
+    - Tyamal , Block: Pragpur, Distt: Kangra
+    - Upper Pragpur , Block: Pragpur, Distt: Kangra
+    - Ambal , Block: Nagrota Surian, Distt: Kangra
+    - Amlela , Block: Nagrota Surian, Distt: Kangra
+    - Ghaad , Block: Nagrota Surian, Distt: Kangra
+    - Bhali , Block: Nagrota Surian, Distt: Kangra
+    - Bhated , Block: Nagrota Surian, Distt: Kangra
+    - Basa , Block: Nagrota Surian, Distt: Kangra
+    - Bilaspur , Block: Nagrota Surian, Distt: Kangra
+    - Kotla , Block: Nagrota Surian, Distt: Kangra
+    - Dhangar , Block: Nagrota Surian, Distt: Kangra
+    - Bahi Pathiyar , Block: Nagrota Surian, Distt: Kangra
+    - Dol , Block: Nagrota Surian, Distt: Kangra
+    - Gathutter , Block: Nagrota Surian, Distt: Kangra
+    - Ghaad Bariyal , Block: Nagrota Surian, Distt: Kangra
+    - Guler , Block: Nagrota Surian, Distt: Kangra
+    - Harsar , Block: Nagrota Surian, Distt: Kangra
+    - Jarot , Block: Nagrota Surian, Distt: Kangra
+    - Jole , Block: Nagrota Surian, Distt: Kangra
+    - Dhaar , Block: Nagrota Surian, Distt: Kangra
+    - Katholi , Block: Nagrota Surian, Distt: Kangra
+    - Katora , Block: Nagrota Surian, Distt: Kangra
+    - Khabbal , Block: Nagrota Surian, Distt: Kangra
+    - Faariyan , Block: Nagrota Surian, Distt: Kangra
+    - Kothi Banda , Block: Nagrota Surian, Distt: Kangra
+    - Kuther , Block: Nagrota Surian, Distt: Kangra
+    - Lahadu , Block: Nagrota Surian, Distt: Kangra
+    - Haar , Block: Nagrota Surian, Distt: Kangra
+    - Ludhiyar , Block: Nagrota Surian, Distt: Kangra
+    - Ludret , Block: Nagrota Surian, Distt: Kangra
+    - Jaangal , Block: Nagrota Surian, Distt: Kangra
+    - Masroor , Block: Nagrota Surian, Distt: Kangra
+    - Matlahad , Block: Nagrota Surian, Distt: Kangra
+    - Nadoli , Block: Nagrota Surian, Distt: Kangra
+    - Nagrotasuriyan , Block: Nagrota Surian, Distt: Kangra
+    - Nana , Block: Nagrota Surian, Distt: Kangra
+    - Nandpur Bhatoli , Block: Nagrota Surian, Distt: Kangra
+    - Kehariyan , Block: Nagrota Surian, Distt: Kangra
+    - Panalath , Block: Nagrota Surian, Distt: Kangra
+    - Rajol , Block: Nagrota Surian, Distt: Kangra
+    - Sakri , Block: Nagrota Surian, Distt: Kangra
+    - Mariyana , Block: Nagrota Surian, Distt: Kangra
+    - Nargala , Block: Nagrota Surian, Distt: Kangra
+    - Siuni , Block: Nagrota Surian, Distt: Kangra
+    - Spail , Block: Nagrota Surian, Distt: Kangra
+    - Suknara , Block: Nagrota Surian, Distt: Kangra
+    - Palouhda , Block: Nagrota Surian, Distt: Kangra
+    - Trilokpur , Block: Nagrota Surian, Distt: Kangra
+    - Solda , Block: Nagrota Surian, Distt: Kangra
+    - Ambari , Block: Rait, Distt: Kangra
+    - Ansui , Block: Rait, Distt: Kangra
+    - Bhadiada , Block: Rait, Distt: Kangra
+    - Bhaled , Block: Rait, Distt: Kangra
+    - Basnoor , Block: Rait, Distt: Kangra
+    - Bharuplahar , Block: Rait, Distt: Kangra
+    - Bhanala , Block: Rait, Distt: Kangra
+    - Bhitlu , Block: Rait, Distt: Kangra
+    - Bodusarna , Block: Rait, Distt: Kangra
+    - Chadi , Block: Rait, Distt: Kangra
+    - Dargela , Block: Rait, Distt: Kangra
+    - Dareeni , Block: Rait, Distt: Kangra
+    - Dhugiyari , Block: Rait, Distt: Kangra
+    - Dohab , Block: Rait, Distt: Kangra
+    - Bandi , Block: Rait, Distt: Kangra
+    - Beidi , Block: Rait, Distt: Kangra
+    - Gharoh , Block: Rait, Distt: Kangra
+    - Gorda , Block: Rait, Distt: Kangra
+    - Harchakiyan , Block: Rait, Distt: Kangra
+    - Harnera , Block: Rait, Distt: Kangra
+    - Dadhamb , Block: Rait, Distt: Kangra
+    - Kairi , Block: Rait, Distt: Kangra
+    - Kajlot , Block: Rait, Distt: Kangra
+    - Kaliada , Block: Rait, Distt: Kangra
+    - Kanol , Block: Rait, Distt: Kangra
+    - Kareri , Block: Rait, Distt: Kangra
+    - Kuthma , Block: Rait, Distt: Kangra
+    - Kutharna , Block: Rait, Distt: Kangra
+    - Haar Boh , Block: Rait, Distt: Kangra
+    - Lanjhni , Block: Rait, Distt: Kangra
+    - Lapiyana , Block: Rait, Distt: Kangra
+    - Makroti , Block: Rait, Distt: Kangra
+    - Manei , Block: Rait, Distt: Kangra
+    - Mundla , Block: Rait, Distt: Kangra
+    - Naganpatt , Block: Rait, Distt: Kangra
+    - Neharna , Block: Rait, Distt: Kangra
+    - Nerti , Block: Rait, Distt: Kangra
+    - Rachhiyalu , Block: Rait, Distt: Kangra
+    - Rait , Block: Rait, Distt: Kangra
+    - Rajol , Block: Rait, Distt: Kangra
+    - Rehlu , Block: Rait, Distt: Kangra
+    - Rirakmaar , Block: Rait, Distt: Kangra
+    - Rulehar , Block: Rait, Distt: Kangra
+    - Sadun , Block: Rait, Distt: Kangra
+    - Majhgran , Block: Rait, Distt: Kangra
+    - Sanour , Block: Rait, Distt: Kangra
+    - Sarah , Block: Rait, Distt: Kangra
+    - Shahpur , Block: Rait, Distt: Kangra
+    - Sudhed , Block: Rait, Distt: Kangra
+    - Tatwani , Block: Rait, Distt: Kangra
+    - Tharu , Block: Rait, Distt: Kangra
+    - Thehad , Block: Rait, Distt: Kangra
+    - Pragod , Block: Rait, Distt: Kangra
+    - Preie , Block: Rait, Distt: Kangra
+    - Sihuwan , Block: Rait, Distt: Kangra
+    - Atahara , Block: Indora, Distt: Kangra
+    - Bakradwan , Block: Indora, Distt: Kangra
+    - Baleer , Block: Indora, Distt: Kangra
+    - Bhalakh , Block: Indora, Distt: Kangra
+    - Bhapu , Block: Indora, Distt: Kangra
+    - Basantpur , Block: Indora, Distt: Kangra
+    - Chaloh , Block: Indora, Distt: Kangra
+    - Chanour , Block: Indora, Distt: Kangra
+    - Chhanni , Block: Indora, Distt: Kangra
+    - Dagla , Block: Indora, Distt: Kangra
+    - Dah Kulara , Block: Indora, Distt: Kangra
+    - Daikwan , Block: Indora, Distt: Kangra
+    - Majra , Block: Indora, Distt: Kangra
+    - Bahadpur , Block: Indora, Distt: Kangra
+    - Gadhrana , Block: Indora, Distt: Kangra
+    - Gagwal , Block: Indora, Distt: Kangra
+    - Gangath , Block: Indora, Distt: Kangra
+    - Ghandra , Block: Indora, Distt: Kangra
+    - Beili Mahanta , Block: Indora, Distt: Kangra
+    - Gheta , Block: Indora, Distt: Kangra
+    - Ghodan , Block: Indora, Distt: Kangra
+    - Bhogrwan , Block: Indora, Distt: Kangra
+    - Indora , Block: Indora, Distt: Kangra
+    - Indpur , Block: Indora, Distt: Kangra
+    - Deeni Khas , Block: Indora, Distt: Kangra
+    - Kangreri , Block: Indora, Distt: Kangra
+    - Kathgarh , Block: Indora, Distt: Kangra
+    - Lodhwan , Block: Indora, Distt: Kangra
+    - Madoli , Block: Indora, Distt: Kangra
+    - Makdoli , Block: Indora, Distt: Kangra
+    - Malahari , Block: Indora, Distt: Kangra
+    - Mangwal , Block: Indora, Distt: Kangra
+    - Milwan , Block: Indora, Distt: Kangra
+    - Mohtali , Block: Indora, Distt: Kangra
+    - Palakh , Block: Indora, Distt: Kangra
+    - Paral , Block: Indora, Distt: Kangra
+    - Kudsa , Block: Indora, Distt: Kangra
+    - Raja Khasa , Block: Indora, Distt: Kangra
+    - Rappar , Block: Indora, Distt: Kangra
+    - Mand Miani , Block: Indora, Distt: Kangra
+    - Sanoura , Block: Indora, Distt: Kangra
+    - Sirat , Block: Indora, Distt: Kangra
+    - Surajpur , Block: Indora, Distt: Kangra
+    - Surdwan , Block: Indora, Distt: Kangra
+    - Tappa , Block: Indora, Distt: Kangra
+    - Thakurdwara , Block: Indora, Distt: Kangra
+    - Shekhupura , Block: Indora, Distt: Kangra
+    - Toki , Block: Indora, Distt: Kangra
+    - Ulehariyan , Block: Indora, Distt: Kangra
+    - Averi , Block: Baijnath, Distt: Kangra
+    - Bhadrain , Block: Baijnath, Distt: Kangra
+    - Bahi , Block: Baijnath, Distt: Kangra
+    - Bandiyan , Block: Baijnath, Distt: Kangra
+    - Bara Bhangal , Block: Baijnath, Distt: Kangra
+    - Bara Gran , Block: Baijnath, Distt: Kangra
+    - Beed , Block: Baijnath, Distt: Kangra
+    - Mahakal , Block: Baijnath, Distt: Kangra
+    - Bhattu Panjala , Block: Baijnath, Distt: Kangra
+    - Chaugan , Block: Baijnath, Distt: Kangra
+    - Kothi , Block: Baijnath, Distt: Kangra
+    - Dhanag , Block: Baijnath, Distt: Kangra
+    - Diyol , Block: Baijnath, Distt: Kangra
+    - Fatahar , Block: Baijnath, Distt: Kangra
+    - Gadiyara , Block: Baijnath, Distt: Kangra
+    - Gunehad , Block: Baijnath, Distt: Kangra
+    - Bheth Jhikli , Block: Baijnath, Distt: Kangra
+    - Haded , Block: Baijnath, Distt: Kangra
+    - Chaubeen , Block: Baijnath, Distt: Kangra
+    - Kand , Block: Baijnath, Distt: Kangra
+    - Kandral , Block: Baijnath, Distt: Kangra
+    - Dhared , Block: Baijnath, Distt: Kangra
+    - Dharman , Block: Baijnath, Distt: Kangra
+    - Keori , Block: Baijnath, Distt: Kangra
+    - Khara Nall , Block: Baijnath, Distt: Kangra
+    - Kothi Kohar , Block: Baijnath, Distt: Kangra
+    - Ghorpith , Block: Baijnath, Distt: Kangra
+    - Kudeil , Block: Baijnath, Distt: Kangra
+    - Kunsal , Block: Baijnath, Distt: Kangra
+    - Madho Nagar , Block: Baijnath, Distt: Kangra
+    - Mahal Patt , Block: Baijnath, Distt: Kangra
+    - Majhairna , Block: Baijnath, Distt: Kangra
+    - Mandehad , Block: Baijnath, Distt: Kangra
+    - Manjhoti , Block: Baijnath, Distt: Kangra
+    - Multhan , Block: Baijnath, Distt: Kangra
+    - Nanahar , Block: Baijnath, Distt: Kangra
+    - Paprola Khas , Block: Baijnath, Distt: Kangra
+    - Poling , Block: Baijnath, Distt: Kangra
+    - Rajehad , Block: Baijnath, Distt: Kangra
+    - Louai , Block: Baijnath, Distt: Kangra
+    - Sakdi , Block: Baijnath, Distt: Kangra
+    - Sansai , Block: Baijnath, Distt: Kangra
+    - Sansal , Block: Baijnath, Distt: Kangra
+    - Sehal , Block: Baijnath, Distt: Kangra
+    - Nahargar , Block: Baijnath, Distt: Kangra
+    - Nain , Block: Baijnath, Distt: Kangra
+    - Spedu , Block: Baijnath, Distt: Kangra
+    - Pantehad , Block: Baijnath, Distt: Kangra
+    - Tikkri Duhki , Block: Baijnath, Distt: Kangra
+    - Sunpur , Block: Baijnath, Distt: Kangra
+    - Swad , Block: Baijnath, Distt: Kangra
+    - Bachhwai , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Bahe Da Patt , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Baloh , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Bari , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Khadot , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Baskehad , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Batahan , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Bhadrol , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Bharanta , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Bhoura , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Chambi , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Chowki , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Dain , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Daroh , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Dheera , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Bair Ghat , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Duhak , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Baloa , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Gagal , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Garla , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Gharana , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Bhouda , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Jaind , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Jamula , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Chheinchhari , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Kakdein , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Khaduhal , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Khera , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Gadiyara , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Garh , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Garh Malkehad , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Kural , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Lahat , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Malnu , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Mansimbal , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Marhun , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Jharet , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Kahan Patt , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Nanao , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Naura , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Panapri , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Kiyarwan , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Kona , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Samba , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Muhadi , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Sihotu , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Sulah , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Thural , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Pudwa , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Rajhun , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Reipur , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Roda , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Sanhu , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Sihol , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Voda , Block: Sulah (Bhedu Mahadev), Distt: Kangra
+    - Bharmad , Block: Fatehpur, Distt: Kangra
+    - Bagdoli , Block: Fatehpur, Distt: Kangra
+    - Badi , Block: Fatehpur, Distt: Kangra
+    - Banoli Khas , Block: Fatehpur, Distt: Kangra
+    - Baruna , Block: Fatehpur, Distt: Kangra
+    - Batrahan , Block: Fatehpur, Distt: Kangra
+    - Bhatiyan , Block: Fatehpur, Distt: Kangra
+    - Barot , Block: Fatehpur, Distt: Kangra
+    - Bhol Khas , Block: Fatehpur, Distt: Kangra
+    - Fatehpur , Block: Fatehpur, Distt: Kangra
+    - Chakbari , Block: Fatehpur, Distt: Kangra
+    - Chalwara , Block: Fatehpur, Distt: Kangra
+    - Chalwara-2 , Block: Fatehpur, Distt: Kangra
+    - Chhater , Block: Fatehpur, Distt: Kangra
+    - Talara , Block: Fatehpur, Distt: Kangra
+    - Dhameta , Block: Fatehpur, Distt: Kangra
+    - Dhasoli , Block: Fatehpur, Distt: Kangra
+    - Golwan Khas , Block: Fatehpur, Distt: Kangra
+    - Guriyal , Block: Fatehpur, Distt: Kangra
+    - Hadwal , Block: Fatehpur, Distt: Kangra
+    - Harnota , Block: Fatehpur, Distt: Kangra
+    - Hatli , Block: Fatehpur, Distt: Kangra
+    - Hatpang , Block: Fatehpur, Distt: Kangra
+    - Chhater Jogiyan , Block: Fatehpur, Distt: Kangra
+    - Jhonka Ratiyal , Block: Fatehpur, Distt: Kangra
+    - Jhumb Khas , Block: Fatehpur, Distt: Kangra
+    - Diyana , Block: Fatehpur, Distt: Kangra
+    - Duk , Block: Fatehpur, Distt: Kangra
+    - Kharota , Block: Fatehpur, Distt: Kangra
+    - Khatiyar , Block: Fatehpur, Distt: Kangra
+    - Kodan , Block: Fatehpur, Distt: Kangra
+    - Kutwasi , Block: Fatehpur, Distt: Kangra
+    - Larath , Block: Fatehpur, Distt: Kangra
+    - Hada , Block: Fatehpur, Distt: Kangra
+    - Lohara , Block: Fatehpur, Distt: Kangra
+    - Machhot , Block: Fatehpur, Distt: Kangra
+    - Maira , Block: Fatehpur, Distt: Kangra
+    - Jagnoli , Block: Fatehpur, Distt: Kangra
+    - Manoh Sihal , Block: Fatehpur, Distt: Kangra
+    - Jakhara , Block: Fatehpur, Distt: Kangra
+    - Minta , Block: Fatehpur, Distt: Kangra
+    - Nagal , Block: Fatehpur, Distt: Kangra
+    - Nangal , Block: Fatehpur, Distt: Kangra
+    - Kandaur , Block: Fatehpur, Distt: Kangra
+    - Nerna , Block: Fatehpur, Distt: Kangra
+    - Khehar , Block: Fatehpur, Distt: Kangra
+    - Papahan , Block: Fatehpur, Distt: Kangra
+    - Patta Jatiyan , Block: Fatehpur, Distt: Kangra
+    - Poliyan , Block: Fatehpur, Distt: Kangra
+    - Rehan , Block: Fatehpur, Distt: Kangra
+    - Larunh , Block: Fatehpur, Distt: Kangra
+    - Rey , Block: Fatehpur, Distt: Kangra
+    - Luthiyal , Block: Fatehpur, Distt: Kangra
+    - Samkehad , Block: Fatehpur, Distt: Kangra
+    - Samlet , Block: Fatehpur, Distt: Kangra
+    - Sathana , Block: Fatehpur, Distt: Kangra
+    - Sidhpur Ghad , Block: Fatehpur, Distt: Kangra
+    - Sunet , Block: Fatehpur, Distt: Kangra
+    - Sunahara , Block: Fatehpur, Distt: Kangra
+    - Takoli Girthan , Block: Fatehpur, Distt: Kangra
+    - Tatwali , Block: Fatehpur, Distt: Kangra
+    - Thehad , Block: Fatehpur, Distt: Kangra
+    - Riyali , Block: Fatehpur, Distt: Kangra
+    - Balla , Block: Dharamshala, Distt: Kangra
+    - Barwala , Block: Dharamshala, Distt: Kangra
+    - Bagli , Block: Dharamshala, Distt: Kangra
+    - Bhatalla , Block: Dharamshala, Distt: Kangra
+    - Chetru , Block: Dharamshala, Distt: Kangra
+    - Dhagwar , Block: Dharamshala, Distt: Kangra
+    - Baghni , Block: Dharamshala, Distt: Kangra
+    - Gaggal , Block: Dharamshala, Distt: Kangra
+    - Jhiyol , Block: Dharamshala, Distt: Kangra
+    - Kand Kardiana , Block: Dharamshala, Distt: Kangra
+    - Kaner , Block: Dharamshala, Distt: Kangra
+    - Mandal , Block: Dharamshala, Distt: Kangra
+    - Maned , Block: Dharamshala, Distt: Kangra
+    - Juhal , Block: Dharamshala, Distt: Kangra
+    - Narwana Khas , Block: Dharamshala, Distt: Kangra
+    - Paddar , Block: Dharamshala, Distt: Kangra
+    - Pasu , Block: Dharamshala, Distt: Kangra
+    - Rakkar , Block: Dharamshala, Distt: Kangra
+    - Sounkni Da Kot , Block: Dharamshala, Distt: Kangra
+    - Sukad , Block: Dharamshala, Distt: Kangra
+    - Tang Narwana , Block: Dharamshala, Distt: Kangra
+    - Tangroti , Block: Dharamshala, Distt: Kangra
+    - Tangroti Khas , Block: Dharamshala, Distt: Kangra
+    - Tau , Block: Dharamshala, Distt: Kangra
+    - Shyam Nagar , Block: Dharamshala (Town), Distt: Kangra
+    - Asrang , Block: Pooh, Distt: Kinaur
+    - Chango , Block: Pooh, Distt: Kinaur
+    - Charang , Block: Pooh, Distt: Kinaur
+    - Giawung , Block: Pooh, Distt: Kinaur
+    - Hango , Block: Pooh, Distt: Kinaur
+    - Jangi , Block: Pooh, Distt: Kinaur
+    - Kanam , Block: Pooh, Distt: Kinaur
+    - Labrang , Block: Pooh, Distt: Kinaur
+    - Liyo , Block: Pooh, Distt: Kinaur
+    - Lippa , Block: Pooh, Distt: Kinaur
+    - Moorang , Block: Pooh, Distt: Kinaur
+    - Nako , Block: Pooh, Distt: Kinaur
+    - Namgya , Block: Pooh, Distt: Kinaur
+    - Nesang , Block: Pooh, Distt: Kinaur
+    - Pooh , Block: Pooh, Distt: Kinaur
+    - Rarang , Block: Pooh, Distt: Kinaur
+    - Ribba , Block: Pooh, Distt: Kinaur
+    - Rispa , Block: Pooh, Distt: Kinaur
+    - Ropa , Block: Pooh, Distt: Kinaur
+    - Shialkhar , Block: Pooh, Distt: Kinaur
+    - Spilo , Block: Pooh, Distt: Kinaur
+    - Sumra , Block: Pooh, Distt: Kinaur
+    - Sunnam , Block: Pooh, Distt: Kinaur
+    - Thangi , Block: Pooh, Distt: Kinaur
+    - Barang , Block: Kalpa, Distt: Kinaur
+    - Brua , Block: Kalpa, Distt: Kinaur
+    - Batseri , Block: Kalpa, Distt: Kinaur
+    - Chansu , Block: Kalpa, Distt: Kinaur
+    - Chhitkul , Block: Kalpa, Distt: Kinaur
+    - Duni , Block: Kalpa, Distt: Kinaur
+    - Kalpa , Block: Kalpa, Distt: Kinaur
+    - Kamru , Block: Kalpa, Distt: Kinaur
+    - Khwangi , Block: Kalpa, Distt: Kinaur
+    - Kilba , Block: Kalpa, Distt: Kinaur
+    - Kothi , Block: Kalpa, Distt: Kinaur
+    - Mebar , Block: Kalpa, Distt: Kinaur
+    - Pangi , Block: Kalpa, Distt: Kinaur
+    - Pawari , Block: Kalpa, Distt: Kinaur
+    - Purwani , Block: Kalpa, Distt: Kinaur
+    - Rakcham , Block: Kalpa, Distt: Kinaur
+    - Roghi , Block: Kalpa, Distt: Kinaur
+    - Sangla , Block: Kalpa, Distt: Kinaur
+    - Sapni , Block: Kalpa, Distt: Kinaur
+    - Shong , Block: Kalpa, Distt: Kinaur
+    - Shudarang , Block: Kalpa, Distt: Kinaur
+    - Telangi , Block: Kalpa, Distt: Kinaur
+    - Themgarang , Block: Kalpa, Distt: Kinaur
+    - Bari , Block: Nichar, Distt: Kinaur
+    - Chagaon , Block: Nichar, Distt: Kinaur
+    - Chhota Kamba , Block: Nichar, Distt: Kinaur
+    - Kafnu , Block: Nichar, Distt: Kinaur
+    - Katgaon , Block: Nichar, Distt: Kinaur
+    - Miru , Block: Nichar, Distt: Kinaur
+    - Nathpa , Block: Nichar, Distt: Kinaur
+    - Nichar , Block: Nichar, Distt: Kinaur
+    - Panwi , Block: Nichar, Distt: Kinaur
+    - Ponda , Block: Nichar, Distt: Kinaur
+    - Punang , Block: Nichar, Distt: Kinaur
+    - Ramni , Block: Nichar, Distt: Kinaur
+    - Rupi , Block: Nichar, Distt: Kinaur
+    - Sungra , Block: Nichar, Distt: Kinaur
+    - Taranda , Block: Nichar, Distt: Kinaur
+    - Urni , Block: Nichar, Distt: Kinaur
+    - Yangpa , Block: Nichar, Distt: Kinaur
+    - Yula , Block: Nichar, Distt: Kinaur
+    - Archandi , Block: Naggar, Distt: Kullu
+    - Bara Gran , Block: Naggar, Distt: Kullu
+    - Benchi , Block: Naggar, Distt: Kullu
+    - Baran , Block: Naggar, Distt: Kullu
+    - Burua , Block: Naggar, Distt: Kullu
+    - Devgarh , Block: Naggar, Distt: Kullu
+    - Gahar , Block: Naggar, Distt: Kullu
+    - Gojra , Block: Naggar, Distt: Kullu
+    - Hallan-1 , Block: Naggar, Distt: Kullu
+    - Hurang , Block: Naggar, Distt: Kullu
+    - Jagat Sukh , Block: Naggar, Distt: Kullu
+    - Jana , Block: Naggar, Distt: Kullu
+    - Chansari , Block: Naggar, Distt: Kullu
+    - Karjan , Block: Naggar, Distt: Kullu
+    - Katrain , Block: Naggar, Distt: Kullu
+    - Duara , Block: Naggar, Distt: Kullu
+    - Hallan-2 , Block: Naggar, Distt: Kullu
+    - Malana , Block: Naggar, Distt: Kullu
+    - Manali , Block: Naggar, Distt: Kullu
+    - Mandal Garh , Block: Naggar, Distt: Kullu
+    - Naggar , Block: Naggar, Distt: Kullu
+    - Nasogi , Block: Naggar, Distt: Kullu
+    - Nathan , Block: Naggar, Distt: Kullu
+    - Karadsu , Block: Naggar, Distt: Kullu
+    - Kayas , Block: Naggar, Distt: Kullu
+    - Palchan , Block: Naggar, Distt: Kullu
+    - Pangan , Block: Naggar, Distt: Kullu
+    - Pichli Haar , Block: Naggar, Distt: Kullu
+    - Prini , Block: Naggar, Distt: Kullu
+    - Raison , Block: Naggar, Distt: Kullu
+    - Riyara , Block: Naggar, Distt: Kullu
+    - Shaleen , Block: Naggar, Distt: Kullu
+    - Shirar , Block: Naggar, Distt: Kullu
+    - Neoli , Block: Naggar, Distt: Kullu
+    - Soyal , Block: Naggar, Distt: Kullu
+    - Puid , Block: Naggar, Distt: Kullu
+    - Vashisht , Block: Naggar, Distt: Kullu
+    - Seogi , Block: Naggar, Distt: Kullu
+    - Shanag , Block: Naggar, Distt: Kullu
+    - Talogi , Block: Naggar, Distt: Kullu
+    - Arsu , Block: Nirmand, Distt: Kullu
+    - Bahwa , Block: Nirmand, Distt: Kullu
+    - Bari , Block: Nirmand, Distt: Kullu
+    - Chail , Block: Nirmand, Distt: Kullu
+    - Lot , Block: Nirmand, Distt: Kullu
+    - Dehra , Block: Nirmand, Distt: Kullu
+    - Durah , Block: Nirmand, Distt: Kullu
+    - Gadejh , Block: Nirmand, Distt: Kullu
+    - Ghatu , Block: Nirmand, Distt: Kullu
+    - Bhalsi , Block: Nirmand, Distt: Kullu
+    - Deem , Block: Nirmand, Distt: Kullu
+    - Gamog , Block: Nirmand, Distt: Kullu
+    - Kot , Block: Nirmand, Distt: Kullu
+    - Kushwa , Block: Nirmand, Distt: Kullu
+    - Kharga , Block: Nirmand, Distt: Kullu
+    - Nishani , Block: Nirmand, Distt: Kullu
+    - Nor , Block: Nirmand, Distt: Kullu
+    - Poshna , Block: Nirmand, Distt: Kullu
+    - Sarahan , Block: Nirmand, Distt: Kullu
+    - Sargha , Block: Nirmand, Distt: Kullu
+    - Shilli , Block: Nirmand, Distt: Kullu
+    - Nirmand , Block: Nirmand, Distt: Kullu
+    - Nither , Block: Nirmand, Distt: Kullu
+    - Tunan , Block: Nirmand, Distt: Kullu
+    - Twar , Block: Nirmand, Distt: Kullu
+    - Rahnu , Block: Nirmand, Distt: Kullu
+    - Bahu , Block: Banjar, Distt: Kullu
+    - Banogi , Block: Banjar, Distt: Kullu
+    - Chakurtha , Block: Banjar, Distt: Kullu
+    - Chanaun , Block: Banjar, Distt: Kullu
+    - Khabal , Block: Banjar, Distt: Kullu
+    - Deoutha , Block: Banjar, Distt: Kullu
+    - Dhaugi , Block: Banjar, Distt: Kullu
+    - Balagad , Block: Banjar, Distt: Kullu
+    - Dushahar , Block: Banjar, Distt: Kullu
+    - Gadaparli , Block: Banjar, Distt: Kullu
+    - Gopalpur , Block: Banjar, Distt: Kullu
+    - Deuri Dhar , Block: Banjar, Distt: Kullu
+    - Kalwari , Block: Banjar, Distt: Kullu
+    - Kanaun , Block: Banjar, Distt: Kullu
+    - Kahdagad , Block: Banjar, Distt: Kullu
+    - Kandi Dhar , Block: Banjar, Distt: Kullu
+    - Kothi Chehni , Block: Banjar, Distt: Kullu
+    - Kotla , Block: Banjar, Distt: Kullu
+    - Manglour , Block: Banjar, Distt: Kullu
+    - Mashiyar , Block: Banjar, Distt: Kullu
+    - Mohani , Block: Banjar, Distt: Kullu
+    - Nauhanda , Block: Banjar, Distt: Kullu
+    - Palahach , Block: Banjar, Distt: Kullu
+    - Larji , Block: Banjar, Distt: Kullu
+    - Shanghar , Block: Banjar, Distt: Kullu
+    - Shikari Ghat , Block: Banjar, Distt: Kullu
+    - Srikot , Block: Banjar, Distt: Kullu
+    - Suchehan , Block: Banjar, Distt: Kullu
+    - Tandi , Block: Banjar, Distt: Kullu
+    - Thatibeed , Block: Banjar, Distt: Kullu
+    - Tung , Block: Banjar, Distt: Kullu
+    - Saraj , Block: Banjar, Distt: Kullu
+    - Shainsher , Block: Banjar, Distt: Kullu
+    - Sharchi , Block: Banjar, Distt: Kullu
+    - Shilhi , Block: Banjar, Distt: Kullu
+    - Teel , Block: Banjar, Distt: Kullu
+    - Balh , Block: Kullu, Distt: Kullu
+    - Bandrol , Block: Kullu, Distt: Kullu
+    - Banogi , Block: Kullu, Distt: Kullu
+    - Bastori , Block: Kullu, Distt: Kullu
+    - Bhalan-2 , Block: Kullu, Distt: Kullu
+    - Bhalayani , Block: Kullu, Distt: Kullu
+    - Bhulang , Block: Kullu, Distt: Kullu
+    - Bhumteer , Block: Kullu, Distt: Kullu
+    - Bradha , Block: Kullu, Distt: Kullu
+    - Barahaman , Block: Kullu, Distt: Kullu
+    - Chong , Block: Kullu, Distt: Kullu
+    - Choparsa , Block: Kullu, Distt: Kullu
+    - Bajauara , Block: Kullu, Distt: Kullu
+    - Dughilag , Block: Kullu, Distt: Kullu
+    - Dunkhri Gahar , Block: Kullu, Distt: Kullu
+    - Fallan , Block: Kullu, Distt: Kullu
+    - Bara Bhuin , Block: Kullu, Distt: Kullu
+    - Barahar , Block: Kullu, Distt: Kullu
+    - Barshaini , Block: Kullu, Distt: Kullu
+    - Bashing , Block: Kullu, Distt: Kullu
+    - Bashona , Block: Kullu, Distt: Kullu
+    - Bhalan-1 , Block: Kullu, Distt: Kullu
+    - Bhrain , Block: Kullu, Distt: Kullu
+    - Haat , Block: Kullu, Distt: Kullu
+    - Bhuin , Block: Kullu, Distt: Kullu
+    - Jallugran , Block: Kullu, Distt: Kullu
+    - Buai , Block: Kullu, Distt: Kullu
+    - Chheiunr , Block: Kullu, Distt: Kullu
+    - Danogi , Block: Kullu, Distt: Kullu
+    - Jindaur , Block: Kullu, Distt: Kullu
+    - Devgarhgohi , Block: Kullu, Distt: Kullu
+    - Diyar , Block: Kullu, Distt: Kullu
+    - Khokhan , Block: Kullu, Distt: Kullu
+    - Garsa , Block: Kullu, Distt: Kullu
+    - Kothisari , Block: Kullu, Distt: Kullu
+    - Hurla , Block: Kullu, Distt: Kullu
+    - Majhat , Block: Kullu, Distt: Kullu
+    - Manjhali , Block: Kullu, Distt: Kullu
+    - Mashana , Block: Kullu, Distt: Kullu
+    - Jarar Bhuthi Colony , Block: Kullu, Distt: Kullu
+    - Jari , Block: Kullu, Distt: Kullu
+    - Jeshtha , Block: Kullu, Distt: Kullu
+    - Mohal , Block: Kullu, Distt: Kullu
+    - Jiya , Block: Kullu, Distt: Kullu
+    - Kalehali , Block: Kullu, Distt: Kullu
+    - Kasol , Block: Kullu, Distt: Kullu
+    - Neul , Block: Kullu, Distt: Kullu
+    - Khari Har , Block: Kullu, Distt: Kullu
+    - Ratocha , Block: Kullu, Distt: Kullu
+    - Maangarh , Block: Kullu, Distt: Kullu
+    - Manikaran , Block: Kullu, Distt: Kullu
+    - Mashgan , Block: Kullu, Distt: Kullu
+    - Nallhach , Block: Kullu, Distt: Kullu
+    - Shaat , Block: Kullu, Distt: Kullu
+    - Naraish , Block: Kullu, Distt: Kullu
+    - Shillirajgiri , Block: Kullu, Distt: Kullu
+    - Talara , Block: Kullu, Distt: Kullu
+    - Parli , Block: Kullu, Distt: Kullu
+    - Peej , Block: Kullu, Distt: Kullu
+    - Pinni , Block: Kullu, Distt: Kullu
+    - Punthal , Block: Kullu, Distt: Kullu
+    - Raila , Block: Kullu, Distt: Kullu
+    - Rot , Block: Kullu, Distt: Kullu
+    - Shachani , Block: Kullu, Distt: Kullu
+    - Shamshi , Block: Kullu, Distt: Kullu
+    - Shilanal , Block: Kullu, Distt: Kullu
+    - Shillihar , Block: Kullu, Distt: Kullu
+    - Shurad , Block: Kullu, Distt: Kullu
+    - Talpinni , Block: Kullu, Distt: Kullu
+    - Tegu Behar , Block: Kullu, Distt: Kullu
+    - Behna , Block: Anni, Distt: Kullu
+    - Beeungal , Block: Anni, Distt: Kullu
+    - Buchhehar , Block: Anni, Distt: Kullu
+    - Dalash , Block: Anni, Distt: Kullu
+    - Deothi , Block: Anni, Distt: Kullu
+    - Anni , Block: Anni, Distt: Kullu
+    - Bakhnao , Block: Anni, Distt: Kullu
+    - Bishla Dhar , Block: Anni, Distt: Kullu
+    - Chowai , Block: Anni, Distt: Kullu
+    - Kamand , Block: Anni, Distt: Kullu
+    - Karana , Block: Anni, Distt: Kullu
+    - Karshaigad , Block: Anni, Distt: Kullu
+    - Dingi Dhar , Block: Anni, Distt: Kullu
+    - Khani , Block: Anni, Distt: Kullu
+    - Kungash , Block: Anni, Distt: Kullu
+    - Kuther , Block: Anni, Distt: Kullu
+    - Jaban , Block: Anni, Distt: Kullu
+    - Karad , Block: Anni, Distt: Kullu
+    - Khanag , Block: Anni, Distt: Kullu
+    - Kohila , Block: Anni, Distt: Kullu
+    - Lagouti , Block: Anni, Distt: Kullu
+    - Lajheri , Block: Anni, Distt: Kullu
+    - Ropa , Block: Anni, Distt: Kullu
+    - Muhan , Block: Anni, Distt: Kullu
+    - Munddal , Block: Anni, Distt: Kullu
+    - Namhong , Block: Anni, Distt: Kullu
+    - Shilli , Block: Anni, Distt: Kullu
+    - Palehi , Block: Anni, Distt: Kullu
+    - Phanauti , Block: Anni, Distt: Kullu
+    - Pokhari , Block: Anni, Distt: Kullu
+    - Takarasi , Block: Anni, Distt: Kullu
+    - Taluna , Block: Anni, Distt: Kullu
+    - Barbog , Block: Lahaul, Distt: Lahul & Spiti
+    - Chimrat , Block: Lahaul, Distt: Lahul & Spiti
+    - Darcha , Block: Lahaul, Distt: Lahul & Spiti
+    - Goharma , Block: Lahaul, Distt: Lahul & Spiti
+    - Gaundhla , Block: Lahaul, Distt: Lahul & Spiti
+    - Goshal , Block: Lahaul, Distt: Lahul & Spiti
+    - Jahalma , Block: Lahaul, Distt: Lahul & Spiti
+    - Jobrang , Block: Lahaul, Distt: Lahul & Spiti
+    - Kardang , Block: Lahaul, Distt: Lahul & Spiti
+    - Keylong , Block: Lahaul, Distt: Lahul & Spiti
+    - Khangsar , Block: Lahaul, Distt: Lahul & Spiti
+    - Koksar , Block: Lahaul, Distt: Lahul & Spiti
+    - Kolong , Block: Lahaul, Distt: Lahul & Spiti
+    - Mooling , Block: Lahaul, Distt: Lahul & Spiti
+    - Mooring , Block: Lahaul, Distt: Lahul & Spiti
+    - Nalda , Block: Lahaul, Distt: Lahul & Spiti
+    - Ranika , Block: Lahaul, Distt: Lahul & Spiti
+    - Shakoli , Block: Lahaul, Distt: Lahul & Spiti
+    - Shansha , Block: Lahaul, Distt: Lahul & Spiti
+    - Sissu , Block: Lahaul, Distt: Lahul & Spiti
+    - Tandi , Block: Lahaul, Distt: Lahul & Spiti
+    - Thirot , Block: Lahaul, Distt: Lahul & Spiti
+    - Tindi , Block: Lahaul, Distt: Lahul & Spiti
+    - Tingrat , Block: Lahaul, Distt: Lahul & Spiti
+    - Triloknath , Block: Lahaul, Distt: Lahul & Spiti
+    - Udaipur , Block: Lahaul, Distt: Lahul & Spiti
+    - Barpa , Block: Lahaul, Distt: Lahul & Spiti
+    - Yurnath , Block: Lahaul, Distt: Lahul & Spiti
+    - Dankhar , Block: Spiti, Distt: Lahul & Spiti
+    - Daimul , Block: Spiti, Distt: Lahul & Spiti
+    - Giu , Block: Spiti, Distt: Lahul & Spiti
+    - Hul , Block: Spiti, Distt: Lahul & Spiti
+    - Kaza , Block: Spiti, Distt: Lahul & Spiti
+    - Khurik , Block: Spiti, Distt: Lahul & Spiti
+    - Kibber , Block: Spiti, Distt: Lahul & Spiti
+    - Kungri , Block: Spiti, Distt: Lahul & Spiti
+    - Lalung , Block: Spiti, Distt: Lahul & Spiti
+    - Langcha , Block: Spiti, Distt: Lahul & Spiti
+    - Losar , Block: Spiti, Distt: Lahul & Spiti
+    - Sagnam , Block: Spiti, Distt: Lahul & Spiti
+    - Tabo , Block: Spiti, Distt: Lahul & Spiti
+    - Aihju , Block: Chauntra, Distt: Mandi
+    - Badehar , Block: Chauntra, Distt: Mandi
+    - Baag , Block: Chauntra, Distt: Mandi
+    - Bhadyada , Block: Chauntra, Distt: Mandi
+    - Bhadol , Block: Chauntra, Distt: Mandi
+    - Bhadyada Buhla , Block: Chauntra, Distt: Mandi
+    - Chauntra , Block: Chauntra, Distt: Mandi
+    - Daled , Block: Chauntra, Distt: Mandi
+    - Dhar , Block: Chauntra, Distt: Mandi
+    - Dhelu , Block: Chauntra, Distt: Mandi
+    - Drahal , Block: Chauntra, Distt: Mandi
+    - Drubbal , Block: Chauntra, Distt: Mandi
+    - Galu , Block: Chauntra, Distt: Mandi
+    - Golwan , Block: Chauntra, Distt: Mandi
+    - Kathaun , Block: Chauntra, Distt: Mandi
+    - Khaddar , Block: Chauntra, Distt: Mandi
+    - Kharihaar , Block: Chauntra, Distt: Mandi
+    - Khuddi , Block: Chauntra, Distt: Mandi
+    - Kolang , Block: Chauntra, Distt: Mandi
+    - Kuthehara , Block: Chauntra, Distt: Mandi
+    - Langna , Block: Chauntra, Distt: Mandi
+    - Maman Banander , Block: Chauntra, Distt: Mandi
+    - Matehar , Block: Chauntra, Distt: Mandi
+    - Passal , Block: Chauntra, Distt: Mandi
+    - Pihad Bedhlu , Block: Chauntra, Distt: Mandi
+    - Pipli , Block: Chauntra, Distt: Mandi
+    - Ropri , Block: Chauntra, Distt: Mandi
+    - Ropari Kalehadu , Block: Chauntra, Distt: Mandi
+    - Main Bharola , Block: Chauntra, Distt: Mandi
+    - Matru , Block: Chauntra, Distt: Mandi
+    - Simas , Block: Chauntra, Distt: Mandi
+    - Padein , Block: Chauntra, Distt: Mandi
+    - Talkehar , Block: Chauntra, Distt: Mandi
+    - Tikkrimushera , Block: Chauntra, Distt: Mandi
+    - Tikkru , Block: Chauntra, Distt: Mandi
+    - Trembly , Block: Chauntra, Distt: Mandi
+    - Tulaah , Block: Chauntra, Distt: Mandi
+    - Upri Dhar , Block: Chauntra, Distt: Mandi
+    - Utpur , Block: Chauntra, Distt: Mandi
+    - Sangnehar , Block: Chauntra, Distt: Mandi
+    - Arthi , Block: Sundarnagar, Distt: Mandi
+    - Badho Rohada , Block: Sundarnagar, Distt: Mandi
+    - Balag , Block: Sundarnagar, Distt: Mandi
+    - Bandli , Block: Sundarnagar, Distt: Mandi
+    - Ghangnu (Smaun) , Block: Sundarnagar, Distt: Mandi
+    - Jaral-1 , Block: Sundarnagar, Distt: Mandi
+    - Jaral-2 , Block: Sundarnagar, Distt: Mandi
+    - Baroti , Block: Sundarnagar, Distt: Mandi
+    - Barton , Block: Sundarnagar, Distt: Mandi
+    - Batwara , Block: Sundarnagar, Distt: Mandi
+    - Behli(Drumat) , Block: Sundarnagar, Distt: Mandi
+    - Bhalana , Block: Sundarnagar, Distt: Mandi
+    - Bober , Block: Sundarnagar, Distt: Mandi
+    - Boie , Block: Sundarnagar, Distt: Mandi
+    - Chambi , Block: Sundarnagar, Distt: Mandi
+    - Chamukha , Block: Sundarnagar, Distt: Mandi
+    - Chanol , Block: Sundarnagar, Distt: Mandi
+    - Chhatar , Block: Sundarnagar, Distt: Mandi
+    - Chowk , Block: Sundarnagar, Distt: Mandi
+    - Churad , Block: Sundarnagar, Distt: Mandi
+    - Dehar , Block: Sundarnagar, Distt: Mandi
+    - Dhwal , Block: Sundarnagar, Distt: Mandi
+    - Dol Dhar , Block: Sundarnagar, Distt: Mandi
+    - Ghadoi , Block: Sundarnagar, Distt: Mandi
+    - Ghanyara , Block: Sundarnagar, Distt: Mandi
+    - Bayla , Block: Sundarnagar, Distt: Mandi
+    - Ghiri , Block: Sundarnagar, Distt: Mandi
+    - Bhanwad , Block: Sundarnagar, Distt: Mandi
+    - Bhaur , Block: Sundarnagar, Distt: Mandi
+    - Jai Devi , Block: Sundarnagar, Distt: Mandi
+    - Jambla , Block: Sundarnagar, Distt: Mandi
+    - Jarol-1 , Block: Sundarnagar, Distt: Mandi
+    - Jugahan , Block: Sundarnagar, Distt: Mandi
+    - Kalauhad , Block: Sundarnagar, Distt: Mandi
+    - Kanaid , Block: Sundarnagar, Distt: Mandi
+    - Kangu , Block: Sundarnagar, Distt: Mandi
+    - Dungrai , Block: Sundarnagar, Distt: Mandi
+    - Khilra , Block: Sundarnagar, Distt: Mandi
+    - Mahadev , Block: Sundarnagar, Distt: Mandi
+    - Nalag , Block: Sundarnagar, Distt: Mandi
+    - Kapahi , Block: Sundarnagar, Distt: Mandi
+    - Nihri , Block: Sundarnagar, Distt: Mandi
+    - Palohta , Block: Sundarnagar, Distt: Mandi
+    - Paura Kothi , Block: Sundarnagar, Distt: Mandi
+    - Presi , Block: Sundarnagar, Distt: Mandi
+    - Rohanda , Block: Sundarnagar, Distt: Mandi
+    - Maloh , Block: Sundarnagar, Distt: Mandi
+    - Marhada , Block: Sundarnagar, Distt: Mandi
+    - Salwana , Block: Sundarnagar, Distt: Mandi
+    - Seri Kothi , Block: Sundarnagar, Distt: Mandi
+    - Slapper , Block: Sundarnagar, Distt: Mandi
+    - Slapper Colony , Block: Sundarnagar, Distt: Mandi
+    - Tihri , Block: Sundarnagar, Distt: Mandi
+    - Uparli Behli , Block: Sundarnagar, Distt: Mandi
+    - Sojha , Block: Sundarnagar, Distt: Mandi
+    - Aut , Block: Bali Chowki, Distt: Mandi
+    - Bali Chowki , Block: Bali Chowki, Distt: Mandi
+    - Khola Naal , Block: Bali Chowki, Distt: Mandi
+    - Bhanwas , Block: Bali Chowki, Distt: Mandi
+    - Bhatwari , Block: Bali Chowki, Distt: Mandi
+    - Bung (Jehalgad) , Block: Bali Chowki, Distt: Mandi
+    - Dev Dhar , Block: Bali Chowki, Distt: Mandi
+    - Bahandi , Block: Bali Chowki, Distt: Mandi
+    - Farsh , Block: Bali Chowki, Distt: Mandi
+    - Ghat , Block: Bali Chowki, Distt: Mandi
+    - Chehti Garh , Block: Bali Chowki, Distt: Mandi
+    - Jhiri , Block: Bali Chowki, Distt: Mandi
+    - Kashaud , Block: Bali Chowki, Distt: Mandi
+    - Kathiyari , Block: Bali Chowki, Distt: Mandi
+    - Khalwahan , Block: Bali Chowki, Distt: Mandi
+    - Khani , Block: Bali Chowki, Distt: Mandi
+    - Khouli , Block: Bali Chowki, Distt: Mandi
+    - Kigas , Block: Bali Chowki, Distt: Mandi
+    - Kot Dhalyaas , Block: Bali Chowki, Distt: Mandi
+    - Kotadhar , Block: Bali Chowki, Distt: Mandi
+    - Kuklah , Block: Bali Chowki, Distt: Mandi
+    - Maani , Block: Bali Chowki, Distt: Mandi
+    - Murah , Block: Bali Chowki, Distt: Mandi
+    - Kaau , Block: Bali Chowki, Distt: Mandi
+    - Nagwain , Block: Bali Chowki, Distt: Mandi
+    - Nalbagi , Block: Bali Chowki, Distt: Mandi
+    - Pali , Block: Bali Chowki, Distt: Mandi
+    - Panjai , Block: Bali Chowki, Distt: Mandi
+    - Naau , Block: Bali Chowki, Distt: Mandi
+    - Somgaad , Block: Bali Chowki, Distt: Mandi
+    - Takoli , Block: Bali Chowki, Distt: Mandi
+    - Thacha Dhar , Block: Bali Chowki, Distt: Mandi
+    - Thachi , Block: Bali Chowki, Distt: Mandi
+    - Thata , Block: Bali Chowki, Distt: Mandi
+    - Badsu , Block: Balh, Distt: Mandi
+    - Baggi Tungal , Block: Balh, Distt: Mandi
+    - Bairi , Block: Balh, Distt: Mandi
+    - Bairkot , Block: Balh, Distt: Mandi
+    - Chamyar , Block: Balh, Distt: Mandi
+    - Balt , Block: Balh, Distt: Mandi
+    - Barswahan , Block: Balh, Distt: Mandi
+    - Behal , Block: Balh, Distt: Mandi
+    - Bhadyal , Block: Balh, Distt: Mandi
+    - Behna , Block: Balh, Distt: Mandi
+    - Brikhmani , Block: Balh, Distt: Mandi
+    - Chalah , Block: Balh, Distt: Mandi
+    - Chandiyal , Block: Balh, Distt: Mandi
+    - Dashera , Block: Balh, Distt: Mandi
+    - Dhaban , Block: Balh, Distt: Mandi
+    - Dusra Khabu , Block: Balh, Distt: Mandi
+    - Galma , Block: Balh, Distt: Mandi
+    - Goda Gagal , Block: Balh, Distt: Mandi
+    - Bhiarta , Block: Balh, Distt: Mandi
+    - Halyatar , Block: Balh, Distt: Mandi
+    - Dauhandi , Block: Balh, Distt: Mandi
+    - Kathyaun , Block: Balh, Distt: Mandi
+    - Kehad , Block: Balh, Distt: Mandi
+    - Diyargi , Block: Balh, Distt: Mandi
+    - Khandla , Block: Balh, Distt: Mandi
+    - Kot , Block: Balh, Distt: Mandi
+    - Kothi Gehri , Block: Balh, Distt: Mandi
+    - Kothi , Block: Balh, Distt: Mandi
+    - Kummi , Block: Balh, Distt: Mandi
+    - Lohara , Block: Balh, Distt: Mandi
+    - Lower Rewalsar , Block: Balh, Distt: Mandi
+    - Magar Padhru , Block: Balh, Distt: Mandi
+    - Malthehar , Block: Balh, Distt: Mandi
+    - Mandal , Block: Balh, Distt: Mandi
+    - Nalsar , Block: Balh, Distt: Mandi
+    - Rajwari , Block: Balh, Distt: Mandi
+    - Riur , Block: Balh, Distt: Mandi
+    - Luhakhar , Block: Balh, Distt: Mandi
+    - Sakroha , Block: Balh, Distt: Mandi
+    - Sali , Block: Balh, Distt: Mandi
+    - Salwahan , Block: Balh, Distt: Mandi
+    - Samlaun , Block: Balh, Distt: Mandi
+    - Sardhwar , Block: Balh, Distt: Mandi
+    - Sidhyani , Block: Balh, Distt: Mandi
+    - Troh , Block: Balh, Distt: Mandi
+    - Soyra , Block: Balh, Distt: Mandi
+    - Baga Chanogi , Block: Seraj, Distt: Mandi
+    - Bagra Thaach , Block: Seraj, Distt: Mandi
+    - Baryogi , Block: Seraj, Distt: Mandi
+    - Bhatki Dhar , Block: Seraj, Distt: Mandi
+    - Bung (Bung) , Block: Seraj, Distt: Mandi
+    - Cheuni , Block: Seraj, Distt: Mandi
+    - Chhatri , Block: Seraj, Distt: Mandi
+    - Dhar , Block: Seraj, Distt: Mandi
+    - Dheem Kataru , Block: Seraj, Distt: Mandi
+    - Bahal , Block: Seraj, Distt: Mandi
+    - Gatu , Block: Seraj, Distt: Mandi
+    - Gudah , Block: Seraj, Distt: Mandi
+    - Jaishla , Block: Seraj, Distt: Mandi
+    - Janjehali , Block: Seraj, Distt: Mandi
+    - Jhared , Block: Seraj, Distt: Mandi
+    - Kakra Dhar , Block: Seraj, Distt: Mandi
+    - Kalhani , Block: Seraj, Distt: Mandi
+    - Pukhrer , Block: Seraj, Distt: Mandi
+    - Road , Block: Seraj, Distt: Mandi
+    - Shikawari , Block: Seraj, Distt: Mandi
+    - Shilhi Bagi , Block: Seraj, Distt: Mandi
+    - Sunah Lamba Thaach , Block: Seraj, Distt: Mandi
+    - Thana , Block: Seraj, Distt: Mandi
+    - Thunag , Block: Seraj, Distt: Mandi
+    - Tungadhar , Block: Seraj, Distt: Mandi
+    - Bagaila , Block: Karsog, Distt: Mandi
+    - Bagshad , Block: Karsog, Distt: Mandi
+    - Bahi Sarhi , Block: Karsog, Distt: Mandi
+    - Bakhrot , Block: Karsog, Distt: Mandi
+    - Balidhar , Block: Karsog, Distt: Mandi
+    - Balindi , Block: Karsog, Distt: Mandi
+    - Belar , Block: Karsog, Distt: Mandi
+    - Bhanera , Block: Karsog, Distt: Mandi
+    - Bhanthal , Block: Karsog, Distt: Mandi
+    - Bindla , Block: Karsog, Distt: Mandi
+    - Chowri -Dhar , Block: Karsog, Distt: Mandi
+    - Churag , Block: Karsog, Distt: Mandi
+    - Dachein , Block: Karsog, Distt: Mandi
+    - Dabrot , Block: Karsog, Distt: Mandi
+    - Kahnu , Block: Karsog, Distt: Mandi
+    - Kalashan , Block: Karsog, Distt: Mandi
+    - Kandhi Sapnot , Block: Karsog, Distt: Mandi
+    - Kandha , Block: Karsog, Distt: Mandi
+    - Karsog , Block: Karsog, Distt: Mandi
+    - Kelo Dhar , Block: Karsog, Distt: Mandi
+    - Kharkan , Block: Karsog, Distt: Mandi
+    - Khadra , Block: Karsog, Distt: Mandi
+    - Kheel , Block: Karsog, Distt: Mandi
+    - Kuthehar , Block: Karsog, Distt: Mandi
+    - Gowalpur , Block: Karsog, Distt: Mandi
+    - Lower Karsog , Block: Karsog, Distt: Mandi
+    - Mahog , Block: Karsog, Distt: Mandi
+    - Mamel , Block: Karsog, Distt: Mandi
+    - Manola , Block: Karsog, Distt: Mandi
+    - Matehal , Block: Karsog, Distt: Mandi
+    - Mehran , Block: Karsog, Distt: Mandi
+    - Mendhi , Block: Karsog, Distt: Mandi
+    - Naanj , Block: Karsog, Distt: Mandi
+    - Pangna , Block: Karsog, Distt: Mandi
+    - Parlog , Block: Karsog, Distt: Mandi
+    - Pokhi , Block: Karsog, Distt: Mandi
+    - Richhni , Block: Karsog, Distt: Mandi
+    - Sahaj , Block: Karsog, Distt: Mandi
+    - Mashog , Block: Karsog, Distt: Mandi
+    - Sarahan , Block: Karsog, Distt: Mandi
+    - Sartiyola , Block: Karsog, Distt: Mandi
+    - Seri , Block: Karsog, Distt: Mandi
+    - Shahot , Block: Karsog, Distt: Mandi
+    - Shakra , Block: Karsog, Distt: Mandi
+    - Shorshan , Block: Karsog, Distt: Mandi
+    - Snarli , Block: Karsog, Distt: Mandi
+    - Sorta , Block: Karsog, Distt: Mandi
+    - Tatta Pani , Block: Karsog, Distt: Mandi
+    - Teban , Block: Karsog, Distt: Mandi
+    - Thakur Thana , Block: Karsog, Distt: Mandi
+    - Thalli , Block: Karsog, Distt: Mandi
+    - Sawa Mahun , Block: Karsog, Distt: Mandi
+    - Sawindhar , Block: Karsog, Distt: Mandi
+    - Shaindhal , Block: Karsog, Distt: Mandi
+    - Baggi (Sdr) , Block: Mandi Sadar, Distt: Mandi
+    - Bari Gumanu , Block: Mandi Sadar, Distt: Mandi
+    - Bhargaon , Block: Mandi Sadar, Distt: Mandi
+    - Bijni , Block: Mandi Sadar, Distt: Mandi
+    - Dhar , Block: Mandi Sadar, Distt: Mandi
+    - Kot , Block: Mandi Sadar, Distt: Mandi
+    - Dewri , Block: Mandi Sadar, Distt: Mandi
+    - Dhaniara , Block: Mandi Sadar, Distt: Mandi
+    - Beer , Block: Mandi Sadar, Distt: Mandi
+    - Bhroun , Block: Mandi Sadar, Distt: Mandi
+    - Jagar , Block: Mandi Sadar, Distt: Mandi
+    - Janed , Block: Mandi Sadar, Distt: Mandi
+    - Kataula , Block: Mandi Sadar, Distt: Mandi
+    - Katindi , Block: Mandi Sadar, Distt: Mandi
+    - Khalanu , Block: Mandi Sadar, Distt: Mandi
+    - Dwahan , Block: Mandi Sadar, Distt: Mandi
+    - Kotli , Block: Mandi Sadar, Distt: Mandi
+    - Ghraan , Block: Mandi Sadar, Distt: Mandi
+    - Manjhwar , Block: Mandi Sadar, Distt: Mandi
+    - Marathu , Block: Mandi Sadar, Distt: Mandi
+    - Nasloh , Block: Mandi Sadar, Distt: Mandi
+    - Navlaye , Block: Mandi Sadar, Distt: Mandi
+    - Nichla Lot , Block: Mandi Sadar, Distt: Mandi
+    - Padhiyun , Block: Mandi Sadar, Distt: Mandi
+    - Pandoh , Block: Mandi Sadar, Distt: Mandi
+    - Kmaand , Block: Mandi Sadar, Distt: Mandi
+    - Ksaan , Block: Mandi Sadar, Distt: Mandi
+    - Laag Dhar , Block: Mandi Sadar, Distt: Mandi
+    - Sadoh , Block: Mandi Sadar, Distt: Mandi
+    - Sadhyana , Block: Mandi Sadar, Distt: Mandi
+    - Sai , Block: Mandi Sadar, Distt: Mandi
+    - Sain , Block: Mandi Sadar, Distt: Mandi
+    - Mehni , Block: Mandi Sadar, Distt: Mandi
+    - Sanyarad , Block: Mandi Sadar, Distt: Mandi
+    - Sehli , Block: Mandi Sadar, Distt: Mandi
+    - Naag Dhar , Block: Mandi Sadar, Distt: Mandi
+    - Shegli , Block: Mandi Sadar, Distt: Mandi
+    - Shiva , Block: Mandi Sadar, Distt: Mandi
+    - Talyahar , Block: Mandi Sadar, Distt: Mandi
+    - Tandu , Block: Mandi Sadar, Distt: Mandi
+    - Tarnoh , Block: Mandi Sadar, Distt: Mandi
+    - Taryambli , Block: Mandi Sadar, Distt: Mandi
+    - Tihri , Block: Mandi Sadar, Distt: Mandi
+    - Tilli Kehanwaal , Block: Mandi Sadar, Distt: Mandi
+    - Tung , Block: Mandi Sadar, Distt: Mandi
+    - Upparlisarwari , Block: Mandi Sadar, Distt: Mandi
+    - Randhara , Block: Mandi Sadar, Distt: Mandi
+    - Siyog , Block: Mandi Sadar, Distt: Mandi
+    - Bhadehad , Block: Dharmpur, Distt: Mandi
+    - Banal , Block: Dharmpur, Distt: Mandi
+    - Dharamapur , Block: Dharmpur, Distt: Mandi
+    - Basantpur , Block: Dharmpur, Distt: Mandi
+    - Behri , Block: Dharmpur, Distt: Mandi
+    - Beri , Block: Dharmpur, Distt: Mandi
+    - Bharouri , Block: Dharmpur, Distt: Mandi
+    - Binga , Block: Dharmpur, Distt: Mandi
+    - Brang , Block: Dharmpur, Distt: Mandi
+    - Chanhota , Block: Dharmpur, Distt: Mandi
+    - Cholthra , Block: Dharmpur, Distt: Mandi
+    - Darwad , Block: Dharmpur, Distt: Mandi
+    - Datwar , Block: Dharmpur, Distt: Mandi
+    - Sari , Block: Dharmpur, Distt: Mandi
+    - Dhalara , Block: Dharmpur, Distt: Mandi
+    - Dhawali , Block: Dharmpur, Distt: Mandi
+    - Garodu , Block: Dharmpur, Distt: Mandi
+    - Ghanala , Block: Dharmpur, Distt: Mandi
+    - Grayoh , Block: Dharmpur, Distt: Mandi
+    - Gwaila , Block: Dharmpur, Distt: Mandi
+    - Bhoor , Block: Dharmpur, Distt: Mandi
+    - Kamlah , Block: Dharmpur, Distt: Mandi
+    - Khanour , Block: Dharmpur, Distt: Mandi
+    - Koon , Block: Dharmpur, Distt: Mandi
+    - Kot , Block: Dharmpur, Distt: Mandi
+    - Kothuwan , Block: Dharmpur, Distt: Mandi
+    - Longni , Block: Dharmpur, Distt: Mandi
+    - Neri , Block: Dharmpur, Distt: Mandi
+    - Paihad , Block: Dharmpur, Distt: Mandi
+    - Paplog , Block: Dharmpur, Distt: Mandi
+    - Lagehad , Block: Dharmpur, Distt: Mandi
+    - Sajao Piplu , Block: Dharmpur, Distt: Mandi
+    - Saklana , Block: Dharmpur, Distt: Mandi
+    - Samoud , Block: Dharmpur, Distt: Mandi
+    - Sandhol , Block: Dharmpur, Distt: Mandi
+    - Sarskan , Block: Dharmpur, Distt: Mandi
+    - Sidhpur , Block: Dharmpur, Distt: Mandi
+    - Sohar , Block: Dharmpur, Distt: Mandi
+    - Siyoh , Block: Dharmpur, Distt: Mandi
+    - Tanehar , Block: Dharmpur, Distt: Mandi
+    - Tanyaar , Block: Dharmpur, Distt: Mandi
+    - Taur Jajar , Block: Dharmpur, Distt: Mandi
+    - Taur Khola , Block: Dharmpur, Distt: Mandi
+    - Tihra , Block: Dharmpur, Distt: Mandi
+    - Sandhot , Block: Dharmpur, Distt: Mandi
+    - Chachiot , Block: Gohar, Distt: Mandi
+    - Balhari , Block: Gohar, Distt: Mandi
+    - Bara , Block: Gohar, Distt: Mandi
+    - Basa , Block: Gohar, Distt: Mandi
+    - Bassi , Block: Gohar, Distt: Mandi
+    - Bela , Block: Gohar, Distt: Mandi
+    - Chail Chawk , Block: Gohar, Distt: Mandi
+    - Kandha , Block: Gohar, Distt: Mandi
+    - Chhaprahan , Block: Gohar, Distt: Mandi
+    - Delg Tikkri , Block: Gohar, Distt: Mandi
+    - Dharot , Block: Gohar, Distt: Mandi
+    - Dhishti , Block: Gohar, Distt: Mandi
+    - Gohar , Block: Gohar, Distt: Mandi
+    - Jahal , Block: Gohar, Distt: Mandi
+    - Jhungi , Block: Gohar, Distt: Mandi
+    - Kandi Kamrunag , Block: Gohar, Distt: Mandi
+    - Kharsi , Block: Gohar, Distt: Mandi
+    - Kiling , Block: Gohar, Distt: Mandi
+    - Kutahachi , Block: Gohar, Distt: Mandi
+    - Lot , Block: Gohar, Distt: Mandi
+    - Majhothi , Block: Gohar, Distt: Mandi
+    - Mashogal , Block: Gohar, Distt: Mandi
+    - Murhag , Block: Gohar, Distt: Mandi
+    - Musrani , Block: Gohar, Distt: Mandi
+    - Nandi , Block: Gohar, Distt: Mandi
+    - Noun , Block: Gohar, Distt: Mandi
+    - Parwada , Block: Gohar, Distt: Mandi
+    - Kotla Khanula , Block: Gohar, Distt: Mandi
+    - Saroa , Block: Gohar, Distt: Mandi
+    - Seri , Block: Gohar, Distt: Mandi
+    - Shala , Block: Gohar, Distt: Mandi
+    - Shilhanu , Block: Gohar, Distt: Mandi
+    - Syanj , Block: Gohar, Distt: Mandi
+    - Tandi , Block: Gohar, Distt: Mandi
+    - Tharjoon , Block: Gohar, Distt: Mandi
+    - Tunna , Block: Gohar, Distt: Mandi
+    - Sharan , Block: Gohar, Distt: Mandi
+    - Bakarta , Block: Gopalpur, Distt: Mandi
+    - Baldwara , Block: Gopalpur, Distt: Mandi
+    - Chowk-1 , Block: Gopalpur, Distt: Mandi
+    - Barchwar , Block: Gopalpur, Distt: Mandi
+    - Bhadarwar , Block: Gopalpur, Distt: Mandi
+    - Bhambla , Block: Gopalpur, Distt: Mandi
+    - Bharnal , Block: Gopalpur, Distt: Mandi
+    - Bag , Block: Gopalpur, Distt: Mandi
+    - Chauri , Block: Gopalpur, Distt: Mandi
+    - Kot , Block: Gopalpur, Distt: Mandi
+    - Chowk-2 , Block: Gopalpur, Distt: Mandi
+    - Darpa , Block: Gopalpur, Distt: Mandi
+    - Tikker , Block: Gopalpur, Distt: Mandi
+    - Dhalwan , Block: Gopalpur, Distt: Mandi
+    - Dhanalag , Block: Gopalpur, Distt: Mandi
+    - Fatehpur , Block: Gopalpur, Distt: Mandi
+    - Gahar , Block: Gopalpur, Distt: Mandi
+    - Gaunta , Block: Gopalpur, Distt: Mandi
+    - Gehra , Block: Gopalpur, Distt: Mandi
+    - Gopalpur , Block: Gopalpur, Distt: Mandi
+    - Hari Behna , Block: Gopalpur, Distt: Mandi
+    - Jaihmat , Block: Gopalpur, Distt: Mandi
+    - Jamni , Block: Gopalpur, Distt: Mandi
+    - Jukain , Block: Gopalpur, Distt: Mandi
+    - Kalthar , Block: Gopalpur, Distt: Mandi
+    - Kasmaila , Block: Gopalpur, Distt: Mandi
+    - Khahan , Block: Gopalpur, Distt: Mandi
+    - Khalardu , Block: Gopalpur, Distt: Mandi
+    - Khudla , Block: Gopalpur, Distt: Mandi
+    - Maseran , Block: Gopalpur, Distt: Mandi
+    - Jhanjhel , Block: Gopalpur, Distt: Mandi
+    - Narola , Block: Gopalpur, Distt: Mandi
+    - Navahi , Block: Gopalpur, Distt: Mandi
+    - Nawani , Block: Gopalpur, Distt: Mandi
+    - Parsadahawani , Block: Gopalpur, Distt: Mandi
+    - Patri Ghat , Block: Gopalpur, Distt: Mandi
+    - Pingla , Block: Gopalpur, Distt: Mandi
+    - Rakhoh , Block: Gopalpur, Distt: Mandi
+    - Rakhota , Block: Gopalpur, Distt: Mandi
+    - Ropri , Block: Gopalpur, Distt: Mandi
+    - Samsoh , Block: Gopalpur, Distt: Mandi
+    - Sulpur Jaboth , Block: Gopalpur, Distt: Mandi
+    - Thouna , Block: Gopalpur, Distt: Mandi
+    - Pounta , Block: Gopalpur, Distt: Mandi
+    - Samaila , Block: Gopalpur, Distt: Mandi
+    - Balh , Block: Drang, Distt: Mandi
+    - Bari Dhar , Block: Drang, Distt: Mandi
+    - Barot , Block: Drang, Distt: Mandi
+    - Bhararu , Block: Drang, Distt: Mandi
+    - Bhadwahan , Block: Drang, Distt: Mandi
+    - Bhatheri , Block: Drang, Distt: Mandi
+    - Chalarag , Block: Drang, Distt: Mandi
+    - Chukku , Block: Drang, Distt: Mandi
+    - Darat Bagla , Block: Drang, Distt: Mandi
+    - Tikker , Block: Drang, Distt: Mandi
+    - Dhamchayan , Block: Drang, Distt: Mandi
+    - Bardhan , Block: Drang, Distt: Mandi
+    - Gumma , Block: Drang, Distt: Mandi
+    - Dalah , Block: Drang, Distt: Mandi
+    - Jilhan , Block: Drang, Distt: Mandi
+    - Jimjima , Block: Drang, Distt: Mandi
+    - Kas , Block: Drang, Distt: Mandi
+    - Kathog , Block: Drang, Distt: Mandi
+    - Kufri , Block: Drang, Distt: Mandi
+    - Kunnu , Block: Drang, Distt: Mandi
+    - Grodu Nichla , Block: Drang, Distt: Mandi
+    - Gwali , Block: Drang, Distt: Mandi
+    - Haar Gunain , Block: Drang, Distt: Mandi
+    - Latraan , Block: Drang, Distt: Mandi
+    - Masauli , Block: Drang, Distt: Mandi
+    - Nauhli , Block: Drang, Distt: Mandi
+    - Ner Gharwasra , Block: Drang, Distt: Mandi
+    - Kdhar , Block: Drang, Distt: Mandi
+    - Pali , Block: Drang, Distt: Mandi
+    - Lapas , Block: Drang, Distt: Mandi
+    - Ropa , Block: Drang, Distt: Mandi
+    - Ropa Padhar , Block: Drang, Distt: Mandi
+    - Sanwar , Block: Drang, Distt: Mandi
+    - Shilag , Block: Drang, Distt: Mandi
+    - Silhbadhwani , Block: Drang, Distt: Mandi
+    - Siyun , Block: Drang, Distt: Mandi
+    - Sudhar , Block: Drang, Distt: Mandi
+    - Taraswan , Block: Drang, Distt: Mandi
+    - Urla , Block: Drang, Distt: Mandi
+    - Vata Ri Bihun , Block: Drang, Distt: Mandi
+    - Addu , Block: Nankhari, Distt: Shimla
+    - Baglati , Block: Nankhari, Distt: Shimla
+    - Delath , Block: Nankhari, Distt: Shimla
+    - Badhach , Block: Nankhari, Distt: Shimla
+    - Badog , Block: Nankhari, Distt: Shimla
+    - Gahan , Block: Nankhari, Distt: Shimla
+    - Jahu , Block: Nankhari, Distt: Shimla
+    - Kaledamajheoti , Block: Nankhari, Distt: Shimla
+    - Khamadi , Block: Nankhari, Distt: Shimla
+    - Khadahan , Block: Nankhari, Distt: Shimla
+    - Kungal Balti , Block: Nankhari, Distt: Shimla
+    - Nankhari , Block: Nankhari, Distt: Shimla
+    - Khunni Panoli , Block: Nankhari, Distt: Shimla
+    - Krangla , Block: Nankhari, Distt: Shimla
+    - Sholi , Block: Nankhari, Distt: Shimla
+    - Thaili Chakti , Block: Nankhari, Distt: Shimla
+    - Tipper Majholi , Block: Nankhari, Distt: Shimla
+    - Adhal , Block: Rohru, Distt: Shimla
+    - Barasli , Block: Rohru, Distt: Shimla
+    - Pujarli-Iii , Block: Rohru, Distt: Shimla
+    - Bhaloon , Block: Rohru, Distt: Shimla
+    - Dalgaon , Block: Rohru, Distt: Shimla
+    - Dharara , Block: Rohru, Distt: Shimla
+    - Bashla , Block: Rohru, Distt: Shimla
+    - Bhalara , Block: Rohru, Distt: Shimla
+    - Bhamnoli , Block: Rohru, Distt: Shimla
+    - Hastadi , Block: Rohru, Distt: Shimla
+    - Bral , Block: Rohru, Distt: Shimla
+    - Jagothi , Block: Rohru, Distt: Shimla
+    - Kadiwan , Block: Rohru, Distt: Shimla
+    - Karasa , Block: Rohru, Distt: Shimla
+    - Katlah , Block: Rohru, Distt: Shimla
+    - Khangtedi , Block: Rohru, Distt: Shimla
+    - Kui , Block: Rohru, Distt: Shimla
+    - Kutara , Block: Rohru, Distt: Shimla
+    - Kuthari , Block: Rohru, Distt: Shimla
+    - Lower Koti , Block: Rohru, Distt: Shimla
+    - Karalash , Block: Rohru, Distt: Shimla
+    - Karchari , Block: Rohru, Distt: Shimla
+    - Pujarli-Iv , Block: Rohru, Distt: Shimla
+    - Munchada , Block: Rohru, Distt: Shimla
+    - Sharontha , Block: Rohru, Distt: Shimla
+    - Shekhal , Block: Rohru, Distt: Shimla
+    - Tikkar , Block: Rohru, Distt: Shimla
+    - Ukhli-Mahendli , Block: Rohru, Distt: Shimla
+    - Samarkot , Block: Rohru, Distt: Shimla
+    - Samoli , Block: Rohru, Distt: Shimla
+    - Seema Rantadi , Block: Rohru, Distt: Shimla
+    - Sheel , Block: Rohru, Distt: Shimla
+    - Anandpur , Block: Mashobra, Distt: Shimla
+    - Bagi , Block: Mashobra, Distt: Shimla
+    - Baichari , Block: Mashobra, Distt: Shimla
+    - Balog , Block: Mashobra, Distt: Shimla
+    - Dhali , Block: Mashobra, Distt: Shimla
+    - Bathmana Jabri , Block: Mashobra, Distt: Shimla
+    - Bhaloh , Block: Mashobra, Distt: Shimla
+    - Bhont , Block: Mashobra, Distt: Shimla
+    - Gumma , Block: Mashobra, Distt: Shimla
+    - Chayli , Block: Mashobra, Distt: Shimla
+    - Chamyana , Block: Mashobra, Distt: Shimla
+    - Chanog , Block: Mashobra, Distt: Shimla
+    - Cheiri , Block: Mashobra, Distt: Shimla
+    - Darbhog , Block: Mashobra, Distt: Shimla
+    - Dhamun , Block: Mashobra, Distt: Shimla
+    - Badhech , Block: Mashobra, Distt: Shimla
+    - Dummi , Block: Mashobra, Distt: Shimla
+    - Baldeyan , Block: Mashobra, Distt: Shimla
+    - Galot , Block: Mashobra, Distt: Shimla
+    - Ganewag Nehra , Block: Mashobra, Distt: Shimla
+    - Ghanahati , Block: Mashobra, Distt: Shimla
+    - Ghech , Block: Mashobra, Distt: Shimla
+    - Halog , Block: Mashobra, Distt: Shimla
+    - Jalel , Block: Mashobra, Distt: Shimla
+    - Janed Ghat , Block: Mashobra, Distt: Shimla
+    - Junga , Block: Mashobra, Distt: Shimla
+    - Dhudhalti , Block: Mashobra, Distt: Shimla
+    - Kot , Block: Mashobra, Distt: Shimla
+    - Koti , Block: Mashobra, Distt: Shimla
+    - Kufri Shawan , Block: Mashobra, Distt: Shimla
+    - Malyana , Block: Mashobra, Distt: Shimla
+    - Mashobra , Block: Mashobra, Distt: Shimla
+    - Mayli , Block: Mashobra, Distt: Shimla
+    - Naldehra , Block: Mashobra, Distt: Shimla
+    - Neri , Block: Mashobra, Distt: Shimla
+    - Pagog , Block: Mashobra, Distt: Shimla
+    - Patgehar , Block: Mashobra, Distt: Shimla
+    - Piran , Block: Mashobra, Distt: Shimla
+    - Pujarli , Block: Mashobra, Distt: Shimla
+    - Rajhana , Block: Mashobra, Distt: Shimla
+    - Rampur , Block: Mashobra, Distt: Shimla
+    - Satlai , Block: Mashobra, Distt: Shimla
+    - Mulbari , Block: Mashobra, Distt: Shimla
+    - Mulkoti , Block: Mashobra, Distt: Shimla
+    - Shakrah , Block: Mashobra, Distt: Shimla
+    - Shamlaghat-Kanda , Block: Mashobra, Distt: Shimla
+    - Thari , Block: Mashobra, Distt: Shimla
+    - Tutu-Majthai , Block: Mashobra, Distt: Shimla
+    - Anti , Block: Jubbal Kotkhai, Distt: Shimla
+    - Bagdumehar , Block: Jubbal Kotkhai, Distt: Shimla
+    - Badhal-Jubbal , Block: Jubbal Kotkhai, Distt: Shimla
+    - Baghahar , Block: Jubbal Kotkhai, Distt: Shimla
+    - Baghi , Block: Jubbal Kotkhai, Distt: Shimla
+    - Bakhol , Block: Jubbal Kotkhai, Distt: Shimla
+    - Barthata , Block: Jubbal Kotkhai, Distt: Shimla
+    - Bhohlar , Block: Jubbal Kotkhai, Distt: Shimla
+    - Devgarh , Block: Jubbal Kotkhai, Distt: Shimla
+    - Darkoti , Block: Jubbal Kotkhai, Distt: Shimla
+    - Devri Khaneti , Block: Jubbal Kotkhai, Distt: Shimla
+    - Dhar , Block: Jubbal Kotkhai, Distt: Shimla
+    - Giltari , Block: Jubbal Kotkhai, Distt: Shimla
+    - Gumma , Block: Jubbal Kotkhai, Distt: Shimla
+    - Jai Pidi Mata , Block: Jubbal Kotkhai, Distt: Shimla
+    - Jhagtan , Block: Jubbal Kotkhai, Distt: Shimla
+    - Jhalta , Block: Jubbal Kotkhai, Distt: Shimla
+    - Kalbog , Block: Jubbal Kotkhai, Distt: Shimla
+    - Kathasu , Block: Jubbal Kotkhai, Distt: Shimla
+    - Kiari , Block: Jubbal Kotkhai, Distt: Shimla
+    - Kot Kayana , Block: Jubbal Kotkhai, Distt: Shimla
+    - Kuddu , Block: Jubbal Kotkhai, Distt: Shimla
+    - Grawag , Block: Jubbal Kotkhai, Distt: Shimla
+    - Mahasu , Block: Jubbal Kotkhai, Distt: Shimla
+    - Himari , Block: Jubbal Kotkhai, Distt: Shimla
+    - Mandal , Block: Jubbal Kotkhai, Distt: Shimla
+    - Mandhol , Block: Jubbal Kotkhai, Distt: Shimla
+    - Nagan , Block: Jubbal Kotkhai, Distt: Shimla
+    - Nakradi , Block: Jubbal Kotkhai, Distt: Shimla
+    - Nandpur , Block: Jubbal Kotkhai, Distt: Shimla
+    - Kiarvi , Block: Jubbal Kotkhai, Distt: Shimla
+    - Pandli , Block: Jubbal Kotkhai, Distt: Shimla
+    - Pandranu , Block: Jubbal Kotkhai, Distt: Shimla
+    - Panog , Block: Jubbal Kotkhai, Distt: Shimla
+    - Parali , Block: Jubbal Kotkhai, Distt: Shimla
+    - Paralibadruni , Block: Jubbal Kotkhai, Distt: Shimla
+    - Purag , Block: Jubbal Kotkhai, Distt: Shimla
+    - Ramnagar , Block: Jubbal Kotkhai, Distt: Shimla
+    - Ratnari , Block: Jubbal Kotkhai, Distt: Shimla
+    - Rawla Kiar , Block: Jubbal Kotkhai, Distt: Shimla
+    - Sari , Block: Jubbal Kotkhai, Distt: Shimla
+    - Shilli , Block: Jubbal Kotkhai, Distt: Shimla
+    - Solang , Block: Jubbal Kotkhai, Distt: Shimla
+    - Thana , Block: Jubbal Kotkhai, Distt: Shimla
+    - Tharola , Block: Jubbal Kotkhai, Distt: Shimla
+    - Premnagar , Block: Jubbal Kotkhai, Distt: Shimla
+    - Ranwi , Block: Jubbal Kotkhai, Distt: Shimla
+    - Saraswati Nagar , Block: Jubbal Kotkhai, Distt: Shimla
+    - Badhal , Block: Rampur, Distt: Shimla
+    - Bahli , Block: Rampur, Distt: Shimla
+    - Devnagar , Block: Rampur, Distt: Shimla
+    - Bhadawali , Block: Rampur, Distt: Shimla
+    - Chandi Branda , Block: Rampur, Distt: Shimla
+    - Dansa , Block: Rampur, Distt: Shimla
+    - Darkali , Block: Rampur, Distt: Shimla
+    - Devthi , Block: Rampur, Distt: Shimla
+    - Dhar Gaura , Block: Rampur, Distt: Shimla
+    - Dofda , Block: Rampur, Distt: Shimla
+    - Dutt Nagar , Block: Rampur, Distt: Shimla
+    - Gopalpur , Block: Rampur, Distt: Shimla
+    - Jhakri , Block: Rampur, Distt: Shimla
+    - Kashapat , Block: Rampur, Distt: Shimla
+    - Fancha , Block: Rampur, Distt: Shimla
+    - Kinu , Block: Rampur, Distt: Shimla
+    - Koot , Block: Rampur, Distt: Shimla
+    - Kuhal , Block: Rampur, Distt: Shimla
+    - Labana Sadana , Block: Rampur, Distt: Shimla
+    - Lalsa , Block: Rampur, Distt: Shimla
+    - Jeori , Block: Rampur, Distt: Shimla
+    - Munish , Block: Rampur, Distt: Shimla
+    - Narian , Block: Rampur, Distt: Shimla
+    - Kiyav , Block: Rampur, Distt: Shimla
+    - Rachauli , Block: Rampur, Distt: Shimla
+    - Sarahan , Block: Rampur, Distt: Shimla
+    - Sarpara , Block: Rampur, Distt: Shimla
+    - Shahdhar , Block: Rampur, Distt: Shimla
+    - Nirath , Block: Rampur, Distt: Shimla
+    - Taklech , Block: Rampur, Distt: Shimla
+    - Singla , Block: Rampur, Distt: Shimla
+    - Bag , Block: Basantpur, Distt: Shimla
+    - Bainsh , Block: Basantpur, Distt: Shimla
+    - Basantpur , Block: Basantpur, Distt: Shimla
+    - Chalahal , Block: Basantpur, Distt: Shimla
+    - Chanawag , Block: Basantpur, Distt: Shimla
+    - Chebri , Block: Basantpur, Distt: Shimla
+    - Dharogra , Block: Basantpur, Distt: Shimla
+    - Dumehar , Block: Basantpur, Distt: Shimla
+    - Ghaini , Block: Basantpur, Distt: Shimla
+    - Ghariyana , Block: Basantpur, Distt: Shimla
+    - Himri , Block: Basantpur, Distt: Shimla
+    - Juni , Block: Basantpur, Distt: Shimla
+    - Devla , Block: Basantpur, Distt: Shimla
+    - Karyali , Block: Basantpur, Distt: Shimla
+    - Khatnol , Block: Basantpur, Distt: Shimla
+    - Kotla , Block: Basantpur, Distt: Shimla
+    - Madhod Ghat , Block: Basantpur, Distt: Shimla
+    - Majhiwar , Block: Basantpur, Distt: Shimla
+    - Neen , Block: Basantpur, Distt: Shimla
+    - Nehra , Block: Basantpur, Distt: Shimla
+    - Ogli , Block: Basantpur, Distt: Shimla
+    - Okhru , Block: Basantpur, Distt: Shimla
+    - Pahal , Block: Basantpur, Distt: Shimla
+    - Rewag , Block: Basantpur, Distt: Shimla
+    - Shakrori , Block: Basantpur, Distt: Shimla
+    - Thachi , Block: Basantpur, Distt: Shimla
+    - Bagain , Block: Theog, Distt: Shimla
+    - Bagri , Block: Theog, Distt: Shimla
+    - Balghar , Block: Theog, Distt: Shimla
+    - Bani , Block: Theog, Distt: Shimla
+    - Barog , Block: Theog, Distt: Shimla
+    - Kalinda Matyana , Block: Theog, Distt: Shimla
+    - Basa Theog , Block: Theog, Distt: Shimla
+    - Basadhar , Block: Theog, Distt: Shimla
+    - Shadi Matyana , Block: Theog, Distt: Shimla
+    - Bharada , Block: Theog, Distt: Shimla
+    - Bharana , Block: Theog, Distt: Shimla
+    - Shanteya , Block: Theog, Distt: Shimla
+    - Balag , Block: Theog, Distt: Shimla
+    - Cheog , Block: Theog, Distt: Shimla
+    - Chikad , Block: Theog, Distt: Shimla
+    - Dadaas , Block: Theog, Distt: Shimla
+    - Mahog , Block: Theog, Distt: Shimla
+    - Deori Ghat , Block: Theog, Distt: Shimla
+    - Dhamandri , Block: Theog, Distt: Shimla
+    - Dhar Kandru , Block: Theog, Distt: Shimla
+    - Dharmpur , Block: Theog, Distt: Shimla
+    - Dharech , Block: Theog, Distt: Shimla
+    - Ghorna , Block: Theog, Distt: Shimla
+    - Ghoond , Block: Theog, Distt: Shimla
+    - Jais , Block: Theog, Distt: Shimla
+    - Kaleend , Block: Theog, Distt: Shimla
+    - Kaljar Matyana , Block: Theog, Distt: Shimla
+    - Kamah , Block: Theog, Distt: Shimla
+    - Devthi , Block: Theog, Distt: Shimla
+    - Kathog , Block: Theog, Distt: Shimla
+    - Kelvi , Block: Theog, Distt: Shimla
+    - Kot Shilaru , Block: Theog, Distt: Shimla
+    - Kuthar , Block: Theog, Distt: Shimla
+    - Kyar , Block: Theog, Distt: Shimla
+    - Kyara , Block: Theog, Distt: Shimla
+    - Kyartu , Block: Theog, Distt: Shimla
+    - Mahori , Block: Theog, Distt: Shimla
+    - Mundu , Block: Theog, Distt: Shimla
+    - Nahol , Block: Theog, Distt: Shimla
+    - Roni Matyana , Block: Theog, Distt: Shimla
+    - Sainj , Block: Theog, Distt: Shimla
+    - Manjhar , Block: Theog, Distt: Shimla
+    - Sandhu , Block: Theog, Distt: Shimla
+    - Sariwan , Block: Theog, Distt: Shimla
+    - Sarog , Block: Theog, Distt: Shimla
+    - Satog , Block: Theog, Distt: Shimla
+    - Sharmla , Block: Theog, Distt: Shimla
+    - Pargaiya , Block: Theog, Distt: Shimla
+    - Tikker , Block: Theog, Distt: Shimla
+    - Tiyali , Block: Theog, Distt: Shimla
+    - Chanjan , Block: Chopal, Distt: Shimla
+    - Bamta , Block: Chopal, Distt: Shimla
+    - Bharanu , Block: Chopal, Distt: Shimla
+    - Bijmal , Block: Chopal, Distt: Shimla
+    - Bohar , Block: Chopal, Distt: Shimla
+    - Chanju Chopal , Block: Chopal, Distt: Shimla
+    - Pujarli , Block: Chopal, Distt: Shimla
+    - Deiya Dochi , Block: Chopal, Distt: Shimla
+    - Thana , Block: Chopal, Distt: Shimla
+    - Tikkari , Block: Chopal, Distt: Shimla
+    - Dhanat , Block: Chopal, Distt: Shimla
+    - Halahu , Block: Chopal, Distt: Shimla
+    - Jhina , Block: Chopal, Distt: Shimla
+    - Jodna , Block: Chopal, Distt: Shimla
+    - Dewat , Block: Chopal, Distt: Shimla
+    - Dhwas , Block: Chopal, Distt: Shimla
+    - Kedi , Block: Chopal, Distt: Shimla
+    - Khaddar , Block: Chopal, Distt: Shimla
+    - Khagna , Block: Chopal, Distt: Shimla
+    - Kiran , Block: Chopal, Distt: Shimla
+    - Gorli , Block: Chopal, Distt: Shimla
+    - Lingjar , Block: Chopal, Distt: Shimla
+    - Madhana , Block: Chopal, Distt: Shimla
+    - Makdog , Block: Chopal, Distt: Shimla
+    - Jaban Chamrog , Block: Chopal, Distt: Shimla
+    - Manu Bhabhia , Block: Chopal, Distt: Shimla
+    - Mashrohn , Block: Chopal, Distt: Shimla
+    - Matal , Block: Chopal, Distt: Shimla
+    - Mundli , Block: Chopal, Distt: Shimla
+    - Nanhar , Block: Chopal, Distt: Shimla
+    - Nerwa , Block: Chopal, Distt: Shimla
+    - Khoond Newal , Block: Chopal, Distt: Shimla
+    - Pauria , Block: Chopal, Distt: Shimla
+    - Pawahan , Block: Chopal, Distt: Shimla
+    - Polia , Block: Chopal, Distt: Shimla
+    - Ruslah , Block: Chopal, Distt: Shimla
+    - Sarahan , Block: Chopal, Distt: Shimla
+    - Sari , Block: Chopal, Distt: Shimla
+    - Telor , Block: Chopal, Distt: Shimla
+    - Throch , Block: Chopal, Distt: Shimla
+    - Banahar , Block: Narkanda, Distt: Shimla
+    - Bara Gaon , Block: Narkanda, Distt: Shimla
+    - Bhareri , Block: Narkanda, Distt: Shimla
+    - Shalota , Block: Narkanda, Distt: Shimla
+    - Bhuti , Block: Narkanda, Distt: Shimla
+    - Deeb , Block: Narkanda, Distt: Shimla
+    - Jadoon , Block: Narkanda, Distt: Shimla
+    - Jarol , Block: Narkanda, Distt: Shimla
+    - Kangal , Block: Narkanda, Distt: Shimla
+    - Khaneti , Block: Narkanda, Distt: Shimla
+    - Kirti , Block: Narkanda, Distt: Shimla
+    - Kotghar , Block: Narkanda, Distt: Shimla
+    - Kotighat , Block: Narkanda, Distt: Shimla
+    - Kumarsain , Block: Narkanda, Distt: Shimla
+    - Madhawani , Block: Narkanda, Distt: Shimla
+    - Mailan , Block: Narkanda, Distt: Shimla
+    - Malendi , Block: Narkanda, Distt: Shimla
+    - Mangsu , Block: Narkanda, Distt: Shimla
+    - Jhanjheli , Block: Narkanda, Distt: Shimla
+    - Mogra , Block: Narkanda, Distt: Shimla
+    - Krewathi , Block: Narkanda, Distt: Shimla
+    - Shamathala , Block: Narkanda, Distt: Shimla
+    - Shivan , Block: Narkanda, Distt: Shimla
+    - Sihal , Block: Narkanda, Distt: Shimla
+    - Thana Dhar , Block: Narkanda, Distt: Shimla
+    - Zar , Block: Narkanda, Distt: Shimla
+    - Dhakgaon , Block: Chauhara, Distt: Shimla
+    - Chirgaon , Block: Chauhara, Distt: Shimla
+    - Dhagoli , Block: Chauhara, Distt: Shimla
+    - Dhandarwari , Block: Chauhara, Distt: Shimla
+    - Diswani , Block: Chauhara, Distt: Shimla
+    - Dodra , Block: Chauhara, Distt: Shimla
+    - Bamfad , Block: Chauhara, Distt: Shimla
+    - Gaonsari , Block: Chauhara, Distt: Shimla
+    - Gawas , Block: Chauhara, Distt: Shimla
+    - Jakha , Block: Chauhara, Distt: Shimla
+    - Jangla , Block: Chauhara, Distt: Shimla
+    - Jiskoon , Block: Chauhara, Distt: Shimla
+    - Kaloti , Block: Chauhara, Distt: Shimla
+    - Diudi-Mayla , Block: Chauhara, Distt: Shimla
+    - Khabal , Block: Chauhara, Distt: Shimla
+    - Kharshali , Block: Chauhara, Distt: Shimla
+    - Khashdhar , Block: Chauhara, Distt: Shimla
+    - Kulgaon , Block: Chauhara, Distt: Shimla
+    - Masli , Block: Chauhara, Distt: Shimla
+    - Pekha , Block: Chauhara, Distt: Shimla
+    - Kwar , Block: Chauhara, Distt: Shimla
+    - Ranol , Block: Chauhara, Distt: Shimla
+    - Rohal , Block: Chauhara, Distt: Shimla
+    - Sari Basa , Block: Chauhara, Distt: Shimla
+    - Sindasli , Block: Chauhara, Distt: Shimla
+    - Sunda Bhaunda , Block: Chauhara, Distt: Shimla
+    - Tangnoo Janglik , Block: Chauhara, Distt: Shimla
+    - Thana , Block: Chauhara, Distt: Shimla
+    - Tikkari , Block: Chauhara, Distt: Shimla
+    - Todsa , Block: Chauhara, Distt: Shimla
+    - Shiladesh , Block: Chauhara, Distt: Shimla
+    - Bandal , Block: Kupvi, Distt: Shimla
+    - Bhalu , Block: Kupvi, Distt: Shimla
+    - Chadoli , Block: Kupvi, Distt: Shimla
+    - Dharchanana , Block: Kupvi, Distt: Shimla
+    - Dhotali , Block: Kupvi, Distt: Shimla
+    - Bawat , Block: Kupvi, Distt: Shimla
+    - Jubli , Block: Kupvi, Distt: Shimla
+    - Juddu Shilla , Block: Kupvi, Distt: Shimla
+    - Kanda Banah , Block: Kupvi, Distt: Shimla
+    - Kulag , Block: Kupvi, Distt: Shimla
+    - Majholi , Block: Kupvi, Distt: Shimla
+    - Malat , Block: Kupvi, Distt: Shimla
+    - Jhokad , Block: Kupvi, Distt: Shimla
+    - Naura Boura , Block: Kupvi, Distt: Shimla
+    - Ajauli , Block: Paonta Sahib, Distt: Sirmaur
+    - Amrkot , Block: Paonta Sahib, Distt: Sirmaur
+    - Amboya , Block: Paonta Sahib, Distt: Sirmaur
+    - Gram Panchayat Badwas, Block Kamrau, District Sirmour, H.P
+    - Badripur , Block: Paonta Sahib, Distt: Sirmaur
+    - Gram Panchayat Bhajon, Block Kamrau, District Sirmour, H.P
+    - Bhanet Haldwari , Block: Paonta Sahib, Distt: Sirmaur
+    - Banaur , Block: Paonta Sahib, Distt: Sirmaur
+    - Barhana , Block: Paonta Sahib, Distt: Sirmaur
+    - Manglawala Kartarpur , Block: Paonta Sahib, Distt: Sirmaur
+    - Bhangani , Block: Paonta Sahib, Distt: Sirmaur
+    - Bharog Baneri , Block: Paonta Sahib, Distt: Sirmaur
+    - Bhatanwali , Block: Paonta Sahib, Distt: Sirmaur
+    - Gram Panchayat Bakola Pab, Block Kamrau, District Sirmour, H.P
+    - Gram Panchayat Chandani, Block Kamrau, District Sirmour, H.P. find
+    - Danda , Block: Paonta Sahib, Distt: Sirmaur
+    - Dhaula Kuan , Block: Paonta Sahib, Distt: Sirmaur
+    - Bahral , Block: Paonta Sahib, Distt: Sirmaur
+    - Dobari Salwala , Block: Paonta Sahib, Distt: Sirmaur
+    - Gorkhuwala , Block: Paonta Sahib, Distt: Sirmaur
+    - Haripur Khol , Block: Paonta Sahib, Distt: Sirmaur
+    - Gram Panchayat Jamna, Block Kamrau, District Sirmour, H.P.
+    - Byas , Block: Paonta Sahib, Distt: Sirmaur
+    - Chacheti , Block: Paonta Sahib, Distt: Sirmaur
+    - Gram Panchayat Kamrau, Block Kamrau, District Sirmour, H.P.
+    - Kando Kansar , Block: Paonta Sahib, Distt: Sirmaur
+    - Gram Panchayat Kando Chyog, Block Kamrau, District Sirmour, H.P. done
+    - Gram Panchayat Kanti Mashwa, Block Kamrau, District Sirmour, H.P.
+    - Gram Panchayat Kathwar, Block Kamrau, District Sirmour, H.P.
+    - Gram Panchayat Dugana, Block Kamrau, District Sirmour, H.P.
+    - Fulpur , Block: Paonta Sahib, Distt: Sirmaur
+    - Khodri , Block: Paonta Sahib, Distt: Sirmaur
+    - Kolar , Block: Paonta Sahib, Distt: Sirmaur
+    - Gram Panchayat Korga, Block Kamrau, District Sirmour, H.P
+    - Kundiyon , Block: Paonta Sahib, Distt: Sirmaur
+    - Kunja , Block: Paonta Sahib, Distt: Sirmaur
+    - Madhana , Block: Paonta Sahib, Distt: Sirmaur
+    - Majra , Block: Paonta Sahib, Distt: Sirmaur
+    - Malgi , Block: Paonta Sahib, Distt: Sirmaur
+    - Manpur Devra , Block: Paonta Sahib, Distt: Sirmaur
+    - Jamniwala , Block: Paonta Sahib, Distt: Sirmaur
+    - Mishravala , Block: Paonta Sahib, Distt: Sirmaur
+    - Nagheta , Block: Paonta Sahib, Distt: Sirmaur
+    - Nihal Garh , Block: Paonta Sahib, Distt: Sirmaur
+    - Palhori , Block: Paonta Sahib, Distt: Sirmaur
+    - Parduni , Block: Paonta Sahib, Distt: Sirmaur
+    - Patliyon , Block: Paonta Sahib, Distt: Sirmaur
+    - Pipliwala , Block: Paonta Sahib, Distt: Sirmaur
+    - Gram Panchayat Poka, Block Kamrau, District Sirmour, H.P.
+    - Puruwala , Block: Paonta Sahib, Distt: Sirmaur
+    - Rajpur , Block: Paonta Sahib, Distt: Sirmaur
+    - Rampur Bharapur , Block: Paonta Sahib, Distt: Sirmaur
+    - Sainwala , Block: Paonta Sahib, Distt: Sirmaur
+    - Sakhauli , Block: Paonta Sahib, Distt: Sirmaur
+    - Gram Panchayat Sataun, Block Kamrau, District Sirmour, H.P
+    - Gram Panchayat Sharli Manpur, Block Kamrau, District Sirmour, H.P.
+    - Gram Panchayat Shawga, Block Kamrau, District Sirmour, H.P.
+    - Gram Panchayat Shilla, Block Kamrau, District Sirmour, H.P
+    - Navada , Block: Paonta Sahib, Distt: Sirmaur
+    - Shiva , Block: Paonta Sahib, Distt: Sirmaur
+    - Shivpur , Block: Paonta Sahib, Distt: Sirmaur
+    - Gram Panchayat Titiyana, Block Kamrau, District Sirmour, H.P.
+    - Gram Panchayat Thontha Jakhal, Block Kamrau, District Sirmour, H.P
+    - Toru Danda Anj , Block: Paonta Sahib, Distt: Sirmaur
+    - Ajrauli , Block: Shilai, Distt: Sirmaur
+    - Ashyari , Block: Shilai, Distt: Sirmaur
+    - Bakras , Block: Shilai, Distt: Sirmaur
+    - Bali Koti , Block: Shilai, Distt: Sirmaur
+    - Kota Pav , Block: Shilai, Distt: Sirmaur
+    - Bela , Block: Shilai, Distt: Sirmaur
+    - Naya , Block: Shilai, Distt: Sirmaur
+    - Bandli , Block: Shilai, Distt: Sirmaur
+    - Drabal , Block: Shilai, Distt: Sirmaur
+    - Hallanh , Block: Shilai, Distt: Sirmaur
+    - Jarva Junaili , Block: Shilai, Distt: Sirmaur
+    - Kando Bhatnol , Block: Shilai, Distt: Sirmaur
+    - Koti Boanch , Block: Shilai, Distt: Sirmaur
+    - Koti Utrou , Block: Shilai, Distt: Sirmaur
+    - Kunht , Block: Shilai, Distt: Sirmaur
+    - Gwali , Block: Shilai, Distt: Sirmaur
+    - Loja Manal , Block: Shilai, Distt: Sirmaur
+    - Manal , Block: Shilai, Distt: Sirmaur
+    - Millah , Block: Shilai, Distt: Sirmaur
+    - Jhkando , Block: Shilai, Distt: Sirmaur
+    - Naini Dhar , Block: Shilai, Distt: Sirmaur
+    - Naya Panjor , Block: Shilai, Distt: Sirmaur
+    - Pab Manal , Block: Shilai, Distt: Sirmaur
+    - Kiari Gundah , Block: Shilai, Distt: Sirmaur
+    - Panog , Block: Shilai, Distt: Sirmaur
+    - Rast , Block: Shilai, Distt: Sirmaur
+    - Shakhauli , Block: Shilai, Distt: Sirmaur
+    - Shillai , Block: Shilai, Distt: Sirmaur
+    - Shiri Kiari , Block: Shilai, Distt: Sirmaur
+    - Amwala Sainwala , Block: Nahan, Distt: Sirmaur
+    - Bagger , Block: Nahan, Distt: Sirmaur
+    - Banethi , Block: Nahan, Distt: Sirmaur
+    - Bankala , Block: Nahan, Distt: Sirmaur
+    - Barma Papri , Block: Nahan, Distt: Sirmaur
+    - Nehar Swar , Block: Nahan, Distt: Sirmaur
+    - Panaar , Block: Nahan, Distt: Sirmaur
+    - Birla , Block: Nahan, Distt: Sirmaur
+    - Chakli , Block: Nahan, Distt: Sirmaur
+    - Dadahu , Block: Nahan, Distt: Sirmaur
+    - Devka Pudla , Block: Nahan, Distt: Sirmaur
+    - Devni , Block: Nahan, Distt: Sirmaur
+    - Dhagera , Block: Nahan, Distt: Sirmaur
+    - Kala Amb , Block: Nahan, Distt: Sirmaur
+    - Katha Sheetla , Block: Nahan, Distt: Sirmaur
+    - Kotla Molar , Block: Nahan, Distt: Sirmaur
+    - Kyari , Block: Nahan, Distt: Sirmaur
+    - Mahipur , Block: Nahan, Distt: Sirmaur
+    - Matar , Block: Nahan, Distt: Sirmaur
+    - Nahan , Block: Nahan, Distt: Sirmaur
+    - Navni , Block: Nahan, Distt: Sirmaur
+    - Nehli Dhira , Block: Nahan, Distt: Sirmaur
+    - Paliyon , Block: Nahan, Distt: Sirmaur
+    - Panjahal , Block: Nahan, Distt: Sirmaur
+    - Parada , Block: Nahan, Distt: Sirmaur
+    - Kola Wala Bhoond , Block: Nahan, Distt: Sirmaur
+    - Rama Dhaun , Block: Nahan, Distt: Sirmaur
+    - Salani Katola , Block: Nahan, Distt: Sirmaur
+    - Satiwala , Block: Nahan, Distt: Sirmaur
+    - Surla , Block: Nahan, Distt: Sirmaur
+    - Thana Kasoga , Block: Nahan, Distt: Sirmaur
+    - Vikram Baag , Block: Nahan, Distt: Sirmaur
+    - Sein Ki Ser , Block: Nahan, Distt: Sirmaur
+    - Tirlokpur , Block: Nahan, Distt: Sirmaur
+    - Andheri , Block: Sangrah, Distt: Sirmaur
+    - Bhadaul , Block: Sangrah, Distt: Sirmaur
+    - Baunal Kakog , Block: Sangrah, Distt: Sirmaur
+    - Lana Palar , Block: Sangrah, Distt: Sirmaur
+    - Bhattan Bhajaund , Block: Sangrah, Distt: Sirmaur
+    - Bharari , Block: Sangrah, Distt: Sirmaur
+    - Bhatgarh , Block: Sangrah, Distt: Sirmaur
+    - Bhawai , Block: Sangrah, Distt: Sirmaur
+    - Bhutli Manal , Block: Sangrah, Distt: Sirmaur
+    - Charna , Block: Sangrah, Distt: Sirmaur
+    - Chokar , Block: Sangrah, Distt: Sirmaur
+    - Danaghato , Block: Sangrah, Distt: Sirmaur
+    - Deva Manal , Block: Sangrah, Distt: Sirmaur
+    - Devna , Block: Sangrah, Distt: Sirmaur
+    - Ganog , Block: Sangrah, Distt: Sirmaur
+    - Gawahi , Block: Sangrah, Distt: Sirmaur
+    - Gehal , Block: Sangrah, Distt: Sirmaur
+    - Ghanduri , Block: Sangrah, Distt: Sirmaur
+    - Bhlauna , Block: Sangrah, Distt: Sirmaur
+    - Jamu Koti , Block: Sangrah, Distt: Sirmaur
+    - Jarag , Block: Sangrah, Distt: Sirmaur
+    - Diuri Khandah , Block: Sangrah, Distt: Sirmaur
+    - Khala Kiar , Block: Sangrah, Distt: Sirmaur
+    - Khud Drabil , Block: Sangrah, Distt: Sirmaur
+    - Koti Dhiman , Block: Sangrah, Distt: Sirmaur
+    - Lanacheta , Block: Sangrah, Distt: Sirmaur
+    - Ludhiana , Block: Sangrah, Distt: Sirmaur
+    - Maina Gharel , Block: Sangrah, Distt: Sirmaur
+    - Nohra Dhar , Block: Sangrah, Distt: Sirmaur
+    - Rajana , Block: Sangrah, Distt: Sirmaur
+    - Ranfua Jabrog , Block: Sangrah, Distt: Sirmaur
+    - Redli , Block: Sangrah, Distt: Sirmaur
+    - Sainj , Block: Sangrah, Distt: Sirmaur
+    - Sangna , Block: Sangrah, Distt: Sirmaur
+    - Sangrah , Block: Sangrah, Distt: Sirmaur
+    - Satahan , Block: Sangrah, Distt: Sirmaur
+    - Ser Tandula , Block: Sangrah, Distt: Sirmaur
+    - Shamra , Block: Sangrah, Distt: Sirmaur
+    - Shil Bara , Block: Sangrah, Distt: Sirmaur
+    - Tikkri Dasakna , Block: Sangrah, Distt: Sirmaur
+    - Vyong Tatwa , Block: Sangrah, Distt: Sirmaur
+    - Bag Pashog , Block: Pachhad, Distt: Sirmaur
+    - Bagthan , Block: Pachhad, Distt: Sirmaur
+    - Bajga , Block: Pachhad, Distt: Sirmaur
+    - Bani Bakhauli , Block: Pachhad, Distt: Sirmaur
+    - Chamenji , Block: Pachhad, Distt: Sirmaur
+    - Daro Devria , Block: Pachhad, Distt: Sirmaur
+    - Dhar Tikkari , Block: Pachhad, Distt: Sirmaur
+    - Dilman , Block: Pachhad, Distt: Sirmaur
+    - Dinger Kinner , Block: Pachhad, Distt: Sirmaur
+    - Drabli , Block: Pachhad, Distt: Sirmaur
+    - Balah Ghinni , Block: Pachhad, Distt: Sirmaur
+    - Jaman Ki Ser , Block: Pachhad, Distt: Sirmaur
+    - Kathar , Block: Pachhad, Distt: Sirmaur
+    - Katli , Block: Pachhad, Distt: Sirmaur
+    - Kotla Panjola , Block: Pachhad, Distt: Sirmaur
+    - Lana Baka , Block: Pachhad, Distt: Sirmaur
+    - Lana Bhalta , Block: Pachhad, Distt: Sirmaur
+    - Mangarh , Block: Pachhad, Distt: Sirmaur
+    - Jaihar , Block: Pachhad, Distt: Sirmaur
+    - Naina Tikker , Block: Pachhad, Distt: Sirmaur
+    - Narag , Block: Pachhad, Distt: Sirmaur
+    - Neri Navan , Block: Pachhad, Distt: Sirmaur
+    - Mahlog Lal Tikker , Block: Pachhad, Distt: Sirmaur
+    - Sadna Ghat , Block: Pachhad, Distt: Sirmaur
+    - Sarahan , Block: Pachhad, Distt: Sirmaur
+    - Shariya , Block: Pachhad, Distt: Sirmaur
+    - Sirmauri Mandir , Block: Pachhad, Distt: Sirmaur
+    - Surla Janot , Block: Pachhad, Distt: Sirmaur
+    - Tikkri Kuthar , Block: Pachhad, Distt: Sirmaur
+    - Wasni , Block: Pachhad, Distt: Sirmaur
+    - Bhanat , Block: Rajgarh, Distt: Sirmaur
+    - Bohal Taliyan , Block: Rajgarh, Distt: Sirmaur
+    - Dahan , Block: Rajgarh, Distt: Sirmaur
+    - Deedag , Block: Rajgarh, Distt: Sirmaur
+    - Dibber , Block: Rajgarh, Distt: Sirmaur
+    - Dimber , Block: Rajgarh, Distt: Sirmaur
+    - Bhauira , Block: Rajgarh, Distt: Sirmaur
+    - Habban , Block: Rajgarh, Distt: Sirmaur
+    - Jadol Taproli , Block: Rajgarh, Distt: Sirmaur
+    - Chogtali , Block: Rajgarh, Distt: Sirmaur
+    - Devthi Majhgaon , Block: Rajgarh, Distt: Sirmaur
+    - Karganoo , Block: Rajgarh, Distt: Sirmaur
+    - Kathli Bharan , Block: Rajgarh, Distt: Sirmaur
+    - Kothiyan Jajar , Block: Rajgarh, Distt: Sirmaur
+    - Koti Padhog , Block: Rajgarh, Distt: Sirmaur
+    - Kotla Bangi , Block: Rajgarh, Distt: Sirmaur
+    - Matal Bhakhog , Block: Rajgarh, Distt: Sirmaur
+    - Nehar Pab , Block: Rajgarh, Distt: Sirmaur
+    - Neharti-Baghot , Block: Rajgarh, Distt: Sirmaur
+    - Nei Neti , Block: Rajgarh, Distt: Sirmaur
+    - Neri Kotli , Block: Rajgarh, Distt: Sirmaur
+    - Rana Ghat , Block: Rajgarh, Distt: Sirmaur
+    - Ser Jagas , Block: Rajgarh, Distt: Sirmaur
+    - Shalana , Block: Rajgarh, Distt: Sirmaur
+    - Shaya Sanaura , Block: Rajgarh, Distt: Sirmaur
+    - Shilanji , Block: Rajgarh, Distt: Sirmaur
+    - Thaina Bastori , Block: Rajgarh, Distt: Sirmaur
+    - Tikkar , Block: Rajgarh, Distt: Sirmaur
+    - Tali Bhujjal , Block: Rajgarh, Distt: Sirmaur
+    - Thod Niwaar , Block: Rajgarh, Distt: Sirmaur
+    - Anhech , Block: Solan, Distt: Solan
+    - Anji , Block: Solan, Distt: Solan
+    - Barog , Block: Solan, Distt: Solan
+    - Basal , Block: Solan, Distt: Solan
+    - Bharti , Block: Solan, Distt: Solan
+    - Bhojnagar , Block: Solan, Distt: Solan
+    - Bohli , Block: Solan, Distt: Solan
+    - Chamat Bhadech , Block: Solan, Distt: Solan
+    - Chewa , Block: Solan, Distt: Solan
+    - Dangri , Block: Solan, Distt: Solan
+    - Dharot , Block: Solan, Distt: Solan
+    - Haripur , Block: Solan, Distt: Solan
+    - Jabal Jamrot , Block: Solan, Distt: Solan
+    - Jadli , Block: Solan, Distt: Solan
+    - Jaunaji , Block: Solan, Distt: Solan
+    - Kaba Kalan , Block: Solan, Distt: Solan
+    - Kakar Hati , Block: Solan, Distt: Solan
+    - Devthi , Block: Solan, Distt: Solan
+    - Koro , Block: Solan, Distt: Solan
+    - Kothon , Block: Solan, Distt: Solan
+    - Mashiwar , Block: Solan, Distt: Solan
+    - Neri Kalan , Block: Solan, Distt: Solan
+    - Oachghat , Block: Solan, Distt: Solan
+    - Patta Barauri , Block: Solan, Distt: Solan
+    - Salogra , Block: Solan, Distt: Solan
+    - Sanhol , Block: Solan, Distt: Solan
+    - Saproon , Block: Solan, Distt: Solan
+    - Serbanera , Block: Solan, Distt: Solan
+    - Seri , Block: Solan, Distt: Solan
+    - Shadiyan , Block: Solan, Distt: Solan
+    - Shamrod , Block: Solan, Distt: Solan
+    - Shamti , Block: Solan, Distt: Solan
+    - Nouni Majhgaon , Block: Solan, Distt: Solan
+    - Parag , Block: Solan, Distt: Solan
+    - Top Ki Berh , Block: Solan, Distt: Solan
+    - Anji Matla , Block: Dharampur, Distt: Solan
+    - Badlag , Block: Dharampur, Distt: Solan
+    - Banasar , Block: Dharampur, Distt: Solan
+    - Ghadsi , Block: Dharampur, Distt: Solan
+    - Jageshu , Block: Dharampur, Distt: Solan
+    - Barian , Block: Dharampur, Distt: Solan
+    - Barotiwala , Block: Dharampur, Distt: Solan
+    - Bhawguri , Block: Dharampur, Distt: Solan
+    - Bughar Kanaita , Block: Dharampur, Distt: Solan
+    - Chamian , Block: Dharampur, Distt: Solan
+    - Chammo , Block: Dharampur, Distt: Solan
+    - Chandi , Block: Dharampur, Distt: Solan
+    - Darwan , Block: Dharampur, Distt: Solan
+    - Dhakriana , Block: Dharampur, Distt: Solan
+    - Dharampur , Block: Dharampur, Distt: Solan
+    - Ganol , Block: Dharampur, Distt: Solan
+    - Gharkalsanawar , Block: Dharampur, Distt: Solan
+    - Gulhadi , Block: Dharampur, Distt: Solan
+    - Hurang , Block: Dharampur, Distt: Solan
+    - Jabli , Block: Dharampur, Distt: Solan
+    - Jadla , Block: Dharampur, Distt: Solan
+    - Jagjeet Nagar , Block: Dharampur, Distt: Solan
+    - Kalu Jhanda , Block: Dharampur, Distt: Solan
+    - Kasauli Garkhal , Block: Dharampur, Distt: Solan
+    - Kot , Block: Dharampur, Distt: Solan
+    - Gangudi , Block: Dharampur, Distt: Solan
+    - Kotbeja , Block: Dharampur, Distt: Solan
+    - Krishan Garh , Block: Dharampur, Distt: Solan
+    - Goyla , Block: Dharampur, Distt: Solan
+    - Mandhala , Block: Dharampur, Distt: Solan
+    - Nahari , Block: Dharampur, Distt: Solan
+    - Nalka , Block: Dharampur, Distt: Solan
+    - Narayani , Block: Dharampur, Distt: Solan
+    - Patta Nali , Block: Dharampur, Distt: Solan
+    - Pratha , Block: Dharampur, Distt: Solan
+    - Surajpur , Block: Dharampur, Distt: Solan
+    - Taksal , Block: Dharampur, Distt: Solan
+    - Rauri , Block: Dharampur, Distt: Solan
+    - Baircha , Block: Nalagarh, Distt: Solan
+    - Badhokari , Block: Nalagarh, Distt: Solan
+    - Bagheri , Block: Nalagarh, Distt: Solan
+    - Baglehar , Block: Nalagarh, Distt: Solan
+    - Baheri , Block: Nalagarh, Distt: Solan
+    - Baiyala , Block: Nalagarh, Distt: Solan
+    - Bhatian , Block: Nalagarh, Distt: Solan
+    - Bhatoli Kalan , Block: Nalagarh, Distt: Solan
+    - Barian , Block: Nalagarh, Distt: Solan
+    - Baruna , Block: Nalagarh, Distt: Solan
+    - Bhogpur , Block: Nalagarh, Distt: Solan
+    - Chamdar , Block: Nalagarh, Distt: Solan
+    - Chadog , Block: Nalagarh, Distt: Solan
+    - Dabhota , Block: Nalagarh, Distt: Solan
+    - Dhang Nihli , Block: Nalagarh, Distt: Solan
+    - Dharmana , Block: Nalagarh, Distt: Solan
+    - Dhela , Block: Nalagarh, Distt: Solan
+    - Diggal , Block: Nalagarh, Distt: Solan
+    - Doli , Block: Nalagarh, Distt: Solan
+    - Bavasni , Block: Nalagarh, Distt: Solan
+    - Ghadiach , Block: Nalagarh, Distt: Solan
+    - Gholowal , Block: Nalagarh, Distt: Solan
+    - Goljamala , Block: Nalagarh, Distt: Solan
+    - Gullar Wala , Block: Nalagarh, Distt: Solan
+    - Bhiunkhri , Block: Nalagarh, Distt: Solan
+    - Haripur Sandoli , Block: Nalagarh, Distt: Solan
+    - Jagatpura , Block: Nalagarh, Distt: Solan
+    - Jagni , Block: Nalagarh, Distt: Solan
+    - Chiyachi , Block: Nalagarh, Distt: Solan
+    - Jukhari , Block: Nalagarh, Distt: Solan
+    - Karsauli , Block: Nalagarh, Distt: Solan
+    - Kashmirpura , Block: Nalagarh, Distt: Solan
+    - Khera , Block: Nalagarh, Distt: Solan
+    - Khilliyan , Block: Nalagarh, Distt: Solan
+    - Kirpalpur , Block: Nalagarh, Distt: Solan
+    - Kishanpura , Block: Nalagarh, Distt: Solan
+    - Kundlu , Block: Nalagarh, Distt: Solan
+    - Lag , Block: Nalagarh, Distt: Solan
+    - Lehi , Block: Nalagarh, Distt: Solan
+    - Lodhi Majra , Block: Nalagarh, Distt: Solan
+    - Lunas , Block: Nalagarh, Distt: Solan
+    - Majra , Block: Nalagarh, Distt: Solan
+    - Malaun , Block: Nalagarh, Distt: Solan
+    - Malhaini , Block: Nalagarh, Distt: Solan
+    - Malpur , Block: Nalagarh, Distt: Solan
+    - Manjholi , Block: Nalagarh, Distt: Solan
+    - Manlog Kalan , Block: Nalagarh, Distt: Solan
+    - Manpura , Block: Nalagarh, Distt: Solan
+    - Mastanpura , Block: Nalagarh, Distt: Solan
+    - Matuli , Block: Nalagarh, Distt: Solan
+    - Jangho , Block: Nalagarh, Distt: Solan
+    - Mitian , Block: Nalagarh, Distt: Solan
+    - Nand , Block: Nalagarh, Distt: Solan
+    - Nandpur , Block: Nalagarh, Distt: Solan
+    - Nawa Gram , Block: Nalagarh, Distt: Solan
+    - Panjehara , Block: Nalagarh, Distt: Solan
+    - Koidi , Block: Nalagarh, Distt: Solan
+    - Pole-Da-Khala , Block: Nalagarh, Distt: Solan
+    - Radiyali , Block: Nalagarh, Distt: Solan
+    - Kyar Kanaita , Block: Nalagarh, Distt: Solan
+    - Rajpura , Block: Nalagarh, Distt: Solan
+    - Ram Shahar , Block: Nalagarh, Distt: Solan
+    - Ratwari , Block: Nalagarh, Distt: Solan
+    - Sai , Block: Nalagarh, Distt: Solan
+    - Saur , Block: Nalagarh, Distt: Solan
+    - Sauri , Block: Nalagarh, Distt: Solan
+    - Suned , Block: Nalagarh, Distt: Solan
+    - Thana , Block: Nalagarh, Distt: Solan
+    - Plasi Kalan , Block: Nalagarh, Distt: Solan
+    - Bakhalag , Block: Kunihar, Distt: Solan
+    - Balera , Block: Kunihar, Distt: Solan
+    - Banoh , Block: Kunihar, Distt: Solan
+    - Barog , Block: Kunihar, Distt: Solan
+    - Basantpur , Block: Kunihar, Distt: Solan
+    - Batal , Block: Kunihar, Distt: Solan
+    - Bhumti , Block: Kunihar, Distt: Solan
+    - Chakhar , Block: Kunihar, Distt: Solan
+    - Chamayaval , Block: Kunihar, Distt: Solan
+    - Dadhogi , Block: Kunihar, Distt: Solan
+    - Kotli , Block: Kunihar, Distt: Solan
+    - Danoghat , Block: Kunihar, Distt: Solan
+    - Darla , Block: Kunihar, Distt: Solan
+    - Daseran , Block: Kunihar, Distt: Solan
+    - Dhundan , Block: Kunihar, Distt: Solan
+    - Bairal , Block: Kunihar, Distt: Solan
+    - Domehar , Block: Kunihar, Distt: Solan
+    - Barog Hanuman , Block: Kunihar, Distt: Solan
+    - Hatkot , Block: Kunihar, Distt: Solan
+    - Danwti , Block: Kunihar, Distt: Solan
+    - Devra , Block: Kunihar, Distt: Solan
+    - Kashlog , Block: Kunihar, Distt: Solan
+    - Ganagu Ghat , Block: Kunihar, Distt: Solan
+    - Kothi , Block: Kunihar, Distt: Solan
+    - Kunher , Block: Kunihar, Distt: Solan
+    - Kunihar , Block: Kunihar, Distt: Solan
+    - Giyana , Block: Kunihar, Distt: Solan
+    - Maan , Block: Kunihar, Distt: Solan
+    - Mangal , Block: Kunihar, Distt: Solan
+    - Mangu , Block: Kunihar, Distt: Solan
+    - Materni , Block: Kunihar, Distt: Solan
+    - Navgaon , Block: Kunihar, Distt: Solan
+    - Palog , Block: Kunihar, Distt: Solan
+    - Parnu , Block: Kunihar, Distt: Solan
+    - Rohan Jalana , Block: Kunihar, Distt: Solan
+    - Sanan , Block: Kunihar, Distt: Solan
+    - Sanghoi , Block: Kunihar, Distt: Solan
+    - Sanyari Mor , Block: Kunihar, Distt: Solan
+    - Sarli , Block: Kunihar, Distt: Solan
+    - Sarma , Block: Kunihar, Distt: Solan
+    - Saryanj , Block: Kunihar, Distt: Solan
+    - Shehrol , Block: Kunihar, Distt: Solan
+    - Surajpur , Block: Kunihar, Distt: Solan
+    - Plania , Block: Kunihar, Distt: Solan
+    - Sevra Chandi , Block: Kunihar, Distt: Solan
+    - Banjani , Block: Kandaghat, Distt: Solan
+    - Basha , Block: Kandaghat, Distt: Solan
+    - Bisha , Block: Kandaghat, Distt: Solan
+    - Chail , Block: Kandaghat, Distt: Solan
+    - Delgi , Block: Kandaghat, Distt: Solan
+    - Hinner , Block: Kandaghat, Distt: Solan
+    - Chawsha , Block: Kandaghat, Distt: Solan
+    - Jhajha , Block: Kandaghat, Distt: Solan
+    - Dangheel , Block: Kandaghat, Distt: Solan
+    - Kahla , Block: Kandaghat, Distt: Solan
+    - Kanair , Block: Kandaghat, Distt: Solan
+    - Kot , Block: Kandaghat, Distt: Solan
+    - Mahi , Block: Kandaghat, Distt: Solan
+    - Jaghana , Block: Kandaghat, Distt: Solan
+    - Nagali , Block: Kandaghat, Distt: Solan
+    - Kwarag , Block: Kandaghat, Distt: Solan
+    - Sakouri , Block: Kandaghat, Distt: Solan
+    - Satrol , Block: Kandaghat, Distt: Solan
+    - Mumleeg , Block: Kandaghat, Distt: Solan
+    - Sirinagar , Block: Kandaghat, Distt: Solan
+    - Paudhana , Block: Kandaghat, Distt: Solan
+    - Tundal , Block: Kandaghat, Distt: Solan
+    - Wakna , Block: Kandaghat, Distt: Solan
+    - Sayari , Block: Kandaghat, Distt: Solan
+    - Abada Barana , Block: Una, Distt: Una
+    - Ajnoli , Block: Una, Distt: Una
+    - Ajouli , Block: Una, Distt: Una
+    - Badehar , Block: Una, Distt: Una
+    - Badauli , Block: Una, Distt: Una
+    - Badsala , Block: Una, Distt: Una
+    - Bangarh , Block: Una, Distt: Una
+    - Barnoh , Block: Una, Distt: Una
+    - Basal Upper , Block: Una, Distt: Una
+    - Basoli , Block: Una, Distt: Una
+    - Batuhi , Block: Una, Distt: Una
+    - Behdala , Block: Una, Distt: Una
+    - Bharoliyan Kalan , Block: Una, Distt: Una
+    - Bhatoli , Block: Una, Distt: Una
+    - Chalola , Block: Una, Distt: Una
+    - Charatgarh , Block: Una, Distt: Una
+    - Chatara , Block: Una, Distt: Una
+    - Dangoli , Block: Una, Distt: Una
+    - Dathwara , Block: Una, Distt: Una
+    - Rampur , Block: Una, Distt: Una
+    - Dehlan Lower , Block: Una, Distt: Una
+    - Dhamandri , Block: Una, Distt: Una
+    - Arniyala Lower , Block: Una, Distt: Una
+    - Arniyala Upper , Block: Una, Distt: Una
+    - Fatehpur , Block: Una, Distt: Una
+    - Binewal , Block: Una, Distt: Una
+    - Jakhera , Block: Una, Distt: Una
+    - Jankaur , Block: Una, Distt: Una
+    - Jhalera , Block: Una, Distt: Una
+    - Jhamber , Block: Una, Distt: Una
+    - Jhurowal , Block: Una, Distt: Una
+    - Khanpur , Block: Una, Distt: Una
+    - Kotla Kalan , Block: Una, Distt: Una
+    - Kotla Kalan Upper , Block: Una, Distt: Una
+    - Kotla Khurd , Block: Una, Distt: Una
+    - Kuryala , Block: Una, Distt: Una
+    - Kuthar Kalan , Block: Una, Distt: Una
+    - Kuthar Khurd , Block: Una, Distt: Una
+    - Lalsingi , Block: Una, Distt: Una
+    - Lamlehra , Block: Una, Distt: Una
+    - Lamlehri , Block: Una, Distt: Una
+    - Madanpur , Block: Una, Distt: Una
+    - Majra , Block: Una, Distt: Una
+    - Malahat , Block: Una, Distt: Una
+    - Malukpur , Block: Una, Distt: Una
+    - Mehatpur , Block: Una, Distt: Una
+    - Nangal Salangri , Block: Una, Distt: Una
+    - Nangra , Block: Una, Distt: Una
+    - Nari , Block: Una, Distt: Una
+    - Panoh , Block: Una, Distt: Una
+    - Raipur Sahoda , Block: Una, Distt: Una
+    - Lower Basal , Block: Una, Distt: Una
+    - Samoor Kalan , Block: Una, Distt: Una
+    - Sanoli , Block: Una, Distt: Una
+    - Sasan , Block: Una, Distt: Una
+    - Sunehra , Block: Una, Distt: Una
+    - Tabba , Block: Una, Distt: Una
+    - Takka , Block: Una, Distt: Una
+    - Tiuri , Block: Una, Distt: Una
+    - Udaipur , Block: Una, Distt: Una
+    - Reinsari , Block: Una, Distt: Una
+    - Upper Dehlan , Block: Una, Distt: Una
+    - Abheypur , Block: Gagret, Distt: Una
+    - Amboa , Block: Gagret, Distt: Una
+    - Ambota , Block: Gagret, Distt: Una
+    - Amlehar , Block: Gagret, Distt: Una
+    - Babehar , Block: Gagret, Distt: Una
+    - Badhera Rajputan , Block: Gagret, Distt: Una
+    - Badhoh , Block: Gagret, Distt: Una
+    - Bhaderkali , Block: Gagret, Distt: Una
+    - Bhanjal Lower , Block: Gagret, Distt: Una
+    - Bhanjal Upper , Block: Gagret, Distt: Una
+    - Chalet , Block: Gagret, Distt: Una
+    - Dangoh Khas , Block: Gagret, Distt: Una
+    - Dangoh Khurd , Block: Gagret, Distt: Una
+    - Ramnagar , Block: Gagret, Distt: Una
+    - Deoli , Block: Gagret, Distt: Una
+    - Gagret Upper , Block: Gagret, Distt: Una
+    - Ganu Mandwara , Block: Gagret, Distt: Una
+    - Ghanari , Block: Gagret, Distt: Una
+    - Gondpur Banehra Lower , Block: Gagret, Distt: Una
+    - Gondpur Banehra Upper , Block: Gagret, Distt: Una
+    - Guglehar , Block: Gagret, Distt: Una
+    - Jadla Koeri , Block: Gagret, Distt: Una
+    - Joh , Block: Gagret, Distt: Una
+    - Kailashnagar , Block: Gagret, Distt: Una
+    - Kaloh , Block: Gagret, Distt: Una
+    - Kuneran , Block: Gagret, Distt: Una
+    - Kuthera Jaswalan , Block: Gagret, Distt: Una
+    - Loharli , Block: Gagret, Distt: Una
+    - Marwari , Block: Gagret, Distt: Una
+    - Mawa Kaholan , Block: Gagret, Distt: Una
+    - Mawa Sindhiyan , Block: Gagret, Distt: Una
+    - Nakroh , Block: Gagret, Distt: Una
+    - Nangal Jaryala , Block: Gagret, Distt: Una
+    - Oel , Block: Gagret, Distt: Una
+    - Pirthipur , Block: Gagret, Distt: Una
+    - Raipur , Block: Gagret, Distt: Una
+    - Saloh Beri , Block: Gagret, Distt: Una
+    - Tatehra , Block: Gagret, Distt: Una
+    - Sanghnei , Block: Gagret, Distt: Una
+    - Amb , Block: Amb, Distt: Una
+    - Amb Tilla , Block: Amb, Distt: Una
+    - Andora Lower , Block: Amb, Distt: Una
+    - Andora Upper , Block: Amb, Distt: Una
+    - Badhmana , Block: Amb, Distt: Una
+    - Behar Jaswan , Block: Amb, Distt: Una
+    - Bhagrah , Block: Amb, Distt: Una
+    - Bhera , Block: Amb, Distt: Una
+    - Bhatehar , Block: Amb, Distt: Una
+    - Chhaproh , Block: Amb, Distt: Una
+    - Chowar , Block: Amb, Distt: Una
+    - Churdu , Block: Amb, Distt: Una
+    - Dharmsal Mahatan , Block: Amb, Distt: Una
+    - Dharmsal Mahanta Khas , Block: Amb, Distt: Una
+    - Diayara , Block: Amb, Distt: Una
+    - Duhal Bagwala , Block: Amb, Distt: Una
+    - Duhal Bhatwala , Block: Amb, Distt: Una
+    - Dhusara , Block: Amb, Distt: Una
+    - Ghangret , Block: Amb, Distt: Una
+    - Gindpur , Block: Amb, Distt: Una
+    - Hamboli , Block: Amb, Distt: Una
+    - Jawehad , Block: Amb, Distt: Una
+    - Jawal , Block: Amb, Distt: Una
+    - Jawar , Block: Amb, Distt: Una
+    - Karluhi , Block: Amb, Distt: Una
+    - Katohar Kalan , Block: Amb, Distt: Una
+    - Katohar Khurd , Block: Amb, Distt: Una
+    - Kharoh , Block: Amb, Distt: Una
+    - Kuthera Kherla , Block: Amb, Distt: Una
+    - Ladoli , Block: Amb, Distt: Una
+    - Lohara Lower , Block: Amb, Distt: Una
+    - Lohara Upper , Block: Amb, Distt: Una
+    - Mairi Khas , Block: Amb, Distt: Una
+    - Mandholi , Block: Amb, Distt: Una
+    - Mubarik Pur , Block: Amb, Distt: Una
+    - Nandpur , Block: Amb, Distt: Una
+    - Kathiari , Block: Amb, Distt: Una
+    - Nehri Noranga , Block: Amb, Distt: Una
+    - Polian Porihitan , Block: Amb, Distt: Una
+    - Pramb , Block: Amb, Distt: Una
+    - Rajpur Jaswan , Block: Amb, Distt: Una
+    - Sapori , Block: Amb, Distt: Una
+    - Satother , Block: Amb, Distt: Una
+    - Nari Chintpurni , Block: Amb, Distt: Una
+    - Shiv Pur , Block: Amb, Distt: Una
+    - Sidh Chalet , Block: Amb, Distt: Una
+    - Suri , Block: Amb, Distt: Una
+    - Takarla , Block: Amb, Distt: Una
+    - Thathal , Block: Amb, Distt: Una
+    - Ripoh Missaran , Block: Amb, Distt: Una
+    - Tayai , Block: Amb, Distt: Una
+    - Ambehra Dheeraj , Block: Bangana, Distt: Una
+    - Arlu Khas , Block: Bangana, Distt: Una
+    - Baduhi , Block: Bangana, Distt: Una
+    - Beriyan , Block: Bangana, Distt: Una
+    - Balh , Block: Bangana, Distt: Una
+    - Bohru , Block: Bangana, Distt: Una
+    - Budhan , Block: Bangana, Distt: Una
+    - Budhwar , Block: Bangana, Distt: Una
+    - Chamyari , Block: Bangana, Distt: Una
+    - Changer , Block: Bangana, Distt: Una
+    - Cholli , Block: Bangana, Distt: Una
+    - Chaproh Kalan , Block: Bangana, Distt: Una
+    - Chauki Khas , Block: Bangana, Distt: Una
+    - Dihar , Block: Bangana, Distt: Una
+    - Dhanet , Block: Bangana, Distt: Una
+    - Diyungli , Block: Bangana, Distt: Una
+    - Dhundla , Block: Bangana, Distt: Una
+    - Dohgi , Block: Bangana, Distt: Una
+    - Hatli Kesru , Block: Bangana, Distt: Una
+    - Jasana , Block: Bangana, Distt: Una
+    - Jol , Block: Bangana, Distt: Una
+    - Karmali , Block: Bangana, Distt: Una
+    - Kharyalta , Block: Bangana, Distt: Una
+    - Lathiani , Block: Bangana, Distt: Una
+    - Malangar , Block: Bangana, Distt: Una
+    - Mandli , Block: Bangana, Distt: Una
+    - Momaniar , Block: Bangana, Distt: Una
+    - Muchhali , Block: Bangana, Distt: Una
+    - Palahta , Block: Bangana, Distt: Una
+    - Piplu , Block: Bangana, Distt: Una
+    - Raipur , Block: Bangana, Distt: Una
+    - Sihana , Block: Bangana, Distt: Una
+    - Sohari , Block: Bangana, Distt: Una
+    - Sukriyal , Block: Bangana, Distt: Una
+    - Takoli , Block: Bangana, Distt: Una
+    - Tanoh , Block: Bangana, Distt: Una
+    - Thana Kalan , Block: Bangana, Distt: Una
+    - Thahra , Block: Bangana, Distt: Una
+    - Tihra , Block: Bangana, Distt: Una
+    - Proian Kalan , Block: Bangana, Distt: Una
+    - Badhera , Block: Haroli, Distt: Una
+    - Baliwal , Block: Haroli, Distt: Una
+    - Bathri , Block: Haroli, Distt: Una
+    - Bathu , Block: Haroli, Distt: Una
+    - Batkalan , Block: Haroli, Distt: Una
+    - Bhadiyaran , Block: Haroli, Distt: Una
+    - Beetan , Block: Haroli, Distt: Una
+    - Bhadouri , Block: Haroli, Distt: Una
+    - Bhadsali , Block: Haroli, Distt: Una
+    - Chandpur , Block: Haroli, Distt: Una
+    - Chattarpur , Block: Haroli, Distt: Una
+    - Chhetran , Block: Haroli, Distt: Una
+    - Dhrampur , Block: Haroli, Distt: Una
+    - Dulehar , Block: Haroli, Distt: Una
+    - Ghaluwal , Block: Haroli, Distt: Una
+    - Bhadsali Har , Block: Haroli, Distt: Una
+    - Gondpur Bulla , Block: Haroli, Distt: Una
+    - Gondpur Jaichand , Block: Haroli, Distt: Una
+    - Halera Vilna , Block: Haroli, Distt: Una
+    - Haroli , Block: Haroli, Distt: Una
+    - Hira Nagar , Block: Haroli, Distt: Una
+    - Hiran , Block: Haroli, Distt: Una
+    - Ispur , Block: Haroli, Distt: Una
+    - Kangar , Block: Haroli, Distt: Una
+    - Karampur , Block: Haroli, Distt: Una
+    - Khad , Block: Haroli, Distt: Una
+    - Kungrat , Block: Haroli, Distt: Una
+    - Kutharbeet , Block: Haroli, Distt: Una
+    - Lalri , Block: Haroli, Distt: Una
+    - Lower Bhadera , Block: Haroli, Distt: Una
+    - Lower Panjawar , Block: Haroli, Distt: Una
+    - Nagnoli , Block: Haroli, Distt: Una
+    - Nangal Khurd , Block: Haroli, Distt: Una
+    - Palkawah , Block: Haroli, Distt: Una
+    - Pandoga , Block: Haroli, Distt: Una
+    - Panjawar , Block: Haroli, Distt: Una
+    - Poliyan Beet , Block: Haroli, Distt: Una
+    - Pubowal , Block: Haroli, Distt: Una
+    - Saloh , Block: Haroli, Distt: Una
+    - Singa , Block: Haroli, Distt: Una
+    - Roda , Block: Haroli, Distt: Una
+    - Sansowal , Block: Haroli, Distt: Una
+    - Panchayat Chalhog , Development Block Totu, District Shimla
+    - Panchayat Girab, Development Block Totu, District Shimla
+    - Panchayat Ghandal , Development Block Totu, District Shimla
+    - Panchayat Totu/Badhai , Development Block Totu, District Shimla
+    - Panchayat Janol, Development Block Totu, District Shimla
+    - Panchayat Piplidhar , Development Block Totu, District Shimla
+    - Panchayat Shoghi, Development Block Totu, District Shimla
+    - Panchayat Sangti, Development Block Totu, District Shimla
+    - Panchayat Sanarsa, Development Block Rampur, District Shimla
+    - Panchayat Bonda, Development Block Rampur, District Shimla
+    - Panchayat Mashnoo, Development Block Rampur, District Shimla
+    - Panchayat Funja, Development Block Rampur, District Shimla
+    - Panchayat Ganvi, Development Block Rampur, District Shimla
+    - Panchayat  Kandar, Development Block Sunder Nagar, District Mandi
+    - Panchayat Beena, Development Block Sunder Nagar, District Mandi
+    - Panchayat  Kinder, Development Block Sunder Nagar, District Mandi
+    - Panchayat Kandhi Bari, Development Block Sunder Nagar, District Mandi
+    - Panchayat Gayog, Development Block Sunder Nagar, District Mandi
+    - Panchayat Bajihan, Development Block Sunder Nagar, District Mandi
+    - Panchayat Shegal, Development Block Sunder Nagar, District Mandi
+    - Panchayat Tuman, Development Block Karsog, District Mandi
+    - Panchayat Kao, Development Block Karsog, District Mandi
+    - Panchayat Thach, Development Block Karsog, District Mandi
+    - Panchayat Kufridhar, Development Block Karsog, District Mandi
+    - Panchayat Nahvidhar, Development Block Karsog, District Mandi
+    - Panchayat Baruhi, Development Block Nurpur, District Kangra
+    - Panchayat Simbli, Development Block Nurpur, District Kangra
+    - Panchayat Basa, Development Block Nurpur, District Kangra
+    - Panchayat Giora, Development Block Nurpur, District Kangra
+    - Panchayat Giora, Development Block Nurpur, District Kangra
+    - Panchayat Pucca Talla, Development Block Nurpur, District Kangra, Himachal Pradesh
+    - Bah Panchayat, Block Drang, District Mandi, H.P.
+    - Cheli Panchayat, Block Drang, District Mandi, H.P.
+    - Kajotdhar Panchayat, Block Drang, District Mandi, H.P.
+    - Khalel Panchayat, Block Drang, District Mandi, H.P.
+    - Jalpehad Panchayat, Block Drang, District Mandi, H.P.
+    - Andrad Panchayat,  Development Block Dharamshala, District Kangra
+    - Rasehad Panchayat,  Development Block Dharamshala, District Kangra
+    - Shila Bhuted Panchayat , Development Block Dharamshala, District Kangra
+    - Panchayat secretary , Gram Panchayat Fagdi development Block Mehla , District Chamba
+    - Panchayat secretary , Gram Panchayat Kumharka development Block Mehla , District Chamba
+    - Panchayat secretary , Gram Panchayat Tapoon development Block Mehla , District Chamba
+    - Panchayat secretary , Gram Panchayat Dhimla development Block Mehla , District Chamba
+    - Panchayat secretary , Gram Panchayat Gaan development Block Mehla , District Chamba
+    - Gram Panchayat Chalhog , Block Gopalpur , District Mandi , H.P
+    - Gram Panchayat Guhmu , Block Gopalpur , District Mandi , H.P
+    - Gram Panchayat Rissan , Block Gopalpur , District Mandi , H.P
+    - Gram Panchayat  Thanna , Block Gopalpur , District Mandi , H.P
+    - Gram Panchayat Upper Barot , Block Gopalpur , District Mandi , H.P
+    - Gram Panchayat kamlad, Block Nahan , District Sirmour , H.P
+    - Gram Panchayat Bhungrani , Block Ponata Sahib , District Sirmour , H.P
+    - Gram Panchayat Phatehpur , Block Ponata Sahib , District Sirmour , H.P
+    - Gram Panchayat Melio, Block Ponata Sahib , District Sirmour , H.P
+    - Gram Panchayat Kyarda, Block Ponata Sahib , District Sirmour , H.P
+    - Gram Panchayat Bharli Agro, Block Ponata Sahib , District Sirmour , H.P
+    - Gram Panchayat Bhaila , Block Ponata Sahib , District Sirmour , H.P
+    - Gram Panchayat Adward, Block Ponata Sahib , District Sirmour , H.P
+    - Gram Panchayat Katwari Bhagrat, Block Ponata Sahib , District Sirmour , H.P
+    - Gram Panchayat Gozer Adayan, Block Ponata Sahib , District Sirmour , H.P
+    - Gram Panchayat Guruwala Singhpur, Block Ponata Sahib , District Sirmour , H.P
+    - Gram Deed Ghalut, Block Pachhad, District Sirmour , H.P
+    - Secretary Gram Panchayat Banouna, Block Pachhad, District Sirmour , H.P
+    - Gram Panchayat Sheena, Block Pachhad, District Sirmour , H.P
+    - Gram Panchayat Dharoti , Block Pachhad, District Sirmour , H.P
+    - Gram Panchayat Punner Dhar, Block Sangrah, District Sirmour , H.P
+    - Gram Panchayat Bhaun Kadiyana, Block Sangrah, District Sirmour , H.P
+    - Gram Panchayat Chhou Bhogar, Block Sangrah, District Sirmour , H.P
+    - Gram Panchayat Dhanach, Block Rajgarh, District Sirmour , H.P
+    - Gram Panchayat Chandol, Block Rajgarh, District Sirmour , H.P
+    - Gram Panchayat Kudu Lawana, Block Rajgarh, District Sirmour , H.P
+    - Gram Panchayat Dahar, Block Shillai, District Sirmour , H.P
+    - Gram Panchayat Lani Borad, Block Shillai, District Sirmour , H.P
+    - Gram Panchayat Dharwa, Block Shillai, District Sirmour , H.P
+    - Gram Panchayat Nanwa Bhatward, Block Shillai, District Sirmour , H.P
+    - Gram Panchayat Bambal, Block Shillai, District Sirmour , H.P
+    - Gram Panchayat Bidla Digwa, Block Shillai, District Sirmour , H.P
+    - Gram Panchayat Shamah Pamta, Block kamrau, District Sirmour , H.P
+    - Gram Panchayat Mashu, Block Kamrau, District Sirmour , H.P
+    - Gram Panchayat Guddi Manpur, Block Kamrau, District Sirmour , H.P
+    - Gram Panchayat Baldwa Bohal Khuir, Block Kamrau, District Sirmour , H.P
+    - Secretary, Gram Panchayat Brahmpur, Block Gagret,
+  - Zila Parishad
+    - Zila Parishad Hamirpur
+    - Zila Parishad Bilaspur
+    - Zila Parishad Solan
+    - Zila Parishad Shimla
+    - Zila Parishad Kullu
+    - Zila Parishad Chamba
+    - Zila Parishad Kinnaur
+    - Zila Parishad Sirmour
+    - Zila Parishad Una
+    - Zila Parishad Kangra
+    - Zila Parishad Mandi
+    - Zila Parishad Lahaul-Spiti
+
+</details>
+
+<details>
+  <summary><strong>Planning Department</strong></summary>
+
+  - Secretariat
+    - Planning Section, H.P. Secretariat, Shimla-02
+  - Directorate/HQ/HOD
+    - Planning Department Yojna Bhavan, Shimla-02
+  - District/Regional/Zone/Other
+    - District Planning Officer, Bilaspur, District Planning cell, D.C. Office, Bilaspur
+    - District Planning Officer, Chamba, District Planning cell, D.C. Office, Chamba
+    - District Planning Officer, Hamirpur, District Planning cell, D.C. Office, Hamirpur
+    - District Planning Officer, Kangra, District Planning cell, D.C. Office, Kangra
+    - District Planning Officer, Kullu, District Planning cell, D.C. Office, Kullu
+    - District Planning Officer, Mandi, District Planning cell, D.C. Office, Mandi
+    - District Planning Officer, Shimla, District Planning cell, D.C. Office, Shimla
+    - District Planning Officer, Sirmour, District Planning cell, D.C. Office, Sirmour
+    - District Planning Officer, Solan, District Planning cell, D.C. Office, Solan
+    - District Planning Officer, Una, District Planning cell, D.C. Office, Una
+
+</details>
+
+<details>
+  <summary><strong>Printing &amp; Stationery Department</strong></summary>
+
+  - Secretariat
+    - Printing & Stationery, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - Printing & Stationery Deptt. H.P. Shimla-5
+
+</details>
+
+<details>
+  <summary><strong>Prisons</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Directorate of Prisons & Correctional Services, H.P.
+  - District/Regional/Zone/Other
+    - Sub Jail Nurpur, Kangra
+    - MC Jail Kanda Shimla
+    - Shimla
+    - Solan
+    - Sirmour
+    - Bilaspur
+    - Mandi
+    - Kullu
+    - Kangra
+    - Hamirpur
+    - Una
+    - Chamba
+    - Sub Jail Nalagarh
+    - Sub Jail Kalpa
+
+</details>
+
+<details>
+  <summary><strong>Prosecution</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Directorate, Prosecution, H.P.
+  - District/Regional/Zone/Other
+    - Shimla
+    - Solan
+    - Sirmour
+    - Bilaspur
+    - Mandi
+    - Kullu
+    - Kangra
+    - Hamirpur
+    - Una
+    - Chamba
+    - Kinnaur
+    - District Attorney Forest Shimla
+    - Delhi, HP Legal Cell
+
+</details>
+
+<details>
+  <summary><strong>Public Works Department (PWD)</strong></summary>
+
+  - Secretariat
+    - PWD-A Section, H.P. Secretariat
+    - PWD-B Section,H. P. Secretariat
+    - PWD-C Section, H.P. Secretariat
+  - Directorate/HQ/HOD/E-in-C
+    - Registrar O/o Engineer -in-Chief, HP PWD, Nigam Vihar, Shimla-02
+    - Executive Engineer (Tech.& Design)(HPRIDC) O/o Chief Engineer-cum-Project Director, SRP, HPRIDC, Nirman Bhawan, Nigam Vihar Shimla-02
+    - General Manager-cum-Financial Advisor, HPRIDC, O/o New Himrus Building Circular Road Shimla-171001
+    - Executive Engineer (Quality Control & Design), O/o E-in-Chief (Q. Control), HP, PWD, Nigam Vihar, Shimla-02
+    - Executive Engineer (Design), O/o Chief Engineer (CZ) HPPWD,Mandi
+    - Executive Engineer (Design), O/o Chief Engineer (NZ)HPPWD, Dharamshala
+    - Executive Engineer(D-II), O/o Chief Engineer (H.Z.) HPPWD, Hamirpur
+    - Executive Engineer(D), O/o Superintending HP, PWD, Joginder Nagar Circle, Joginder Nagar. HPPWD, Jogindernagar
+    - Executive Engineer (Design),  O/o Chief Engineer (NH) HPPWD Nigam Vihar, Shimla-02
+  - National Highway Circle Shimla
+    - O/o Superintending Engineer, NationalHighway Circle, HPPWD,  Shimla-3.
+    - HPPWD,National Highway,  Divn. Rampur.
+    - HPPWD,National Highway,  Divn. Solan
+    - HPPWD,National Highway,  Divn. Nahan
+    - HPPWD,National Highway,  Divn. Theog
+  - National Highway Circle Shahpur
+    - O/O Superintending Engineer, National Highway Circle, HP,PWD,  Shahpur.
+    - O/O HP,PWD, National Highway,  DivnJogindernagar.
+    - O/O HP,PWD, National Highway,DivnPandoh
+    - O/O HP,PWD, National Highway, Divn Hamirpur.
+    - O/O HP,PWD, National Highway, Divn Chamba.
+  - Architectural wing
+    - O/O Chief Architect, HPPWD,Shimla-2.
+    - O/O Architectural wing, HP, PWD at Mandi.
+    - O/O Architectural wing, HP, PWD at Dharamshala.
+  - 1st Circle, Mandi
+    - O/O Superintending Engineer, 1st Circle, HP,PWD Mandi .
+    - O/O Executive Engineer, HP, PWD Division No-I, Mandi.
+    - O/O Executive Engineer, HP,PWD  Mandi Division No-II, Mandi.
+    - O/O Executive Engineer HP,PWD,Karsog Division,Karsog.
+    - O/O Executive Engineer HP,PWD Sundernagar Division,Sundernagar.
+    - O/O Executive Engineer HP, PWD,  Gohar Division, Gohar.
+    - O/O Executive Engineer HP, PWD,  Seraj at Janjehli Division, Seraj at Janjehli
+    - O/O Executive Engineer HP, PWD,  NerchowkDivisionNerchowk
+    - HP PWD Division Thalout (District Mandi)
+  - 3rd Circle, Solan
+    - O/O S.E. 3rd   Circle, HP,PWD, Solan.
+    - O/O Executive EngineerHP,PWD Solan Division, Solan
+    - O/O Executive Engineer, HP,PWDKasauli Division ,Kasauli.
+    - O/O Executive Engineer,  HP,PWD Nalagarh Division, Nalagarh
+    - O/O Executive Engineer,  HP,PWD Arki Division,Arki
+  - 4th Circle, Shimla
+    - O/O S.E. 4th  Circle, HP,PWD, Shimla
+    - O/O Executive Engineer, HP,PWD Shimla Division No-I, Shimla.
+    - O/O Executive Engineer, HP,PWD Dhami Division,Halog
+    - O/O Executive Engineer, HP,PWD Shimla Division No-III, Shimla.
+    - O/O Executive Engineer, HP,PWD Theog Division, Theog.
+    - O/O Executive Engineer, HP,PWD Chopal, Division Chopal
+  - 5th Circle, Palampur
+    - O/O S.E. 5th  Circle, HP,PWD, Palampur.
+    - O/O Executive Engineer Dharamshala Division HP,PWD, Dharamshala
+    - O/O Executive Engineer HP,PWD, Palampur Division, Palampur
+    - O/O Executive EngineerHP,PWD Kangra Division, Kangra.
+    - O/O Executive Engineer HP,PWD, Division Baijnath.
+    - O/O Executive Engineer HP, PWD,  JaisinghpurDivision
+    - O/O Executive Engineer HP, PWD, TandaDivision.
+    - O/O Executive Engineer HP, PWD,BhawarnaDivisionBhawarna
+    - HP PWD Shahpur Division Shahpur, Kangra, H.P.
+  - 6th Circle, Kullu
+    - For O/O S.E. 6th  Circle, HP,PWD, Kullu.
+    - O/O Executive Engineer HP,PWD Kullu Division No-I Kullu
+    - O/O Executive Engineer, Kullu Division No-II, Kullu.
+    - O/O Executive Engineer HP,PWD,ChenabValley Division, Udaipur
+    - O/o Executive Engineer HP, PWD, Manali Division
+  - 7th Circle, Dalhousie
+    - 7th Circle, HP,PWD, Dalhousie
+    - Chamba Division, Chamba.
+    - PWD Salooni Division , Salooni
+    - PWD Dalhousie Division, Dalhousie
+    - PWD Pangi Division at Killar
+    - Bharmour Division,Bharmour
+    - PWD, Tissa Division
+    - HP PWD   Division Chowari, Chamba
+  - 8th Circle, Hamirpur
+    - O/O S.E. 8th Circle, HP,PWD,  Hamirpur.
+    - O/OExecutive Engineer HP,PWD, Hamirpur Division,  Hamirpur.
+    - O/O Executive EngineerHP,PWD,Barsar Division,Barsar.
+    - O/O Executive Engineer HP,PWD Tauni Devi Division,Tauni Devi
+    - O/O Executive Engineer HP,PWD  Bhoranj Division, Bhoranj
+    - HPPWD Division Nadaun (HPPWD Sub Division Nadaun & Dhaneta )
+  - 9th Circle, Nurpur
+    - O/O S.E., 9th Circle, HP, PWD, Nurpur.
+    - O/O XEN,  HP,PWD, Nurpur Division, Nurpur.
+    - O/O Executive Engineer HP,PWDFatehpur Division, Fatehpur.
+    - O/O Executive Engineer, HP,PWDJawali Division, Jawali.
+    - O/O Executive Engineer, HP,PWD IndoraDivision, Indora
+  - 10th Circle, Bilaspur
+    - O/O S.E., 10thCricle, HP, PWD, Bilaspur.
+    - O/O Executive Engineer, HP,PWD Bilaspur Division No-I, Bilaspur.
+    - O/O Executive Engineer HP,PWD Bilaspur Division No-II, Bilaspur.
+    - O/O Executive Engineer HP,PWD, Ghumarwin Division, Ghumarwin.
+    - HP PWD Division Jhandutta ( HPPWD Sub-Division Jhandutta, Berthin & Kaolal)
+  - 11th Circle, Rampur
+    - O/O S.E.,11th Circle, HP, PWD, Rampur.
+    - O/O Executive Engineer, HP,PWD Rampur division, Rampur.
+    - O/O Executive Engineer, HP,PWD Kumarsain division, Kumarsain.
+    - O/O Executive Engineer, HP,PWD Kalpa Division, Kalpa.
+    - O/O Executive Engineer, HP,PWDBhawanagar Division, Bhawanagar (Distt. Kinnaur) (Karcham)
+    - O/OExecutive Engineer, HP,PWDSpitiDivn. atKaza.
+    - O/OExecutive Engineer, HP,PWD Outer Saraj Division Nirmand (Distt- Kullu)
+  - 12th Circle, Nahan
+    - O/O S.E., 12th Circle, HP, PWD, Nahan.
+    - O/O Executive Engineer, HP,PWD, Nahan Division, Nahan.
+    - O/O Executive Engineer HP,PWD Poanta Division, Poanta Sahib.
+    - O/O Executive Engineer, HP,PWDRajgarh Division, Rajgarh.
+    - O/O Executive Engineer, HP,PWDSangarh Division, Sangarh.
+    - O/O Executive Engineer, HP, PWD, Shillai Division, Shillai.
+  - 14th Circle, Rohroo
+    - O/O S.E., 14th Circle, HP, PWD, Rohru.
+    - O/O Executive Engineer, HP,PWDRohru Division, Rohru.
+    - O/O Executive Engineer, HPPWD, Jubbal Division, Jubbal.
+    - O/O Executive Engineer, HP,PWDDodraKawar Division, DodraKawar.
+    - O/O Executive Engineer, HP,PWD, Kotkhai Division, Kotkhai.
+  - 15th Circle, Una
+    - O/O Superintending Engineer. 15th Circle, HP, PWD, Una.
+    - O/O Executive Engineer HP,PWD Una Division, Una.
+    - O/O Executive Engineer HP,PWD, BanganaDivn, Bangana.
+    - O/O Executive Engineer HP,PWDBharwainDivn., Bharwain.
+    - HPPWD, Division , Daulatpur Chowk, Una
+  - Superintending Engineer,  Joginder Nagar Circle
+    - O/O Executive Engineer(D)HP, PWD, Joginder Nagar Circle, Joginder Nagar.
+    - O/O Executive EngineerHP, PWD, Joginder Nagar Circle, Joginder Nagar.
+  - Electrical Circle, Shimla
+    - O/O Chief Engineer, Electrical Circle, HP, PWD, Kasumpti, Shimla-171 009.
+    - O/O Executive Engineer, HP, PWD,Electrical Divn NO-I, Shimla.
+    - O/O Executive Engineer HP, PWD, Electrical Divn. No-II, Shimla.
+    - O/OExecutive Engineer HP, PWDElectrical Divn. Mandi
+  - 2nd Electrical Circle, Dharamshala
+    - Executive Engineer(D) O/O Superintending Engineer, 2nd Electrical Circle, HP, PWD, Dharamshala.
+    - Executive Engineer HP,PWD,Electrical  Divn. Una
+    - Executive Engineer HP,PWD ,Electrical  Divn Palampur.
+  - 1st Mechanical Circle, Shimla
+    - O/O Superintending Engineer, Mechnical Circle, HP,PWD, Dhalli,Shimla-12.
+    - O/OExecutive Engineer(Mech.), HP,PWD, Divn. Dhalli, Shimla-12
+    - O/OExecutive Engineer HP,PWD ,MechanicalDivn Rampur.
+    - O/OExecutive Engineer HP,PWD ,MechanicalDivnRohroo.
+    - O/OExecutive Engineer HP,PWD ,Mechanical Division Bilaspur.
+  - 2nd Mechanical Circle,  Dharamshala
+    - O/O Superintending Engineer, 2nd Mechanical Circle, HP, PWD, Dharamshala.
+    - O/O Executive Engineer HP,PWD ,MechanicalDivnShamshi,Kullu
+    - O/O Executive Engineer HP,PWD ,MechanicalDivnDharamshala.
+  - Arbitration Circle, Solan
+    - O/O Superintending Engineer Arbitration Circle, HP,PWD, Solan.
+  - Land Acquisition Officer (SZ) Shimla
+    - O/O Land Acquisition Officer, HP,PWD, Winter Field,  Shimla
+  - Land Acquisition Officer (CZ) Mandi
+    - O/O Land Acquisition Officer, HP,PWD Mandi
+  - Land Acquisition Officer (NZ) Kangra
+    - O/O Land Acquisition Officer, (NZ) HP,PWD , Kangra.
+  - HPPWD, Circle Dehra
+    - O/O Executive Engineer, HP,PWD Dehra Gopipur Division, Dehra Gopipur.
+    - O/O Executive Engineer, HP,PWDKotla-Behar Division, Kotla-Behar.
+    - O/o Superintending Engineer, HPPWD Circle Dehra, District Kangra, H.P.
+    - HPPWD Division Jawalamukhi, District Kangra, H.P.
+  - HPPWD, Circle Dharampur
+    - O/O Executive Engineer HP,PWD  Sarkaghat Division, Sarkaghat.
+    - O/O Executive Engineer HP,PWD Dharampur Division Dharampur
+    - O/o Superintending Engineer, HPPWD Circle Dharmapur, District Mandi, H.P.
+  - Division Horticulture
+    - HP PWD Division Horticulture ( HPPWD Sub-Division Solan , Nirth (Rampur), Bilaspur & Pandoh (Mandi)
+
+</details>
+
+<details>
+  <summary><strong>Redressal of Public Grievance(RPG)</strong></summary>
+
+  - Secretariat
+    - PIO, Redressal of Public Grievances Section H.P. Secretariat Shimla171002
+
+</details>
+
+<details>
+  <summary><strong>Revenue</strong></summary>
+
+  - Secretariat
+    - Revenue-A Section, H.P. Secretariat, Shimla-02
+    - Revenue-B Section, H.P. Secretariat, Shimla-02
+    - Revenue-C and Relief and Rehabilitation Section, H.P. Secretariat, Shimla-02
+    - Revenue-Diss. Management Cell, H.P. Secretariat, Shimla-02
+    - Revenue Project Cell, H.P. Secretariat, Shimla-02
+    - Revenue-D Section, H.P. Secretariat, Shimla-02
+    - Revenue Stamp Cell, H.P. Secretariat, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Ropeways and Rapid Transport System Development Corporation</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Ropeways and Rapid Transport System Development Corporation
+
+</details>
+
+<details>
+  <summary><strong>Rural Development</strong></summary>
+
+  - Secretariat
+    - Rural Development Section, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - Deputy Director (Stat) RDD State H.Q. Shimla-09
+    - XEN RDD State H.Q. Shimla-09
+    - Administrative Officer, RDD State H.Q. Shimla-09
+    - CD-I Branch RDD State H.Q. Shimla-09
+    - SBM-G Cell RDD State H.Q. Shimla-09
+    - SLMC RDD State H.Q. Shimla-09
+    - MGNREGA Cell RDD State H.Q. Shimla-09
+    - CD-II,RDD,State H.Q. Shimla
+    - CD-III RDD, State H.Q. Shimla
+    - Budget,RDD,State H.Q. Shimla
+    - SLNA,RDD,State H.Q. Shimla
+  - District/DRDA
+    - DRDA Bilaspur
+    - DRDA Chamba
+    - DRDA Hamirpur
+    - DRDA Kangra
+    - DRDA Mandi
+    - DRDA Shimla
+    - DRDA Sirmour
+    - DRDA Solan
+    - DRDA Una
+    - DRDA, Kinnaur
+    - DRDA Kullu
+    - DRDA Lahaul & Spiti
+  - Block
+    - Block Sadar, Bilaspur
+    - Block Jhandutta, Bilaspur
+    - Block Ghumarwin, Bilaspur
+    - Block Naina Devi, Bilaspur
+    - Block Mehla, Chamba
+    - Block Chamba, Chamba
+    - Block Tissa, Chamba
+    - Block Salooni, Chamba
+    - Block Bhatiyat, Chamba
+    - Block Bharmour, Chamba
+    - Block Pangi, Chamba
+    - Block Sujanpur Tihra, Hamirpur
+    - Block Bijhri, Hamirpur
+    - Block Nadaun, Hamirpur
+    - Block Bhoranj, Hamirpur
+    - Block Hamirpur, Hamirpur
+    - Block Bamsan, Hamirpur
+    - Block N. Surian, Kangra
+    - Block Indora, Kangra
+    - Block Nurpur, Kangra
+    - Block Fatehpur, Kangra
+    - Block Pragrpur, Kangra
+    - Block Dehra, Kangra
+    - Block Bhawarna, Kangra
+    - Block Panchrukhi, Kangra
+    - Block Lambagaon, Kangra
+    - Block Baijnath, Kangra
+    - Block Kangra, Kangra
+    - Block N. Bagwan, Kangra
+    - Block N. Rait, Kangra
+    - Block Sullah, Kangra
+    - Block Dharamshala, Kangra
+    - Block Kalpa
+    - Block Kullu
+    - Block Ani
+    - Block Banjar
+    - Block Nirmand
+    - Block Naggar
+    - Block Kaza
+    - Block Chauntra, Mandi
+    - Block Balh, Mandi
+    - Block Karsog, Mandi
+    - Block Dharampur, Mandi
+    - Block Drang, Mandi
+    - Block Gopalpur, Mandi
+    - Block Sundernagar, Mandi
+    - Block Sadar, Mandi
+    - Block Gohar, Mandi
+    - Block Seraj, Mandi
+    - Block Balichowki, Mandi
+    - Block Mashobra, Shimla
+    - Block Basantpur, Shimla
+    - Block Rohru, Shimla
+    - Block Theog, Shimla
+    - Block Rampur, Shimla
+    - Block Nankhari, Shimla
+    - Block Narkanda, Shimla
+    - Block Pachhad, Sirmour
+    - Block Sangrah, Sirmour
+    - Block Paonta, Sirmour
+    - Block Solan, Solan
+    - Block Nalagarh, Solan
+    - Block Dharampur, Solan
+    - Block Kandaghat, Solan
+    - Block Una, Una
+    - Block Amb, Una
+    - Block Gagret, Una
+    - Block Bangana, Una
+    - Block Haroli, Una
+    - Block Nichar, Kinnaur
+    - Block Bhunter, Kullu
+    - Block Keylong, Lahaul & Spiti
+    - Block Nihari, Mandi
+    - Block Churag, Mandi
+    - Block Dhanotu, Mandi
+    - Block Chopal, Shimla
+    - Block Jubbal, Shimla
+    - Block Chhohara, Shimla
+    - Block Kupvi, Shimla
+    - Block Kothkhai, Shimla
+    - Block Totu, Shimla
+    - Block Nahan, Shimla
+    - Block Shillai, Sirmour
+    - Block Rajgarh, Sirmour
+    - Block Tilordhar, Sirmour
+    - Block Kunihar, Solan
+    - Block Badoh, Kangra
+    - Block Khundiya, Kangra
+    - Block Dadahu,(Sirmour)
+  - Others
+    - NRLM Khalini Shimla
+
+</details>
+
+<details>
+  <summary><strong>Sainik Welfare Department</strong></summary>
+
+  - Secretariat
+    - Sainik Welfare Section, H.P. Secretariat, Shimla-02
+  - Directorate/HQ/HOD
+    - Directorate Sainik Welfare Department, Hamirpur
+  - District/Regional/Zone/Other
+    - Shimla
+    - Solan
+    - Sirmour
+    - Bilaspur
+    - Mandi
+    - Kullu
+    - Kangra
+    - Hamirpur
+    - Una
+    - Chamba
+
+</details>
+
+<details>
+  <summary><strong>Samagra Shiksha</strong></summary>
+
+  - Directorate/HQ/HOD
+    - State Project Office, Samagra Shiksha, H.P.
+  - District/Regional/Zone/Other
+    - Principal District Institute of Education & Training (DIET)-cum-District Project Officer, Samagra Shikasha, District Bilaspur at Jukhala, Himachal Pradesh-174033
+    - Principal District Institute of Education & Training (DIET)-cum-District Project Officer, Samagra Shikasha, District Chamba at Saru, Himachal Pradesh - 176316
+    - Principal District Institute of Education & Training (DIET)-cum-District Project Officer, Samagra Shikasha, District Hamipur at Gauna Karaur , Himachal Pradesh - 177301,
+    - Principal District Institute of Education & Training (DIET)-cum-District Project Officer, Samagra Shikasha, District Kangra , Dharamshala  , Himachal Pradesh - 176215.
+    - Principal District Institute of Education & Training (DIET)-cum-District Project Officer, Samagra Shikasha, District kinnaur at Reckong Peo , Himachal Pradesh - 172107
+    - Principal District Institute of Education & Training (DIET)-cum-District Project Officer, Samagra Shikasha, District Kullu at Jarad, Himachal Pradesh - 172107.
+    - Principal District Institute of Education & Training (DIET)-cum-District Project Officer, Samagra Shikasha, District Lahaul Spiti at tandi , Himachal Pradesh - 175132.
+    - Principal District Institute of Education & Training (DIET)-cum-District Project Officer, Samagra Shikasha, District Mandi , Himachal Pradesh - 175001.
+    - Principal District Institute of Education & Training (DIET)-cum-District Project Officer, Samagra Shikasha, District  Shimla at Shamlaghat, Himachal Pradesh - 175001.
+    - Principal District Institute of Education & Training (DIET)-cum-District Project Officer, Samagra Shikasha, District Sirmour , at Nahan , Himachal Pradesh - 173001.
+    - Principal District Institute of Education & Training (DIET)-cum-District Project Officer, Samagra Shikasha, District Solan at Kotlanala , Himachal Pradesh - 173212.
+    - Principal District Institute of Education & Training (DIET)-cum-District Project Officer, Samagra Shikasha, District Una at Dehlan , Himachal Pradesh - 174306.
+
+</details>
+
+<details>
+  <summary><strong>Satluj Jal Vidut Nigam Ltd (SJVNL)</strong></summary>
+
+  - HQ/Area
+    - GM (HR) NJHPS, P.O. Jhakhri, Distt. Shimla (H.P.)
+    - GM (HR) SJVN CHQ, Shanahan, Shimla, (HP)
+    - Sr. AGM(HR) RHPS, Bayal, Kullu (H.P.)
+    - Sr. AGM (HR) Luhri, HEP (I&II) Bithal, Shimla H.P.
+    - Sr. Mgr. (HR) Sunni Dam HEP, Sunni, (H.P.)
+    - Sr. Mgr. (HR) Jhangi Thopan HEP, Reckong Peo Kinnaur (H.P.)
+    - Dy. Mgr. (HR) DSHEP, H.No. 113, Ward No. 1, Krishna Nagar, Hamirpur
+    - Dy. Mgr. (HR) Chenab Valley Projects, Udaipur Lahaul & Spiti (HP)
+
+</details>
+
+<details>
+  <summary><strong>Secretariat Administration Department (SAD)</strong></summary>
+
+  - Secretariat
+    - Secretariat Administration Services (SAS) -I Section, H.P. Secretariat, Shimla-02
+    - Secretariat Administration Services (SAS) -II Section, H.P. Secretariat, Shimla-02
+    - Secretariat Administration -Receipt & Issue (R&I) -I Section, H.P. Secretariat, Shimla-02
+    - Secretariat Administration -Receipt & Issue (R&I)-II Section, H.P. Secretariat, Shimla-02
+    - Secretariat Administration-Accounts-I Section, H.P. Secretariat, Shimla-02
+    - Secretariat Administration-Accounts-II Section, H.P. Secretariat, Shimla-02
+    - Despatch Section H.P. Secretariat, Shimla-02
+    - Reception Section  H.P. Secretariat, Shimla-02
+    - Central Registry Section, H.P. Secretariat, Shimla-02
+    - Cash Section, H.P. Secretariat, Shimla-02
+    - Record Section, H.P. Secretariat, Shimla-02
+    - Telephone Section, H.P. Secretariat, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Secretariat Library</strong></summary>
+
+  - Secretariat
+    - H.P. Secretariat Library, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Settlement Department</strong></summary>
+
+  - Settlement Shimla Division
+    - Settlement Tehsildar, Circle Arki
+    - Settlement Tehsildar, Circle Kasauli
+    - Settlement Circle Sarahan , District Sirmour
+    - Settlement Superintendent Shimla, Division Shimla-171009
+    - Settlement Naib-Tehsildar, Circle Arki
+    - Settlement Circle Thakur dwara Distt-Sirmour
+    - Settlement Naib Tehsildar Surla Janot Distt-Sirmour
+    - Settlement Circle Narag, District  Sirmour
+    - Settlement Naib Tehsildar Naina Tikkar Distt. Sirmour.
+    - Settlement Naib Tehsildar Shillai,  Distt. Sirmour
+    - Settlement Naib-Tehsildar, Circle Darlaghat at Danoghat
+    - Settlement Naib Tehsildar Fagu, Teh. Theog, Distt. Shimla
+    - Forest Settlement Naib-Tehsildar Circle  Shalaghat
+    - Settlement Naib-Tehsildar, Circle Ghumarwin
+    - Settlement Naib Tehsildar Darodevriya, Distt-Sirmour
+    - Settlement Naib Tehsildar Jayhar, Distt. Sirmour
+    - Settlement Naib-Tehsildar, Circle  Dhundhan
+    - Settlement Naib-Tehsildar, Circle Wakhnaghat
+    - Settlement Naib-Tehsildar, Circle Dharampur
+  - Settlement Dharamshala Division
+    - Assistant Settlement Office, Kangra at Dharamshala (Kangra Chamba Una Hamirpur)
+    - Assistant Settlement officer, Kullu, Mandi, Lahaul & Spiti
+    - Settlement Tehsildar Kullu,
+    - Settlement Tehsildar Barsar (Barsar, Una)
+    - Settlement Tehsildar Hamirpur at Anu.
+    - Settlement Naib Tehsildar Hamirpur 1st at Anu
+    - Settlement Naib Tehsildar Hamirpur, 11th at Baru
+    - Settlement Naib Tehsildar, Tall, Hamirpur
+    - Settlement Naib Tehsildar , Bijhari, Hamirpur
+    - Settlement Naib Tehsildar Tauni Devi. Hamirpur
+    - Settlement Naib Tehsildar Joginder Nagar, Mandi
+    - Settlement Naib Tehsildar, Sujanpur, Hamirpur
+    - Settlement Naib Tehsildar, Una
+    - Settlement Naib Tehsildar, Kullu 1st
+    - Settlement Naib Tehsildar,  Kullu 11th
+
+</details>
+
+<details>
+  <summary><strong>Small Savings</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Directorate of Small Savings, H.P. Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Social Justice &amp; Empowerment (SJ&amp;E)</strong></summary>
+
+  - Secretariat
+    - SJ&E Section-A, H.P. Secretariat, Shimla-02
+    - SJ&E Section -B, H.P. Secretariat, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>State Audit</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. State Audit Department Shimla-09
+  - District/Regional/Zone/Other
+    - All the RTI matters pertaining to Resident Audit Scheme, Market Committee, Shimla & Kinnaur at Dhalli, Shimla.
+    - All the RTI matters pertaining to Resident Audit Scheme, H.P. Marketing Board Khalini, Shimla-2
+    - All the RTI matters pertaining to Resident Audit Scheme, H.P. Technical University, Hamirpur
+    - All the RTI matters pertaining to Resident Audit Scheme, Ch. Sarwan Kumar H.P. Kishi Vishava Vidyalya, Plampur, Distt. Kangra
+    - All the RTI matters pertaining to Resident Audit Scheme, Atal Medical and Research University, Ner Chowk, Mandi
+    - All the RTI matters pertaining to Resident Audit Scheme, Market Committee, Mandi.
+    - All the RTI matters pertaining to Resident Audit Scheme, H.P. Board of School Education, Dharamashala
+    - All the RTI matters pertaining to Resident Audit Scheme, Sardar Vallabhbhai Patel Cluster University, Mandi.
+    - All the RTI matters pertaining to Resident Audit Scheme, H.P.University, Shimla-5
+    - All the RTI matters pertaining to Resident Audit Scheme, Market Committee, Solan
+    - All the RTI matter pertaining to Resident Audit Scheme,Dr. Y.S.Parmar, University of Horticulture & Forestry, Solan
+    - All the RTI matters pertaining to Resident Audit Scheme, Market Committee, Kullu.
+
+</details>
+
+<details>
+  <summary><strong>State Commission for Backward Classes</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. State Commission for Backward Classes, Shimla
+
+</details>
+
+<details>
+  <summary><strong>State Election Commission, H.P.</strong></summary>
+
+  - Commission
+    - State Election Commission Himachal Pradesh
+
+</details>
+
+<details>
+  <summary><strong>State Information Commission(SIC)</strong></summary>
+
+  - Directorate/HQ/HOD
+    - H.P. State Information Commission, Keonthal Complex, Khalini, Shimla-171002
+
+</details>
+
+<details>
+  <summary><strong>Technical Education</strong></summary>
+
+  - Secretariat
+    - Technical Education Section, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - Directorate of Technical Education, Vocational & Training , HP, Sundernagar
+  - All the Govt. ITIs of the State
+    - Principal, Govt. ITI Berthin
+    - Principal, Govt. ITI Bharari
+    - Principal, Govt. ITI Bilaspur
+    - Principal, Govt. ITI Bilaspur (W)
+    - Principal, Govt. ITI Ghumarwin
+    - Principal, Govt. ITI Ladaghat
+    - Principal. Govt. ITI Shri Naina Devi Ji
+    - Principal, Govt. ITI Swarghat
+    - Principal, State of the Art ITI Ghumarwin (at Gove ITI Ghumarwin)
+    - Principal, Govt. ITI Bhanjraru
+    - Principal, Govt. ITI Bharmour
+    - Principal, Govt. ITI Chamba
+    - Principal, Govt. ITI Chamba (W)
+    - Principal, Govt. ITI Chhatrari
+    - Principal, Govt. ITI Garnota
+    - Principal, Govt. ITI Lachori
+    - Principal, Govt. ITI Killar
+    - Principal, Govt. ITI Salooni
+    - Principal, Govt. ITI Koti
+    - Principal, State of the Art ITI Garnota (at Govt. ITI Chamba)
+    - Principal, Govt. ITI Bani.
+    - Principal, Govt. ITI Bhoranj
+    - Principal, Dr. Rakesh Sharma Govt. ITI Bijhari
+    - Principal, Govt. ITI Hamirpur:
+    - Principal, Govt. ITI Lambloo
+    - Principal, Govt. ITI Rail
+    - Principal, Govt. ITI Sujanpur
+    - Principal, Govt. ITI Utpur
+    - Principal, State of the Art ITI Nadaun (at Govt. ITI Rail)
+    - Principal, Govt. ITI Baijnath
+    - Principal. Govt. ITI Baroh
+    - Principal, Govt. ITI Dadasiba
+    - Principal, Govt. ITI Daulatpur
+    - Principal, Govt. ITI Dhameta
+    - Principal, Govt. ITI Dharamshala
+    - Principal. Govt. ITI Gangath
+    - Principal, Govt. ITI Garhjamula
+    - Principal, Govt. ITI Harchakiyan
+    - Principal, Govt. ITI Khundian
+    - Principal, Govt. ITI Kona
+    - Principal, Govt. ITI Kotla
+    - Principal, Govt. ITI Nagrota Bagwan
+    - Principal, Govt. ITI Nehranpukhar
+    - Principal, Govt. ITI Nurpur
+    - Principal, Govt. ITI Palampur
+    - Principal, Govt. ITI Rajhoon
+    - Principal, Govt. ITI Saliana
+    - Principal, Govt. ITI Shahpur
+    - Principal, Govt. Model ITI Sansarpur Terrace
+    - Principal, Kanwar Durga Chand Govt. ITI Balakrupi
+    - Principal, Shaheed Surinder Singh Govt. ITI Jawali
+    - Principal, State of the Art ITI Nagrota Bagwan (at Govt. ITI Baroh)
+    - Principal, Govt. ITI Reckong Peo
+    - Principal, Govt. ITI Reckong Peo (W)
+    - Principal, Govt. ITI Dalash
+    - Principal, Govt. ITI Kullu
+    - Principal. Govt. ITI Patlikuhl
+    - Principal, Govt. ITI Nirmand
+    - Principal. Govt. ITI Sainj
+    - Principal, Govt. ITI Shamshi
+    - Principal, State of the Art ITI Shamshi (at Govt. ITI Shamshi)
+    - Principal, Govt. ITI Karga
+    - Principal, Govt. ITI Rong-Tong
+    - Principal. Govt. ITI Udaipur
+    - Principal. Govt. ITI (PWD) Sundernagar
+    - Principal. Govt, ITI Bagga Chanogi
+    - Principal. Govt. ITI Bagsaid
+    - Principal, Govt. ITI Balh
+    - Principal, Govt. ITI Baroti
+    - Principal, Govt. ITI Batail
+    - Principal, Govt. ITI Bhadrota
+    - Principal, Govt. ITI Chachiot
+    - Principal, Govt. ITI Dehar
+    - Principal, Govt. ITI Gadagusain
+    - Principal, Govt. ITI Jogindernagar
+    - Principal, Govt. ITI Karsog
+    - Principal, Govt. ITI Kataula
+    - Principal, Govt. ITI Kotli
+    - Principal, Govt. ITI Kujabalh
+    - Principal, Govt. ITI Ladbhoral
+    - Principal, Govt. ITI Mandi
+    - Principal, Govt. ITI Mandi (W)
+    - Principal, Govt. ITI Mohin
+    - Principal, Govt. ITI Nihri
+    - Principal, Govt. ITI Padhar
+    - Principal, Govt. ITI Sandhole
+    - Principal, Govt. ITI Paplog
+    - Principal, Govt. ITI Shivabadar
+    - Principal, Govt. ITI Thalout
+    - Principal, State of the Art ITI Chhatri
+    - Principal. State of the Art ITI Sundernagar (at Govt. ITI (PWD) Sundernagar)
+    - Principal, Govt. ITI Chirgaon
+    - Principal, Govt. ITI Chopal
+    - Principal. Govt. ITI Dargi
+    - Principal, Govt. ITI Delath
+    - Principal, Govt. ITI Jalog
+    - Principal, Govt. ITI Jubbal
+    - Principal, Govt. ITI Junga
+    - Principal, Govt. ITI Kangal
+    - Principal, Govt. ITI Khadahan
+    - Principal, Govt. ITI Kumarsain
+    - Principal, Govt. ITI Mashobra
+    - Principal, Govt. ITI Nainidhar
+    - Principal, Govt. ITI Nerwa
+    - Principal, Govt. ITI Pragatinagar
+    - Principal, Govt. ITI Rampur Bushahar
+    - Principal, Govt. ITI Shimla
+    - Principal, Govt. ITI Shimla (W)
+    - Principal, Govt. ITI Summerkot
+    - Principal, Govt. ITI Sunni
+    - Principal, Govt. ITI Theog
+    - Principal, Govt. ITI Tikkar
+    - Principal. State of the Art ITI Sunni (at Govt. ITI Sunni)
+    - Govt ITI Amboya
+    - Principal, Govt. ITI Bechar-Ka-Bag
+    - Principal. Govt. ITI Bogdhar
+    - Principal, Govt. ITI Dharti Dhar
+    - Principal, Govt. ITI Kaffota
+    - Principal, Govt. ITI Kaulawala Bhood
+    - Principal, Govt. ITI Maina
+    - Principal, Govt. ITI Nahan
+    - Principal, Govt. ITI Nahan (W)
+    - Principal, Govt. ITI Paonta Sahib
+    - Principal, Govt. ITI Rajgarh
+    - Principal, Govt. ITI Sarahan
+    - Principal, Govt. ITI Sataun
+    - Principal, Govt. ITI Shillai
+    - Principal, State of the Art ITI Nahan (at Govt. ITI Paonta Sahib)
+    - Principal, Govt. ITI Arki
+    - Principal. Govt. ITI Deegal
+    - Principal. Govt. ITI Kanolla Uperla
+    - Principal, Govt. ITI Kasauli
+    - Principal. Govt. ITI Krishangarh (Kuthar)
+    - Principal, Govt. ITI Nalagarh (W)
+    - Principal. Govt. ITI Patta Mehlog
+    - Principal, Govt. ITI Koti Padhog
+    - Principal, Govt. ITI Solan
+    - Principal, Govt. ITI Syri
+    - Principal, Govt. Model ITI Nalagarh
+    - Principal, State of the Art ITI Dharampur (at Govt. ITI Solan)
+    - Principal, Govt. ITI Bangana
+    - Principal, Govt. ITI Nehrian
+    - Principal. Govt. ITI Bhaderkali
+    - Principal, Govt. ITI Pandoga
+    - Principal, Govt. ITI Pubowal
+    - Principal, Govt. ITI Mehatpur
+    - Principal, Govt. ITI Una
+    - Principal, Govt. ITI Una (W)
+    - Principal, State of the Art ITI Gagret (at Govt. ITI Una)
+  - All the Govt. Engineering Colleges, Pharmacy Colleges and Polytechnics of the State.
+    - Director/Principal, J.N.G.E.C. Sundernagar, Mandi
+    - Director/Principal, Govt. Engg. College, RGGEC Nagrota Bagwan
+    - Director/Principal, Hydro Engg. College Bandla Bilaspur
+    - Director/Principal, Govt. Engg. College Kotla(Jeori) Rampur. Distt. Rampur, HP
+    - Director/Principal, Govt. Engg. College, ABVGIE&T Pragtinagar
+    - Govt. College of Pharmacy Rohru, Distt. Shimla,HP
+    - Govt. College of Pharmacy. Kangra Nagrota Bagwan, Distt. Kangra HP
+    - Govt. College of Pharmacy Seraj, Distt. Mandi HP
+    - Govt. College of Pharmacy Rakkar Distt. Kangra. Himachal Pradesh
+    - Principal, Govt. Polytechnic Sundernagar, Distt. Mandi
+    - Principal, Govt. Polytechnic Hamirpur, Distt. Hamirpur
+    - Principal. Govt. Polytechnic Rohru, Distt. Shimla
+    - Principal, Govt. Polytechnic( W) Kandaghat, Distt. Solan
+    - Principal, Govt. Polytechnic Kangra, Distt. Kangra
+    - Principal, Dr. BR Ambedkar Govt. Polytechnic Ambota, Distt. Una
+    - Principal, Govt. Millenium Polytechnic Chamba, Distt. Chamba
+    - Principal. Rajiv Ghandi Govt. Polytechnic Banikhet Distt. Chamba, HP
+    - Principal, Govt. Polytechnic Talwar (Jaisinghpur), Distt. Kangra, HP
+    - Principal, ABVGIE&T Pragtinagar, Distt., Shimla,HP
+    - Principal, Govt. Polytechnic Kinnaur (at GP Rohru)
+    - Principal, Govt. Polytechnic Poanta Sahib.
+    - Principal, Govt. Polytechnic Kullu Seo Baag. Distt. Kullu, HIP
+    - Principal, Govt. Polytechnic Bilaspur. Village Kalol. Tehsil Jhanduta. Distt. Bilaspur.
+    - Principal, Govt. Polytechnic Lahul & Sapiti. Camp at Sundernagar, Distt. Mandi 11P
+    - Principal, Govt. Polytechnic for Women at Rehan Distt. Kangra, HP
+    - Principal. Govt. Jabal Jamrot
+    - Principal Govt. Polytechnic Jandaur, Distt. Kangra
+    - Director/ Principal  Govt. Pharmacy College Sullah, Camp at Govt. Degree College, Naura, District Kangra H.P.
+
+</details>
+
+<details>
+  <summary><strong>The Himachal Pradesh State Cooperative Bank LTD</strong></summary>
+
+  - Directorate/HQ/HOD
+    - HP State Coop. Bank Ltd, Head Office, The Mall Shimla-01
+  - District/Regional/Zone/Other
+    - District Bilaspur
+    - District Chamba
+    - District Office Shimla-1
+    - District Office Mandi-1
+    - District Sirmour
+    - District Kinnaur
+    - District Office Shimla -II
+    - District Office Mandi-II
+    - PIO (The Himachal Pradesh State Cooperative Bank Ltd), Branch Office  The Mall Shimla
+    - PIO (The Himachal Pradesh State Cooperative Bank Ltd), Branch Office  Rohru
+    - PIO (The Himachal Pradesh State Cooperative Bank Ltd), Branch Office Mandi
+    - PIO (The Himachal Pradesh State Cooperative Bank Ltd), Branch Office Sundernagar
+
+</details>
+
+<details>
+  <summary><strong>Tourism &amp; Civil Aviation</strong></summary>
+
+  - Secretariat
+    - Tourism & Civil Aviation Section, H.P. Secretariat. Shimla-02
+  - Directorate/HQ/HOD
+    - Directorate of Tourism & Civil Aviation, SDA Complex, H.P. Shimla-09
+  - District/Regional/Zone/Other
+    - Shimla
+    - Solan
+    - Sirmour
+    - Mandi
+    - Kullu
+    - Kangra
+    - Hamirpur
+    - Chamba
+    - PIO (Tourism) Spiti at Kaza, Distt. Lahaul & Spiti
+    - PIO, (Tourism) Kinnaur at Reckong Peo, District Kinnaur, PIN-172107
+    - PIO (Tourism) Lahaul at Keylong, District Lahaul Spiti, PIN-175132
+  - H.P. Tourism Development Board.
+    - PIO, HPTDB, US Club Shimla-01
+
+</details>
+
+<details>
+  <summary><strong>Town &amp; Country Planning</strong></summary>
+
+  - Secretariat
+    - Town & Country Planning Section, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - Technical Matters
+    - Administrative Matters
+    - Accounts Matters
+  - District/Regional/Zone/Other
+    - Entire Shimla District where provisions of H.P. TCP Act have been enforced
+    - Entire Solan District  where provisions of H.P. TCP Act have been enforced
+    - Entire Nahan District where provisions of H.P. TCP Act have been enforced
+    - Entire Mandi District where provisions of H.P. TCP Act have been enforced
+    - Entire Kullu District where provisions of H.P. TCP Act have been enforced
+    - Entire Hamirpur District where provisions of H.P. TCP Act have been enforced
+    - Entire Kangra District where provisions of H.P. TCP Act have been enforced
+    - Within the Jurisdiction of Rampur office where provisions of H.P. TCP Act have been enforced.
+    - Within the Jurisdiction of Parwanoo office where provisions of H.P. TCP Act have been enforced.
+    - Entire Bilaspur  District where provisions of H.P. TCP Act have been enforced
+    - Entire Una  District where provisions of H.P. TCP Act have been enforced
+    - Entire Chamba District where provisions of H.P. TCP Act have been enforced
+    - Within the Jurisdiction of Kasauli office where provisions of H.P. TCP Act have been enforced.
+    - Within the Jurisdiction of Nadaun office where provisions of H.P. TCP Act have been enforced.
+    - Within the Jurisdiction of Rohroo office where provisions of H.P. TCP Act have been enforced.
+    - Within the Jurisdiction of  Manali office where provisions of H.P. TCP Act have been enforced.
+    - Within the Jurisdiction of Palampur office where provisions of H.P. TCP Act have been enforced.
+    - Within the Jurisdiction of Sundernagar office where provisions of H.P. TCP Act have been enforced.
+    - Within the Jurisdiction of Poanta Sahib office where provisions of H.P. TCP Act have been enforced.
+    - Within the Jurisdiction of Amb-Gagret office where provisions of H.P. TCP Act have been enforced.
+
+</details>
+
+<details>
+  <summary><strong>Training &amp; Foreign Assignment</strong></summary>
+
+  - Secretariat
+    - Training and FA Section, H.P. Secretariat, Shimla-02
+
+</details>
+
+<details>
+  <summary><strong>Transport Department</strong></summary>
+
+  - Secretariat
+    - Transport Section, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - PIO-cum-Assistant Controller(F&A),Directorate of Transport, H.P. (PIO appointed for the matter related to STA /Technical/Accounts Branch/Statistical Section in the office of Directorate of Transport
+    - PIO-cum-Deputy Director,(Transport),Lead Agency/Road Road Safety Cell, HP. (PIO appointed for the matter related to Establishment Branch, Misc. Branch, Road Safety/Lead Agency Cell in the Directorate)
+  - RTO
+    - RTO, Shimla
+    - RTO Rampur, Distt. Shimla
+    - RTO Solan
+    - RTO Baddi at Nalagarh
+    - RTO Una
+    - RTO Kangra at Dharamshala
+    - RTO Mandi
+    - RTO Hamirpur
+    - RTO, Chamba
+    - RTO Bilaspur
+    - RTO Kullu
+    - RTO Sirmour at Nahan
+  - Registering & Licensing Authorities
+    - Shimla Rural
+    - Shimla Urban
+    - Theog
+    - Rampur
+    - Rohru
+    - Chopal
+    - Kumarsain
+    - DodraKawar
+    - Solan
+    - Arki
+    - Nalagarh
+    - Kandaghat
+    - Una
+    - Amb
+    - Bangana
+    - Gagret
+    - Haroli
+    - Mandi
+    - Dharampur
+    - Gohar
+    - Jogindernagar
+    - Karsog
+    - Padhar
+    - Janjehli
+    - Sarakaghat
+    - Balh
+    - Thunag
+    - Sundernagar
+    - Chamba
+    - Bharmaur
+    - Chowari
+    - Churah
+    - Dalhousie
+    - Bhattiyat
+    - Pangi
+    - Salooni
+    - Hamirpur
+    - Barsar
+    - Bhoranj
+    - Nadaun
+    - Sujanpur
+    - Bilaspur
+    - Jhandutta
+    - ShriNaina Devi ji&Swarghat
+    - Ghumarwin
+    - Nahan HQ
+    - Ponta Sahib
+    - Rajgarh
+    - Sangarh
+    - Pachhad
+    - Shillai
+    - Kangra
+    - Baijnath
+    - Dehra
+    - Dharamshala
+    - Jaisinghpur
+    - Jawali
+    - Jwalamukhi
+    - Nurpur
+    - Shahpur
+    - Fatehpur
+    - Dheera
+    - NagrotaBagwan
+    - Indora
+    - Palampur
+    - Kullu
+    - Anni
+    - Banjar
+    - Manali
+    - Kalpa Reckong Peo
+    - Pooh
+    - Kaza
+    - Nichar
+    - Kaza
+    - Keylong/LS HQ
+    - Udaipur
+    - Sub Division Kaffota, District  Sirmour, H.P.
+    - Registering & Licensing Authority Kotli, District, Mandi,.
+    - Registering & Licensing Authority Sunni
+
+</details>
+
+<details>
+  <summary><strong>Treasuries accounts &amp; Lotteries</strong></summary>
+
+  - Directorate/HQ/HOD
+    - Directorate of Treasuries accounts & Lotteries, Shimla-09
+  - District/Regional/Zone/Other
+    - District Treasury Bilaspur
+    - District Treasury Chamba
+    - District Treasury Hamirpur
+    - District Treasury Dharamshala Kangra
+    - District Treasury Kinaur
+    - District Treasury Office Kullu, H.P. 175101
+    - District Treasury Lahul & Spiti
+    - District Treasury Mandi
+    - District Treasury Shimla
+    - District Treasury Sirmaur
+    - District Treasury Solan
+    - District Treasury Una
+    - Central Zone (Inspection) Mandi Office
+    - North Zone (Inspection) Dharamshala
+    - Capital  Treasury Shimla
+
+</details>
+
+<details>
+  <summary><strong>Tribal Development Department</strong></summary>
+
+  - Secretariat
+    - Tribal Development Section, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - Tribal Development Department, Shimla-02
+  - District/Regional/Zone/Other
+    - Bilaspur
+    - Chamba
+    - Hamirpur
+    - Kangra
+    - Kullu
+    - Mandi
+    - Shimla
+    - Sirmour
+    - Solan
+    - Una
+    - Kinnaur
+    - ITDP, Lahaul at Keylong
+    - ITDP, Spiti at Kaza
+    - ITDP, Pangi at Killar
+    - ITDP, Bharmour
+
+</details>
+
+<details>
+  <summary><strong>Universities</strong></summary>
+
+  - Himachal Pradesh University (HPU)
+    - Asstt. /Dy. Registrar (Teachings), ( Academic matters related to entrance tests for admission in PG courses/ diplomas/ M.Phil/ Ph. D etc.)
+    - Dean of Student's Welfare, HPU, (Matters related to Students )
+    - Chief Warden, HPU, (Matters related to Hostel)
+    - Chairperson, Deptt. Of Bhoti, HPU,(Matters concerning  admission and  courses/subjects)
+    - Chairman Deptt. Of Bio-Science, HPU, (Matters concerning  admission and courses/subjects)
+    - Chairman, Deptt. Of Bio-Technology HPU, (Matters concerning admission  and courses/subjects)
+    - Chairman, Deptt. Of Chemistry, HPU, (Matters concerning admission  and courses/subjects)
+    - Chairman, Deptto of Commerce, (Matters concerning admission  and courses/subjects)
+    - Chairman, Deptt. Of Computer Science, (Matters concerning  admission and courses/subjects
+    - Chairman, Deptt. Of Economic (Matters concerning  admission and courses/subjects)
+    - Chairman, Deptt. Of Education, (Matters concerning  admission and courses/subjects)
+    - Chairman Deptt of English, HPU,(Matters concerning  admission and courses/ subjects)
+    - Chairman, Deptt. Of Foreign Language, HPU, (Matters concerning admission  and courses/subjects)
+    - Chairman, Deptt. Of Geography, HPU,(Matters concerning  admission and courses/subjects)
+    - Chairman, of Deptt. Of Hindi,HPU, (Matters concerning  admission and courses/Subjects)
+    - Chairman, Deptt. Of History, HPU, (Matters concerning  admission and courses /subjects )
+    - Director, of Deptt. Business School ,HPU,(Matters concerning  admission and courses/subjects)
+    - Chairman Deptt. Of Journalism, HPU,  (Matters concerning  admission and courses/ subjects)
+    - Chairman of Deptt. Of Law, HPU,  (Matters concerning  admission and courses/subjects)
+    - Chairman, Deptt. Mathematics, HPU, (Matters concerning  admission and courses /subjects)
+    - Chairman, Deptt. Of Performing Arts, HPU,  (Matters concerning admission  and courses/subjects)
+    - Chairman, Deptt. Of Physical Education, HPU,  (Matters concerning admission  and courses/subjects)
+    - Chairman, Deptt., of Physics, HPU,  (Matters concerning  admission and courses)
+    - Chairman, Deptt. Of Poltical Science, HPU,  (Matters concerning admission  and courses/subjects)
+    - Chairman, Deptt. Of Psychology, HPU,(Matters concerning  admission and courses/subjects)
+    - Chairman, Deptt. Of Public Admn. HPU,(Matters concerning  admission and courses/subjects)
+    - Chairman, Deptt. Of Sanskriti, HPU, (Matters concerning  admission and courses/subjects)
+    - Chairman, Deptt. Of Sociology, HPU, (Matters concerning admission  and courses/subjects)
+    - Chairman, Deptt. Of Visual Arts. HPU, (Matters concerning  admission and courses/subjects)
+    - Director, Institute of Vocational Studies, HPU, (Matters concerning  admission and courses/subjects)
+    - Chairman, Deptt. Of Yoga Studies, HPU, (Matters concerning admission  and courses/subjects)
+    - Chairman Deptt. Of Defence and Strategic Studies, HPU, (Matters concerning admission  and courses/subjects)
+    - Chairman, Deptt. Of Environment of Science, HPU, (Matters concerning admission and  courses/subjects)
+    - Chairman, Deptt. Of Microbiology, HPU, (Matters concerning admission and  courses/subjects)
+    - Chairman, Deptt. Of Life Long learning, HPU ( Matters concerning  admission and  courses/subjects)
+    - Director, H.P.  University, R. C. Dharmashala, Distt. Kangra.HP, (Matters concerning  admission and
+    - Director, UCBS, Ava-Lodge, Shimla-4(Matters Concerning admission  and courses/subjects)
+    - Director, UILS, (Matters concerning  admission and  courses/subjects)
+    - Director, UIT, HPU, (Matters concerning  admission and  courses/subjects)
+    - Director, Physical Education, HPU, Shimla-5. (Matters related to NSS and Sports.)
+    - Director, Pre-Examination Coaching Centre HPU, Shimla-5. (Matters related
+    - Director,  UGC-HRDC, HPU, Shimla-5. (Matters related to
+    - Director, Tribal Studies Centre, HPU, Shimla-5. (Matters related to
+    - Director,  Women Studies Centre, HPU, Shimla-5.( Matters related to
+    - Incharge, AERC, HPU, Shimla-5. (Matters related to Ago  Economic Research Centre  of the University.)
+    - Honorary Director, CCS, HPU, Shimla-5. (Matters related to  Cost Cultivation  Scheme of the University.)
+    - Director, PRC, HPU,  Shimla-5 (Matters related to
+    - Director,  IIHS, HPU, Shimla-5 , (Matters related to IIHS,  HPU, Shimla-5.)
+    - Principal, HPU Centre of Evening Studies, Shimla-1. (Matters related to Evening Studies.)
+    - Asstt. / Dy. Registrar (Admn)ICDEOL, (Matters related to admission in correspondence courses of UG/PG/Personal contact programme
+    - Asstt./ Dy. Registrar (Exams-I),   Matters related to Exams-I, (UG)
+    - Asstt. /Dy. Registrar (Exams-II),  Matters realted to Exams-II(PG)
+    - Deputy Registrar  (Evaluation.), HPU, Shimla-5 (Matters related to UMC)
+    - Deputy Registrar  (Evaluation.), HPU, Shimla-5 (Matters related to (Eval.)
+    - Assistant Registrar  (Re-Evaluation), HPU, Shimla-5. (Matters related to (Re-Eval.)
+    - Assistant Registrar (Secy.), HPU, Shimla-5. (Matters related to Secrecy Branch.)
+    - Asstt. /Dy. Registrar (Entrance Test Cell), Matters related to entrance test of B.Ed./MBBS/MD/MS
+    - Asstt.  Registrar (Conduct), HPU, Shimla-5. (Matters related to  Conduct of Examinations etc.)
+    - Asstt.  Registrar (Registration Migration & Eligibility, HPU. Shimla-5. (Matters related to Registration Migration & Eligibility.)
+    - Dy. Registrar  (Finance), HPU,Shimla-5. (Matters related to Budget  and Finance Regulations etc.  Matters related to salary bills,
+    - Asstt. Registrar (Finance),  HPU, Shimla-5.  (Matters related to receipt to  IPO’s/BD, issuance of cheques,
+    - Asstt. Registrar (Finance), HPU, Shimla-5. (Matters related to reconciliation  of receipt / expenditure of University
+    - Assistant Controller, (LAD), HPU, Shimla-5. (Matters relating to the passing  and adjustment of bills and audit
+    - Planning & Development Officer, HPU, Shimla-5.  (Planning & Development Officer, HPU, Shimla-5. (Matters related to
+    - Dean-Cum-Director, College (Dev.) Council, HPU, Shimla-5  (Matters regarding to
+    - Executive Engineer (Construction) Div.-I HPU, Shimla-05 (Matters related to construction works etc.)
+    - Deputy Librarian, HPU, Shimla-5.  (Matters related to Library.)
+    - Incharge Computer Centre, HPU, Shimla-5. (Matters related to  Computer Centre / University Website.)
+    - Asstt. Registrar (Estate), HPU, Shimla-5.  (Matters related to Estate.)
+    - Public Relation Officer, HPU, Shimla-5. (Matters related to  Press, Publicity and allied )
+    - Incharge Faculty House, HPU, Shimla-5.  (Matters related to Faculty House, HPU, )
+    - Chief Security Officer,  HPU, Shimla-5.  (Securities Matters.)
+    - Assistant Registrar (Acad.) HPU, Shimla-5. (All matters related to  Academic Branch.)
+    - Asstt. /Dy. Registrar (Establishment), Matters related to appointments/promotion of teaching & non-teaching staff of the
+    - Deputy Registrar (Estt.)/ SC/ST Cell, HPU, Shimla  (Matters related to SC / ST Cell)
+    - Incharge (Rectt. office), HPU, Shimla (Matters related to Recruitment)
+    - Incharge ( VCs office), HPU, Shimla. (Matters related to  Vice- Chancellor Office,  HPU,Shimla-5)
+    - Incharge/Deputy Registrar (Estt.)Registrar’s Office, HPU, Shimla-5. (Matters related to
+    - Asstt./Dy. Registrar (Admn.) , Matters related to Act/Statutes/Ordinances/R&P Rules/Pay scales/Executive Council
+    - Store Purchase Officer, (Store Purchase matters.)
+    - Pool Officer, HPU, Shimla-5 (Matters related to  University Vehicles.)
+    - Section Officer/ Superintendent (All matters related to  affiliated /maintained
+    - Chairman, Deptt. of Forensic Science, HPU Shimla (Matter concerning admission and courses /subject etc )
+    - Chairman, Deptt. Of Data & Artificial Intellegence Science, (Matter concerning admission and courses /subject etc.)
+    - Chairman, Deptt. Of Library & Information Science, HPU, (Matter concerning admission and courses /subject etc (Deptt. Of Library &
+    - Chairman, Deptt. Of Archaeology and Ancient, History, HPU, (Matter concerning admission and courses /subject etc )
+    - Medical Officer, Health Centre, HPU, (Matter related to Health Centre)
+    - Chairman, Deen Dayal Upadhayaya Chair, HPU, Shimla
+    - Chairman, Dr. B.R. Ambedkar Chair, HPU, Shimla-5.
+    - Chairman, Neta Ji Subhash Chandra Bose Chair, HPU, Shimla-5.
+    - Chhairman, Mohan Dass Karamchand Gandhi Chair, HPU, Shimla-5.
+    - Chairman, Swami Daya Nand Chair, HPU, Shimla-5.
+    - Chairman, Dr. Shyama Prasad Mukherjee Chair, HPU, Shimla-5.
+    - Chairman, Guru Nanak Dev Chair, HPU, Shimla-5.
+    - Chairman, Dr. Y.S. Parmar Chair
+    - Chairman, Rajiv Gandhi Panchayati Raj Adhayan Peeth, HPU, Shimla-5.
+    - Chairman, Babu Jagjeegvan Ram Samajik Samaveshan Adhayan Peeth, HPU, Shimla-5.
+    - Chairman, Sanskrit Shodh Kendra Nirmand Chair, HPU, Shimla-5.
+    - Chairman, Swami Vivekanand Chair, HPU, Shimla-5.
+    - Chairman, Dr. Keshav Bali Ram Hedgewar Chair, HPU, Shimla-5.
+    - Chairman, Savitribai Phule Chair, HPU, Shimla-5.
+    - Chairman, Sant Shiromani Guru Ravi Dass Chair, HPU, Shimla-5.
+    - Chairman, Raja Virbhadra Singh Chair, HPU, Shimla-5.
+    - Director, IQAC HPU, Shimla-5.  / Matters related to Internal Quality Assurance Cell (IQAC) of HPU etc.
+    - Principal/ Head Master, HPU, Model School , Shimla -5. / Matters related to admission/ fee/ results of various classes in the school etc.
+    - Asstt./Dy. Registrar (Exams-III)  HPU, Shimla-5   / Matters related to (Exams-III) B.Tech./ Medical Sciences/ OT/ MIL/ Degrees/ examinations fee etc.
+    - Executive Engineer (Maintenance) Div.-II, HPU, Shimla-5./ Matters related to Repair/ maintenance activities etc.
+    - Executive Engineer (Electrical) HPU, Shimla-5./ Matters related to Repair/ maintenance activities etc.
+    - Architect, HPU, Shimsla-5./ Matters related to architect / design etc.
+  - HP Technical University, Hamirpur
+    - Finance Officer, H.P. Technical University, Hamirpur
+  - Dr. YS Parmar University of Horticulture and Forestry, Nauni
+    - All matters relating to Establishment Branch and Academic Branch) O/o of the Registrar, UHF, Nauni (Solan).
+    - All matters relating to General Administration Branch, Recruitment Section and Legal Cell o/o the Registrar and all matters relating to the Vice Chancellor’s Office, UHF, Nauni (Solan).
+    - Comptroller’s Office, UHF, Nauni (Solan).
+    - Comptroller’s Office, UHF, Nauni (Solan).
+    - All matters relating to Directorate of Research and Departments (Research) at the main campus of University.
+    - All matters relating to Regional Horticultural Research and Training Station (RHR&TS), Jachh.
+    - All matters relating to Regional Horticultural Research and Training Station (RHR&TS), Mashobra.
+    - All matters relating to Regional Horticultural Research and Training Station (RHR&TS), Bajaura.
+    - All matters relating to Regional Horticultural Research and Training Station (RHR&TS), Dhalakuan.
+    - All matters relating to Directorate of Extension Education.
+    - All matters relating to Regional Horticultural Research & Training Station (RHRTS) and Krishi Vigyan Kendra (KVK), Sharbo.
+    - All matters relating to Krishi Vigyan Kendra (KVK), Rohru.
+    - All matters relating to Krishi Vigyan Kendra (KVK), Chamba at Saru.
+    - All matters relating to Horticultural Research Station and Krishi Vigyan Kendra (KVK), Solan at Kandaghat.
+    - All matters relating to Horticultural Research Sub Station and Krishi Vigyan Kendra (KVK), Tabo, Distt. Lahaul&Spiti.
+    - All matters relating to Estate Organization, UHF, Nauni (Solan).
+    - All matters relating to Estate Organization, UHF, Nauni (Solan).
+    - All matters relating to College of Horticulture, UHF, Nauni (Solan).
+    - All matters relating to College of Forestry, UHF, Nauni (Solan).
+    - All matters relating to College Horticulture and Forestry, Neri (Hamirpur).
+    - All matters relating to College of Horticulture and Forestry, Thunag (Mandi).
+    - All matters relating to Students Welfare Organization, UHF, Nauni (Solan).
+    - All matters relating to University Library, UHF, Nauni (Solan).
+  - CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur
+    - Matters relating  to Vice-Chancellor’s Secretariat
+    - Matters relating  to General Administration
+    - Matters relating  to Establishment -I
+    - Matters relating  to Recruitment
+    - Matters relating  to Academic
+    - Matters relating  to Establishment –II
+    - Matters relating  to CPDU and fund branch
+    - Matters relating  to Compilation branch
+    - Matters relating  to Pension branch
+    - Matters relating  to Budget branch
+    - Matters relating  to Pay Cell
+    - Matters relating  to Internal Audit
+    - Matters relating  to Inspection branch
+    - Matters relating  to Accounts branch
+    - Mattersrelating  to post graduate studies
+    - Mattersrelating  to College of Agriculture
+    - Mattersrelating  to College of Vety. and Animal Sciences
+    - Mattersrelating  to College of Community Science
+    - Mattersrelating  to College of Basic Sciences
+    - Matters relating  to Directorate  of  Ext. Education,
+    - Matters  relating to  Krishi  Vigyan  Kendra  Kangra ,  Distt  Kangra
+    - Matters  relating  to   Krishi  Vigyan  Kendra  Bajaura ,  Distt  Kullu
+    - Matters  relating  to Krishi  Vigyan  Kendra  Hamirpur  at  Bara ,  Distt  Hamirpur
+    - Matters  relating  to  Krishi  Vigyan  Kendra  Kukumseri  Distt  Lahaul  Spiti
+    - Matters  relating  to Krishi  Vigyan  Kendra  Mandi  at  Sundernagar ,  Distt  Mandi
+    - Matters  relating  to   Krishi  Vigyan  Kendra  DhaulaKuan ,  Distt  Sirmaur
+    - Matters  relating  to  Krishi  VigyanKendra  Una Distt  Una
+    - Matters  relating  to  Krishi  Vigyan  Kendra  Berthin,Distt  Bilaspur
+    - Matters relating to Students Welfare Organization
+    - Matters relating to Estate Organization
+    - Matters relating to Directorate of Research
+    - Matters relating to Research Station Kangra
+    - Matters relating to Research  Station Berthin
+    - Matters relating to Research Station Malan
+    - Matters relating to Research Station NagrotaBagwan
+    - Matters relating to Research Station Salooni
+    - Matters relating to Research Sub Station Akrot
+    - Matters relating to Research Sub Station Lari
+    - Matters relating to Research Sub Station Sundernagar
+    - Matters relating to Research Sub Station Leo
+    - Matters relating to Research Station Dhaulakuan
+    - Matters relating to Research Station Kukumseri
+    - Matters relating to Research Station Bajaura
+    - Matters relating to Directorate of Research - I
+    - Matters Related to Library
+  - Sardar Patel University, Mandi, Himachal Pradesh
+    - Assistant Registrar (Academics) /All Academic Matters related to Sardar Patel University, Mandi, H.P.
+    - Dy. Controller (F&A)/All Financial Matters related to Sardar Patel University, Mandi, H.P.
+    - Assistant Registrar (GAD)/All Non-Academics Matters related to Sardar Patel University, Mandi, H.P.
+
+</details>
+
+<details>
+  <summary><strong>Urban Development</strong></summary>
+
+  - Secretariat
+    - Urban Development Section, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - Directorate of Urban Development, H.P.
+  - Municipal Corporation Shimla
+    - General Department , M.Corp. Shimla
+    - BPL Survey, Marriage Registration, M.Corp. Shimla
+    - Tax Department , M.Corp. Shimla
+    - Estate Branch, M.Corp. Shimla
+    - Accounts Branch, M.Corp. Shimla
+    - Municipal Transport Wing, M.Corp. Shimla
+    - Law Branch, M.Corp. Shimla
+    - Road & Building Department, M.Corp. Shimla
+    - Health Department, M.Corp. Shimla
+    - Veterinary Public Health Office , M.Corp. Shimla
+    - Architect Planner Branch, M.Corp. Shimla
+    - Project Cell, M.Corp. Shimla
+  - Municipal Corporation Dharamshala
+    - MC Dharamshal
+    - MC Dharamshal
+  - Municipal Council
+    - M.C. Rampur, Shimla
+    - M.C. Theog, Shimla
+    - M.C. Rohroo, Shimla
+    - M.C. Nalagarh, Solan
+    - M.C. Parwanoo, Solan
+    - M.C. Baddi, Solan
+    - M.C. Nahan, Solan
+    - M.C. Paonta Sahib, Sirmour
+    - M.C. Bilaspur, Bilaspur
+    - M.C. Sh. Naina Devi Ji, Bilaspur
+    - M.C. Ghumarwin , Bilaspur
+    - M.C. Una
+    - M.C. Santokgarh, Una
+    - M.C. Hamirpur
+    - M.C. Sujanpur, Hamirpur
+    - M.C. Kangra
+    - M.C. Nurpur, Kangra
+    - M.C. Nagrota, Kangra
+    - M.C. Jawlamukhi, Kangra
+    - M.C. Dehra, Kangra
+    - M.C. Chamba
+    - M.C. Dalhousie, Chamba
+    - M.C. Chowari, Chamba
+    - M.C. Sundernagar
+    - M.C. Joginder Nagar
+    - M.C. Kullu
+    - M.C. Manali
+    - MC Nechowk
+    - MC Sarkaghat
+    - Mehatpur Basdehra
+  - Nagar Panchayat
+    - N.P. Chopal, Shimla
+    - N.P.Narkanda, Shimla
+    - N.P. Kotkhai, Shimla
+    - N.P. Jubbal, Shimla
+    - N.P. Suni, Shimla
+    - N.P.. Arki, Solan
+    - N.P. Rajgarh, Sirmour
+    - N.P. Talai, Bilaspur
+    - N.P.Daulatpur, Una
+    - N.P. Gagret, Una
+    - N.P. Nadaun, Hamirpur
+    - N.P. Bhota, Hamirpur
+    - N.P. Rewalsar, Mandi
+    - N.P. Bhunter, Kullu
+    - N.P. Banjar, Kullu
+    - Nagar Panchayat Tahliwal
+    - Nagar Panchayat Shahpur
+    - Nagar Panchayat Nerwa
+    - Nagar Panchayat Karsog
+    - Nagar Panchayat Kandaghat
+    - Nagar Panchayat Jawali
+    - Nagar Panchayat Chirgaon
+    - Nagar Panchayat Anni
+    - Nagar Panchayat Baijnath-Paprola
+    - Nagar Panchayat Nirmand
+    - Nagar Panchayat Amb
+  - Municipal Corporation Mandi
+    - M.Corp. Mandi
+  - Municipal Corporation Palampur
+    - M.Corp. Palampur
+  - Municipal Corporation Solan
+    - M.Corp. Solan
+
+</details>
+
+<details>
+  <summary><strong>Vigilance/SV&amp;ACB</strong></summary>
+
+  - Secretariat
+    - Vigilance Section, H.P. Secretariat
+  - Directorate/HQ/HOD
+    - SV&ACB, VHQ
+
+</details>
+
+<details>
+  <summary><strong>Women &amp; Child Development</strong></summary>
+
+  - Shimla
+    - O/O DPO Shimla, District Shimla, (H.P)
+    - O/O CDPO Mashobra, District Shimla, (H.P)
+    - O/O CDPO Shimla(U), District Shimla, (H.P)
+    - O/O CDPO Theog, District Shimla, (H.P)
+    - O/O CDPO Jubbal, District Shimla, (H.P)
+    - O/O CDPO Rohru, District Shimla, (H.P)
+    - O/O CDPO Chhohara, District Shimla, (H.P)
+    - O/O CDPO Kumarsain, District Shimla, (H.P)
+    - O/O CDPO Rampur, District Shimla, (H.P)
+    - O/O CDPO Nankhari, District Shimla, (H.P)
+    - O/O CDPO Basantpur, District Shimla, (H.P)
+    - O/O CDPO Chopal, District Shimla, (H.P)
+  - Solan
+    - O/O District Programme Officer,Solan, Kalyan Bhawan, Near Ambusha Hotel, Distt. Solan,(H.P)
+    - O/O CDPO Solan, Kalyan Bhawan, Near  Ambusha Hotel, Distt. Solan,(H.P)
+    - O/O CDPO Kandhaghat, Mini Secretariat, Kandhaght, District Solan, (H.P)
+    - O/O CDPO Dharampur, Near Sabji Mandi, Dharampur, Distt. Solan, (H.P)
+    - O/O CDPO  Kunihar at Arki, Kalyan Bhawan, Arki, Distt. Solan, (H.P)
+    - O/O  CDPO Nalagarh, Distt. Solan, (H.P)
+  - Sirmour
+    - O/O CDPO Paonta Sahib, District Sirmour, (H.P)
+    - O/O CDPO Pachhad, District Sirmour, (H.P)
+    - O/O CDPO  Nahan, Distt. Sirmour, (H.P)
+    - O/O CDPO  Shillai, District Sirmour, (H.P)
+    - O/O CDPO  Rajgarh, Distt.Sirmour, (H.P)
+    - O/O CDPO Sangrah, Distt. Sirmour, (H.P)
+    - O/o District Programme Officer Sirmour at Nahan, Hospital Round, Gunnu Ghat, Nahan, District Sirmour.
+  - Bilaspur
+    - O/O DPO  Bilaspur, Distt. Bilaspur, (H.P)
+    - O/O CDPO Sadar Bilaspur,Distt. Bilaspur,(H.P)
+    - O/O CDPO Jhandutta, Distt. Bilaspur, (H.P)
+    - O/O CDPO Ghumarwin, Distt. Bilaspur, (H.P)
+  - Mandi
+    - O/O DPO  Mandi, District Mandi, (H.P)
+    - O/O CDPO Chauntra, District Mandi, (H.P)
+    - O/O CDPO  Drang, District Mandi, (H.P)
+    - O/O CDPO Dharampur, District Mandi, (H.P)
+    - O/O CDPO Gohar, District Mandi, (H.P)
+    - O/O CDPO  Gopalpur, District Mandi, (H.P)
+    - O/O CDPO Seraj, District Mandi, (H.P)
+    - O/O CDPO Karsog, District Mandi, (H.P)
+    - O/O CDPO Sadar Mandi, District Mandi, (H.P)
+    - O/O CDPO Rewalsar, District Mandi, (H.P)
+    - O/O CDPO Sundernagar, District Mandi, (H.P)
+  - Kullu
+    - O/O CDPO Kullu, Shiva Lodge, Near Kala Kendra Dhalpur, P.O Dhalpur, Tehsil & Distt. Kullu, (H.P)
+    - O/O CDPO, Anni, District Kullu(H.P)
+    - O/O CDPO Neether, District Kullu, (H.P)
+    - O/O CDPO Katrain, Distt. Kullu, (H.P)
+    - O/O CDPO, Banjar, District Kullu, (H.P)
+    - O/o District Programme Officer Kullu
+  - Kangra
+    - O/O CDPO Baijnath, VPO Baijnath, District Kangra, (H.P)
+    - O/O CDPO  Bhawarna at VPO & Tehsil  Palampur,
+    - O/O CDPO Dehra, VPO Dehra, Tehsil Dehra, Distt.
+    - O/O CDPO Dharamshala, District Kangra, (H.P)
+    - O/O CDPO Fatehpur, Tehsil & P.O, Fatehpur,
+    - O/O CDPO Indora, Tehsil VPO Indora, Distt.
+    - O/O CDPO Ujjain, Village Ujjain (Near Petrol Pump), P.O & Tehsil, District Kangra, (H.P)
+    - O/O CDPO Lambagaon, VPO Lambagaon, Tehsil
+    - O/O CDPO Nagrota Bagwan, VPO & Tehsil Nagrota
+    - O/O CDPO Nagrota Surian, VPO Nagrota Nagrota
+    - O/O CDPO Nurpur, VPO Nurpur, Tehsil Nurpur,
+    - O/O CDPO Panchrukhi, VPO Panchrukhi, Tehsil
+    - O/O CDPO Pragpur, VPO Pragpur, Tehsil Dehra,
+    - O/O CDPO  Rait, VPO Rait, Tehsil Shahpur, District
+    - O/O CDPO Sulah, VPO Marhoon, Tehsil Palampur,
+  - Hamirpur
+    - O/O DPO  Hamirpur, Distt. Hamirpur, (H.P)
+    - O/O CDPO Bhoranj, Distt. Hamirpur, (H.P)
+    - O/O CDPO  Bijhari, Distt. Hamirpur, (H.P)
+    - O/O CDPO Hamirpur, Distt. Hamirpur, (H.P)
+    - O/O CDPO Nadaun, Distt. Hamirpur, (H.P)
+    - O/O CDPO Sujanpur, Distt. Hamirpur, (H.P)
+    - O/O CDPO Tauni Devi, Distt. Hamirpur, (H.P)
+  - Una
+    - O/O DPO Una, Distt. Una, (H.P)
+    - O/O CDPO Amb, Distt. Una, (H.P)
+    - O/O CDPO Dhundla, Distt. Una, (H.P)
+    - O/O CDPO Gagret, Distt. Una, (H.P)
+    - O/O CDPO Haroli, Distt. Una, (H.P)
+    - O/O CDPO Una, Distt. Una, (H.P)
+  - Chamba
+    - O/O DPO Chamba, Distt. Chamba (H.P)
+    - O/O CDPO Chamba,  Distt. Chamba (H.P)
+    - O/O CDPO Chowari , Distt. Chamba (H.P)
+    - O/O CDPO Mehla, Distt. Chamba (H.P)
+    - O/O CDPO Salooni, Distt. Chamba (H.P)
+    - O/O CDPO Tissa, Distt. Chamba (H.P)
+    - O/O CDPO Bharmour, Distt. Chamba (H.P)
+    - O/O CDPO Pangi, Distt. Chamba (H.P)
+  - Kinnaur
+    - O/O DPO Kinnaur
+    - O/O CDPO Kalpa at R/Peo, District Kinnaur, (H.P,
+    - O/O CDPO Pooh,District Kinnaur, (H.P),
+    - O/O CDPO Nichar at Bhawanagar, District Kinnaur,
+  - Lahaul & Spiti
+    - O/O CDPO Lahaul, Distt. Lahaul Spiti, (H.P)
+    - O/O CDPO Spiti, Distt. Lahaul Spiti, (H.P)
+  - Directorate/HQ/HOD
+    - Directorate of Women and Child Development,
+
+</details>
+
+<details>
+  <summary><strong>Youth Services &amp; Sports,</strong></summary>
+
+  - Secretariat
+    - Youth Services & Sports Section, H.P. Secretariat, Shimla-02
+  - Directorate/HQ/HOD
+    - Directorate of Youth Services & Sports (YSS)
+  - District/Regional/Zone/Other
+    - Solan
+    - Sirmour
+    - Shimla
+    - Kinnaur
+    - Kullu
+    - Whole District Chamba
+    - Hamirpur
+    - Bilaspur
+    - Kangra
+    - Una
+    - Indira Gandhi State Sports Complex The Mall Shimla
+    - Whole area of Spiti, HP
+    - Whole area of Keylong, HP
+    - District Youth Services and Sports Officer, Mandi, H.P.
+
+</details>
